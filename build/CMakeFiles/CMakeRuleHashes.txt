@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+78fd76575a2a96fc8796183daa06e8ef CMakeFiles/wds-2026_autogen
+78fd76575a2a96fc8796183daa06e8ef CMakeFiles/wds-2026_autogen_timestamp_deps
+9dd3393e11301b334ef313f0e1733b8d wds-2026_autogen/timestamp

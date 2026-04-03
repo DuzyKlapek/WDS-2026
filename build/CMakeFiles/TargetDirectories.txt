@@ -1,0 +1,5 @@
+/home/duzyk/repos/wds-2026/build/CMakeFiles/wds-2026.dir
+/home/duzyk/repos/wds-2026/build/CMakeFiles/edit_cache.dir
+/home/duzyk/repos/wds-2026/build/CMakeFiles/rebuild_cache.dir
+/home/duzyk/repos/wds-2026/build/CMakeFiles/wds-2026_autogen_timestamp_deps.dir
+/home/duzyk/repos/wds-2026/build/CMakeFiles/wds-2026_autogen.dir
