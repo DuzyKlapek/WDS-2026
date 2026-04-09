@@ -9,8 +9,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "wds-2026_autogen/timestamp" "custom" "wds-2026_autogen/deps"
-  "/home/duzyk/repos/wds-2026/src/main.cpp" "CMakeFiles/wds-2026.dir/src/main.cpp.o" "gcc" "CMakeFiles/wds-2026.dir/src/main.cpp.o.d"
-  "/home/duzyk/repos/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp" "CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o.d"
+  "/home/szymon-witkowski/Code/C++/wds-2026/src/main.cpp" "CMakeFiles/wds-2026.dir/src/main.cpp.o" "gcc" "CMakeFiles/wds-2026.dir/src/main.cpp.o.d"
+  "/home/szymon-witkowski/Code/C++/wds-2026/src/mainwindow.cpp" "CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o" "gcc" "CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o.d"
+  "/home/szymon-witkowski/Code/C++/wds-2026/src/sensorreader.cpp" "CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o" "gcc" "CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o.d"
+  "/home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp" "CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

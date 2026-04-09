@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duzyk/repos/wds-2026
+CMAKE_SOURCE_DIR = /home/szymon-witkowski/Code/C++/wds-2026
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duzyk/repos/wds-2026/build
+CMAKE_BINARY_DIR = /home/szymon-witkowski/Code/C++/wds-2026/build
 
 # Utility rule file for wds-2026_autogen_timestamp_deps.
 
@@ -66,8 +66,11 @@ include CMakeFiles/wds-2026_autogen_timestamp_deps.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/wds-2026_autogen_timestamp_deps.dir/progress.make
 
-CMakeFiles/wds-2026_autogen_timestamp_deps: /usr/lib/qt6/libexec/moc
+CMakeFiles/wds-2026_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
 CMakeFiles/wds-2026_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
+CMakeFiles/wds-2026_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
+CMakeFiles/wds-2026_autogen_timestamp_deps: /usr/lib/qt6/libexec/moc
+CMakeFiles/wds-2026_autogen_timestamp_deps: /usr/lib/x86_64-linux-gnu/libQt6SerialPort.so.6.4.2
 
 wds-2026_autogen_timestamp_deps: CMakeFiles/wds-2026_autogen_timestamp_deps
 wds-2026_autogen_timestamp_deps: CMakeFiles/wds-2026_autogen_timestamp_deps.dir/build.make
@@ -82,6 +85,6 @@ CMakeFiles/wds-2026_autogen_timestamp_deps.dir/clean:
 .PHONY : CMakeFiles/wds-2026_autogen_timestamp_deps.dir/clean
 
 CMakeFiles/wds-2026_autogen_timestamp_deps.dir/depend:
-	cd /home/duzyk/repos/wds-2026/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duzyk/repos/wds-2026 /home/duzyk/repos/wds-2026 /home/duzyk/repos/wds-2026/build /home/duzyk/repos/wds-2026/build /home/duzyk/repos/wds-2026/build/CMakeFiles/wds-2026_autogen_timestamp_deps.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/szymon-witkowski/Code/C++/wds-2026/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/szymon-witkowski/Code/C++/wds-2026 /home/szymon-witkowski/Code/C++/wds-2026 /home/szymon-witkowski/Code/C++/wds-2026/build /home/szymon-witkowski/Code/C++/wds-2026/build /home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles/wds-2026_autogen_timestamp_deps.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/wds-2026_autogen_timestamp_deps.dir/depend
 

@@ -1,14 +1,26 @@
 [
 {
-  "directory": "/home/duzyk/repos/wds-2026/build",
-  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/duzyk/repos/wds-2026/build/wds-2026_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=gnu++17 -fPIC -o CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o -c /home/duzyk/repos/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp",
-  "file": "/home/duzyk/repos/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp",
+  "directory": "/home/szymon-witkowski/Code/C++/wds-2026/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SERIALPORT_LIB -DQT_WIDGETS_LIB -I/home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6/QtSerialPort -std=gnu++17 -fPIC -o CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o -c /home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp",
+  "file": "/home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp",
   "output": "CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o"
 },
 {
-  "directory": "/home/duzyk/repos/wds-2026/build",
-  "command": "/usr/bin/g++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I/home/duzyk/repos/wds-2026/build/wds-2026_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -g -std=gnu++17 -fPIC -o CMakeFiles/wds-2026.dir/src/main.cpp.o -c /home/duzyk/repos/wds-2026/src/main.cpp",
-  "file": "/home/duzyk/repos/wds-2026/src/main.cpp",
+  "directory": "/home/szymon-witkowski/Code/C++/wds-2026/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SERIALPORT_LIB -DQT_WIDGETS_LIB -I/home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6/QtSerialPort -std=gnu++17 -fPIC -o CMakeFiles/wds-2026.dir/src/main.cpp.o -c /home/szymon-witkowski/Code/C++/wds-2026/src/main.cpp",
+  "file": "/home/szymon-witkowski/Code/C++/wds-2026/src/main.cpp",
   "output": "CMakeFiles/wds-2026.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/szymon-witkowski/Code/C++/wds-2026/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SERIALPORT_LIB -DQT_WIDGETS_LIB -I/home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6/QtSerialPort -std=gnu++17 -fPIC -o CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o -c /home/szymon-witkowski/Code/C++/wds-2026/src/mainwindow.cpp",
+  "file": "/home/szymon-witkowski/Code/C++/wds-2026/src/mainwindow.cpp",
+  "output": "CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o"
+},
+{
+  "directory": "/home/szymon-witkowski/Code/C++/wds-2026/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_SERIALPORT_LIB -DQT_WIDGETS_LIB -I/home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6/QtSerialPort -std=gnu++17 -fPIC -o CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o -c /home/szymon-witkowski/Code/C++/wds-2026/src/sensorreader.cpp",
+  "file": "/home/szymon-witkowski/Code/C++/wds-2026/src/sensorreader.cpp",
+  "output": "CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o"
 }
 ]

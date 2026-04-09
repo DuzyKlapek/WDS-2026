@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duzyk/repos/wds-2026
+CMAKE_SOURCE_DIR = /home/szymon-witkowski/Code/C++/wds-2026
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duzyk/repos/wds-2026/build
+CMAKE_BINARY_DIR = /home/szymon-witkowski/Code/C++/wds-2026/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/wds-2026.dir/depend.make
@@ -71,56 +71,89 @@ include CMakeFiles/wds-2026.dir/flags.make
 
 wds-2026_autogen/timestamp: /usr/lib/qt6/libexec/moc
 wds-2026_autogen/timestamp: CMakeFiles/wds-2026.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/duzyk/repos/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target wds-2026"
-	/usr/bin/cmake -E cmake_autogen /home/duzyk/repos/wds-2026/build/CMakeFiles/wds-2026_autogen.dir/AutogenInfo.json Debug
-	/usr/bin/cmake -E touch /home/duzyk/repos/wds-2026/build/wds-2026_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target wds-2026"
+	/usr/bin/cmake -E cmake_autogen /home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles/wds-2026_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E touch /home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/timestamp
 
 CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o: CMakeFiles/wds-2026.dir/flags.make
 CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o: wds-2026_autogen/mocs_compilation.cpp
 CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o: CMakeFiles/wds-2026.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/duzyk/repos/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o -MF CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o -c /home/duzyk/repos/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o -MF CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o.d -o CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o -c /home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp
 
 CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/duzyk/repos/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp > CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp > CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.i
 
 CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/duzyk/repos/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp -o CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/mocs_compilation.cpp -o CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.s
 
 CMakeFiles/wds-2026.dir/src/main.cpp.o: CMakeFiles/wds-2026.dir/flags.make
-CMakeFiles/wds-2026.dir/src/main.cpp.o: /home/duzyk/repos/wds-2026/src/main.cpp
+CMakeFiles/wds-2026.dir/src/main.cpp.o: /home/szymon-witkowski/Code/C++/wds-2026/src/main.cpp
 CMakeFiles/wds-2026.dir/src/main.cpp.o: CMakeFiles/wds-2026.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/duzyk/repos/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/wds-2026.dir/src/main.cpp.o"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wds-2026.dir/src/main.cpp.o -MF CMakeFiles/wds-2026.dir/src/main.cpp.o.d -o CMakeFiles/wds-2026.dir/src/main.cpp.o -c /home/duzyk/repos/wds-2026/src/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/wds-2026.dir/src/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wds-2026.dir/src/main.cpp.o -MF CMakeFiles/wds-2026.dir/src/main.cpp.o.d -o CMakeFiles/wds-2026.dir/src/main.cpp.o -c /home/szymon-witkowski/Code/C++/wds-2026/src/main.cpp
 
 CMakeFiles/wds-2026.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/wds-2026.dir/src/main.cpp.i"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/duzyk/repos/wds-2026/src/main.cpp > CMakeFiles/wds-2026.dir/src/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/szymon-witkowski/Code/C++/wds-2026/src/main.cpp > CMakeFiles/wds-2026.dir/src/main.cpp.i
 
 CMakeFiles/wds-2026.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/wds-2026.dir/src/main.cpp.s"
-	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/duzyk/repos/wds-2026/src/main.cpp -o CMakeFiles/wds-2026.dir/src/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/szymon-witkowski/Code/C++/wds-2026/src/main.cpp -o CMakeFiles/wds-2026.dir/src/main.cpp.s
+
+CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o: CMakeFiles/wds-2026.dir/flags.make
+CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o: /home/szymon-witkowski/Code/C++/wds-2026/src/mainwindow.cpp
+CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o: CMakeFiles/wds-2026.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o -MF CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o.d -o CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o -c /home/szymon-witkowski/Code/C++/wds-2026/src/mainwindow.cpp
+
+CMakeFiles/wds-2026.dir/src/mainwindow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/wds-2026.dir/src/mainwindow.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/szymon-witkowski/Code/C++/wds-2026/src/mainwindow.cpp > CMakeFiles/wds-2026.dir/src/mainwindow.cpp.i
+
+CMakeFiles/wds-2026.dir/src/mainwindow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/wds-2026.dir/src/mainwindow.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/szymon-witkowski/Code/C++/wds-2026/src/mainwindow.cpp -o CMakeFiles/wds-2026.dir/src/mainwindow.cpp.s
+
+CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o: CMakeFiles/wds-2026.dir/flags.make
+CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o: /home/szymon-witkowski/Code/C++/wds-2026/src/sensorreader.cpp
+CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o: CMakeFiles/wds-2026.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o -MF CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o.d -o CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o -c /home/szymon-witkowski/Code/C++/wds-2026/src/sensorreader.cpp
+
+CMakeFiles/wds-2026.dir/src/sensorreader.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/wds-2026.dir/src/sensorreader.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/szymon-witkowski/Code/C++/wds-2026/src/sensorreader.cpp > CMakeFiles/wds-2026.dir/src/sensorreader.cpp.i
+
+CMakeFiles/wds-2026.dir/src/sensorreader.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/wds-2026.dir/src/sensorreader.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/szymon-witkowski/Code/C++/wds-2026/src/sensorreader.cpp -o CMakeFiles/wds-2026.dir/src/sensorreader.cpp.s
 
 # Object files for target wds-2026
 wds__2026_OBJECTS = \
 "CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o" \
-"CMakeFiles/wds-2026.dir/src/main.cpp.o"
+"CMakeFiles/wds-2026.dir/src/main.cpp.o" \
+"CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o" \
+"CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o"
 
 # External object files for target wds-2026
 wds__2026_EXTERNAL_OBJECTS =
 
 wds-2026: CMakeFiles/wds-2026.dir/wds-2026_autogen/mocs_compilation.cpp.o
 wds-2026: CMakeFiles/wds-2026.dir/src/main.cpp.o
+wds-2026: CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o
+wds-2026: CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o
 wds-2026: CMakeFiles/wds-2026.dir/build.make
 wds-2026: /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
+wds-2026: /usr/lib/x86_64-linux-gnu/libQt6SerialPort.so.6.4.2
 wds-2026: /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.4.2
-wds-2026: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 wds-2026: /usr/lib/x86_64-linux-gnu/libGLX.so
 wds-2026: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+wds-2026: /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2
 wds-2026: CMakeFiles/wds-2026.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/duzyk/repos/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable wds-2026"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable wds-2026"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/wds-2026.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -132,6 +165,6 @@ CMakeFiles/wds-2026.dir/clean:
 .PHONY : CMakeFiles/wds-2026.dir/clean
 
 CMakeFiles/wds-2026.dir/depend: wds-2026_autogen/timestamp
-	cd /home/duzyk/repos/wds-2026/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duzyk/repos/wds-2026 /home/duzyk/repos/wds-2026 /home/duzyk/repos/wds-2026/build /home/duzyk/repos/wds-2026/build /home/duzyk/repos/wds-2026/build/CMakeFiles/wds-2026.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/szymon-witkowski/Code/C++/wds-2026/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/szymon-witkowski/Code/C++/wds-2026 /home/szymon-witkowski/Code/C++/wds-2026 /home/szymon-witkowski/Code/C++/wds-2026/build /home/szymon-witkowski/Code/C++/wds-2026/build /home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles/wds-2026.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/wds-2026.dir/depend
 

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duzyk/repos/wds-2026
+CMAKE_SOURCE_DIR = /home/szymon-witkowski/Code/C++/wds-2026
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duzyk/repos/wds-2026/build
+CMAKE_BINARY_DIR = /home/szymon-witkowski/Code/C++/wds-2026/build
 
 # Utility rule file for wds-2026_autogen.
 
@@ -70,9 +70,9 @@ CMakeFiles/wds-2026_autogen: wds-2026_autogen/timestamp
 
 wds-2026_autogen/timestamp: /usr/lib/qt6/libexec/moc
 wds-2026_autogen/timestamp: CMakeFiles/wds-2026_autogen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/duzyk/repos/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target wds-2026"
-	/usr/bin/cmake -E cmake_autogen /home/duzyk/repos/wds-2026/build/CMakeFiles/wds-2026_autogen.dir/AutogenInfo.json Debug
-	/usr/bin/cmake -E touch /home/duzyk/repos/wds-2026/build/wds-2026_autogen/timestamp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC for target wds-2026"
+	/usr/bin/cmake -E cmake_autogen /home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles/wds-2026_autogen.dir/AutogenInfo.json ""
+	/usr/bin/cmake -E touch /home/szymon-witkowski/Code/C++/wds-2026/build/wds-2026_autogen/timestamp
 
 wds-2026_autogen: CMakeFiles/wds-2026_autogen
 wds-2026_autogen: wds-2026_autogen/timestamp
@@ -88,6 +88,6 @@ CMakeFiles/wds-2026_autogen.dir/clean:
 .PHONY : CMakeFiles/wds-2026_autogen.dir/clean
 
 CMakeFiles/wds-2026_autogen.dir/depend:
-	cd /home/duzyk/repos/wds-2026/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/duzyk/repos/wds-2026 /home/duzyk/repos/wds-2026 /home/duzyk/repos/wds-2026/build /home/duzyk/repos/wds-2026/build /home/duzyk/repos/wds-2026/build/CMakeFiles/wds-2026_autogen.dir/DependInfo.cmake "--color=$(COLOR)"
+	cd /home/szymon-witkowski/Code/C++/wds-2026/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/szymon-witkowski/Code/C++/wds-2026 /home/szymon-witkowski/Code/C++/wds-2026 /home/szymon-witkowski/Code/C++/wds-2026/build /home/szymon-witkowski/Code/C++/wds-2026/build /home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles/wds-2026_autogen.dir/DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/wds-2026_autogen.dir/depend
 

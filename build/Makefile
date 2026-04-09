@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/duzyk/repos/wds-2026
+CMAKE_SOURCE_DIR = /home/szymon-witkowski/Code/C++/wds-2026
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/duzyk/repos/wds-2026/build
+CMAKE_BINARY_DIR = /home/szymon-witkowski/Code/C++/wds-2026/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/duzyk/repos/wds-2026/build/CMakeFiles /home/duzyk/repos/wds-2026/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles /home/szymon-witkowski/Code/C++/wds-2026/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/duzyk/repos/wds-2026/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/szymon-witkowski/Code/C++/wds-2026/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -179,6 +179,54 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/wds-2026.dir/build.make CMakeFiles/wds-2026.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/mainwindow.o: src/mainwindow.cpp.o
+.PHONY : src/mainwindow.o
+
+# target to build an object file
+src/mainwindow.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wds-2026.dir/build.make CMakeFiles/wds-2026.dir/src/mainwindow.cpp.o
+.PHONY : src/mainwindow.cpp.o
+
+src/mainwindow.i: src/mainwindow.cpp.i
+.PHONY : src/mainwindow.i
+
+# target to preprocess a source file
+src/mainwindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wds-2026.dir/build.make CMakeFiles/wds-2026.dir/src/mainwindow.cpp.i
+.PHONY : src/mainwindow.cpp.i
+
+src/mainwindow.s: src/mainwindow.cpp.s
+.PHONY : src/mainwindow.s
+
+# target to generate assembly for a file
+src/mainwindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wds-2026.dir/build.make CMakeFiles/wds-2026.dir/src/mainwindow.cpp.s
+.PHONY : src/mainwindow.cpp.s
+
+src/sensorreader.o: src/sensorreader.cpp.o
+.PHONY : src/sensorreader.o
+
+# target to build an object file
+src/sensorreader.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wds-2026.dir/build.make CMakeFiles/wds-2026.dir/src/sensorreader.cpp.o
+.PHONY : src/sensorreader.cpp.o
+
+src/sensorreader.i: src/sensorreader.cpp.i
+.PHONY : src/sensorreader.i
+
+# target to preprocess a source file
+src/sensorreader.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wds-2026.dir/build.make CMakeFiles/wds-2026.dir/src/sensorreader.cpp.i
+.PHONY : src/sensorreader.cpp.i
+
+src/sensorreader.s: src/sensorreader.cpp.s
+.PHONY : src/sensorreader.s
+
+# target to generate assembly for a file
+src/sensorreader.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wds-2026.dir/build.make CMakeFiles/wds-2026.dir/src/sensorreader.cpp.s
+.PHONY : src/sensorreader.cpp.s
+
 wds-2026_autogen/mocs_compilation.o: wds-2026_autogen/mocs_compilation.cpp.o
 .PHONY : wds-2026_autogen/mocs_compilation.o
 
@@ -217,6 +265,12 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/mainwindow.o"
+	@echo "... src/mainwindow.i"
+	@echo "... src/mainwindow.s"
+	@echo "... src/sensorreader.o"
+	@echo "... src/sensorreader.i"
+	@echo "... src/sensorreader.s"
 	@echo "... wds-2026_autogen/mocs_compilation.o"
 	@echo "... wds-2026_autogen/mocs_compilation.i"
 	@echo "... wds-2026_autogen/mocs_compilation.s"
