@@ -15,7 +15,7 @@ class SensorReader : public QWidget{
     private slots:
     void ReadSensorData(); 
     signals:
-    void ReceivedSensorData(const QString &data); 
+    void ReceivedSensorData(QString &data); 
 };
 
 

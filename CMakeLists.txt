@@ -8,8 +8,10 @@ set(CMAKE_AUTOMOC ON)
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets SerialPort)
 
 add_executable(wds-2026 src/main.cpp 
-                        src/mainwindow.cpp
+                        src/oknomanipulatora.cpp
                         src/sensorreader.cpp
-                        inc/mainwindow.hh
-                        inc/sensorreader.hh)
+                        src/graphicalobject.cpp
+                        inc/oknomanipulatora.hh
+                        inc/sensorreader.hh
+                        inc/graphicalobject.hh)
 target_link_libraries(wds-2026 PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets Qt6::SerialPort)

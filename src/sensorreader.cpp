@@ -1,5 +1,5 @@
 #include "../inc/sensorreader.hh"
-
+#include <iostream>
 /*
 Prawdopodobnie chcemy wszystkie parametry brać jako argumenty wywołania konstruktora
 */
@@ -19,6 +19,7 @@ SensorReader::SensorReader(QWidget* parent){
 
 SensorReader::~SensorReader(){
      if (serial->isOpen()) {
+        std::cout<<"Zamknięto połączenie"<<std::endl;
         serial->close();
     }
 }
@@ -26,7 +27,7 @@ SensorReader::~SensorReader(){
 
 
 void SensorReader::ReadSensorData(){
-        QByteArray data = serial->readAll(); 
+    QByteArray data = serial->readAll(); 
     
     if (!data.isEmpty()) {
         QString sensorValue = QString::fromUtf8(data);
