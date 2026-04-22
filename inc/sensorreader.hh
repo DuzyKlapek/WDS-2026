@@ -3,11 +3,13 @@
 
 #include <QMainWindow>
 #include <QSerialPort> 
-#include <QLabel>   
+#include <QLabel>  
+#include <zlib.h>
 
 class SensorReader : public QWidget{
     Q_OBJECT
     QSerialPort *serial;
+    bool Check_CRC(QString& data, QString& data_to_send);
     public:
     SensorReader(QWidget* parent = nullptr);
     ~SensorReader();

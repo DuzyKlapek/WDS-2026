@@ -21,16 +21,22 @@ void Myszka::paintEvent(QPaintEvent *event) {
 
 void Myszka::SetMatrix(QString& data){
     QTextStream data_stream(&data);
-    double values[9];
-    for (double &value: values){
+    double values[12];
+    for (double &value: values){ //dziwne? czemu nie bezpośrednio do values?
         data_stream >> value;
     }
     
     matrix(0,0) = values[0];
+    matrix(0,1) = values[3]; 
     matrix(1,0) = values[1];
-    matrix(0,1) = values[3];
     matrix(1,1) = values[4];
-    matrix = matrix.transposed();
+
+    
+    matrix(2,0) = TransScale * values[9]; 
+    matrix(2,1) = - TransScale * values[10];
+    matrix(2,2) = 1.0; 
+    matrix(0,2) = 0.0;
+    matrix(1,2) = 0.0;
 }
 
 void Myszka::ReadFromReader(QString& data){

@@ -6,6 +6,7 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_AUTOMOC ON)
 
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets SerialPort)
+find_package(ZLIB REQUIRED)
 
 add_executable(wds-2026 src/main.cpp 
                         src/oknomanipulatora.cpp
@@ -14,4 +15,4 @@ add_executable(wds-2026 src/main.cpp
                         inc/oknomanipulatora.hh
                         inc/sensorreader.hh
                         inc/graphicalobject.hh)
-target_link_libraries(wds-2026 PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets Qt6::SerialPort)
+target_link_libraries(wds-2026 PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets Qt6::SerialPort ZLIB::ZLIB)

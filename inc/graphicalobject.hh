@@ -6,6 +6,9 @@
 #include <QGenericMatrix>
 #include <iostream>
 #include <QTextStream>
+
+
+#define TransScale 1000 
 typedef QGenericMatrix<3, 3, double> TransformMatrix2D;
 
 class Myszka: public QWidget{
