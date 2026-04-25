@@ -1,0 +1,148 @@
+\doxysection{Dokumentacja klasy Sensor\+Reader}
+\hypertarget{classSensorReader}{}\label{classSensorReader}\index{SensorReader@{SensorReader}}
+
+
+{\ttfamily \#include $<$sensorreader.\+hh$>$}
+
+
+
+Diagram dziedziczenia dla Sensor\+Reader
+% FIG 0
+
+
+Diagram współpracy dla Sensor\+Reader\+:
+% FIG 1
+\doxysubsubsection*{Sygnały}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classSensorReader_a954062ed2a1631763f396193227fd3e8}{Received\+Sensor\+Data}} (QString \&data)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Metody publiczne}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classSensorReader_a8e6049bc23a6549955d4c8a8107ba5a6}{Sensor\+Reader}} (QWidget \texorpdfstring{$\ast$}{*}parent=nullptr)
+\item 
+\mbox{\hyperlink{classSensorReader_aaa434a375e5b76572c2a770a9bb47e4f}{\texorpdfstring{$\sim$}{\string~}\+Sensor\+Reader}} ()
+\item 
+bool \mbox{\hyperlink{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e}{Begin\+Connection}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Sloty prywatne}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classSensorReader_ac838ff1958f7f0835d8723b44d41c674}{Read\+Sensor\+Data}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Metody prywatne}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classSensorReader_aa60016540f30f5cf1f47a7cb8988dd80}{Check\+\_\+\+CRC}} (QString \&data, QString \&data\+\_\+to\+\_\+send)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Atrybuty prywatne}
+\begin{DoxyCompactItemize}
+\item 
+QSerial\+Port \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{serial}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Opis szczegółowy}
+
+
+Definicja w linii \mbox{\hyperlink{sensorreader_8hh_source_l00009}{9}} pliku \mbox{\hyperlink{sensorreader_8hh_source}{sensorreader.\+hh}}.
+
+
+
+\doxysubsection{Dokumentacja konstruktora i destruktora}
+\Hypertarget{classSensorReader_a8e6049bc23a6549955d4c8a8107ba5a6}\label{classSensorReader_a8e6049bc23a6549955d4c8a8107ba5a6} 
+\index{SensorReader@{SensorReader}!SensorReader@{SensorReader}}
+\index{SensorReader@{SensorReader}!SensorReader@{SensorReader}}
+\doxysubsubsection{\texorpdfstring{SensorReader()}{SensorReader()}}
+{\footnotesize\ttfamily Sensor\+Reader\+::\+Sensor\+Reader (\begin{DoxyParamCaption}\item[{QWidget \texorpdfstring{$\ast$}{*}}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})}
+
+
+
+Definicja w linii \mbox{\hyperlink{sensorreader_8cpp_source_l00007}{7}} pliku \mbox{\hyperlink{sensorreader_8cpp_source}{sensorreader.\+cpp}}.
+
+Oto graf wywołań dla tej funkcji\+:
+% FIG 2
+\Hypertarget{classSensorReader_aaa434a375e5b76572c2a770a9bb47e4f}\label{classSensorReader_aaa434a375e5b76572c2a770a9bb47e4f} 
+\index{SensorReader@{SensorReader}!````~SensorReader@{\texorpdfstring{$\sim$}{\string~}SensorReader}}
+\index{````~SensorReader@{\texorpdfstring{$\sim$}{\string~}SensorReader}!SensorReader@{SensorReader}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}SensorReader()}{\string~SensorReader()}}
+{\footnotesize\ttfamily Sensor\+Reader\+::\texorpdfstring{$\sim$}{\string~}\+Sensor\+Reader (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definicja w linii \mbox{\hyperlink{sensorreader_8cpp_source_l00020}{20}} pliku \mbox{\hyperlink{sensorreader_8cpp_source}{sensorreader.\+cpp}}.
+
+
+
+\doxysubsection{Dokumentacja funkcji składowych}
+\Hypertarget{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e}\label{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e} 
+\index{SensorReader@{SensorReader}!BeginConnection@{BeginConnection}}
+\index{BeginConnection@{BeginConnection}!SensorReader@{SensorReader}}
+\doxysubsubsection{\texorpdfstring{BeginConnection()}{BeginConnection()}}
+{\footnotesize\ttfamily bool Sensor\+Reader\+::\+Begin\+Connection (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definicja w linii \mbox{\hyperlink{sensorreader_8cpp_source_l00050}{50}} pliku \mbox{\hyperlink{sensorreader_8cpp_source}{sensorreader.\+cpp}}.
+
+Oto graf wywoływań tej funkcji\+:
+% FIG 3
+\Hypertarget{classSensorReader_aa60016540f30f5cf1f47a7cb8988dd80}\label{classSensorReader_aa60016540f30f5cf1f47a7cb8988dd80} 
+\index{SensorReader@{SensorReader}!Check\_CRC@{Check\_CRC}}
+\index{Check\_CRC@{Check\_CRC}!SensorReader@{SensorReader}}
+\doxysubsubsection{\texorpdfstring{Check\_CRC()}{Check\_CRC()}}
+{\footnotesize\ttfamily bool Sensor\+Reader\+::\+Check\+\_\+\+CRC (\begin{DoxyParamCaption}\item[{QString \&}]{data,  }\item[{QString \&}]{data\+\_\+to\+\_\+send }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definicja w linii \mbox{\hyperlink{sensorreader_8cpp_source_l00027}{27}} pliku \mbox{\hyperlink{sensorreader_8cpp_source}{sensorreader.\+cpp}}.
+
+Oto graf wywoływań tej funkcji\+:
+% FIG 4
+\Hypertarget{classSensorReader_ac838ff1958f7f0835d8723b44d41c674}\label{classSensorReader_ac838ff1958f7f0835d8723b44d41c674} 
+\index{SensorReader@{SensorReader}!ReadSensorData@{ReadSensorData}}
+\index{ReadSensorData@{ReadSensorData}!SensorReader@{SensorReader}}
+\doxysubsubsection{\texorpdfstring{ReadSensorData}{ReadSensorData}}
+{\footnotesize\ttfamily void Sensor\+Reader\+::\+Read\+Sensor\+Data (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+
+Definicja w linii \mbox{\hyperlink{sensorreader_8cpp_source_l00039}{39}} pliku \mbox{\hyperlink{sensorreader_8cpp_source}{sensorreader.\+cpp}}.
+
+Oto graf wywołań dla tej funkcji\+:
+% FIG 5
+Oto graf wywoływań tej funkcji\+:
+% FIG 6
+\Hypertarget{classSensorReader_a954062ed2a1631763f396193227fd3e8}\label{classSensorReader_a954062ed2a1631763f396193227fd3e8} 
+\index{SensorReader@{SensorReader}!ReceivedSensorData@{ReceivedSensorData}}
+\index{ReceivedSensorData@{ReceivedSensorData}!SensorReader@{SensorReader}}
+\doxysubsubsection{\texorpdfstring{ReceivedSensorData}{ReceivedSensorData}}
+{\footnotesize\ttfamily void Sensor\+Reader\+::\+Received\+Sensor\+Data (\begin{DoxyParamCaption}\item[{QString \&}]{data }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [signal]}}
+
+
+
+Definicja w linii \mbox{\hyperlink{moc__sensorreader_8cpp_source_l00158}{158}} pliku \mbox{\hyperlink{moc__sensorreader_8cpp_source}{moc\+\_\+sensorreader.\+cpp}}.
+
+Oto graf wywoływań tej funkcji\+:
+% FIG 7
+
+
+\doxysubsection{Dokumentacja atrybutów składowych}
+\Hypertarget{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}\label{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72} 
+\index{SensorReader@{SensorReader}!serial@{serial}}
+\index{serial@{serial}!SensorReader@{SensorReader}}
+\doxysubsubsection{\texorpdfstring{serial}{serial}}
+{\footnotesize\ttfamily QSerial\+Port\texorpdfstring{$\ast$}{*} Sensor\+Reader\+::serial\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definicja w linii \mbox{\hyperlink{sensorreader_8hh_source_l00011}{11}} pliku \mbox{\hyperlink{sensorreader_8hh_source}{sensorreader.\+hh}}.
+
+
+
+Dokumentacja dla tej klasy została wygenerowana z plików\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{sensorreader_8hh}{sensorreader.\+hh}}\item 
+\mbox{\hyperlink{moc__sensorreader_8cpp}{moc\+\_\+sensorreader.\+cpp}}\item 
+\mbox{\hyperlink{sensorreader_8cpp}{sensorreader.\+cpp}}\end{DoxyCompactItemize}

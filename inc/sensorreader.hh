@@ -9,12 +9,13 @@
 class SensorReader : public QWidget{
     Q_OBJECT
     QSerialPort *serial;
-    bool Check_CRC(QString& data, QString& data_to_send);
+    bool Check_CRC(QString& data,QString& crc);
+    bool ParseData(QString& data);
     public:
     SensorReader(QWidget* parent = nullptr);
     ~SensorReader();
     bool BeginConnection();
-    private slots:
+    public slots:
     void ReadSensorData(); 
     signals:
     void ReceivedSensorData(QString &data); 

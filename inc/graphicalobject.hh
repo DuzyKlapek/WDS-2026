@@ -6,20 +6,22 @@
 #include <QGenericMatrix>
 #include <iostream>
 #include <QTextStream>
+#include "calculator.hh"
 
 
 #define TransScale 1000 
-typedef QGenericMatrix<3, 3, double> TransformMatrix2D;
+typedef QGenericMatrix<3, 3, float> TransformMatrix2D;
 
 class Myszka: public QWidget{
     Q_OBJECT
     TransformMatrix2D matrix;
     private:
-    void SetMatrix(QString& data);
+    void SetMatrix(QMatrix3x3& orientation);
     public:
-    Myszka(QWidget* parent=nullptr) {this->setParent(parent);
-                                    double values[] = {1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0};
+    Myszka(Calculator* calc,QWidget* parent=nullptr) {this->setParent(parent);
+                                    float values[] = {1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0};
                                     matrix = TransformMatrix2D(values);
+                                    connect(calc, &Calculator::CalculatedOrientation, this, &Myszka::ReadOrientation);
                                     /*setAttribute(Qt::WA_OpaquePaintEvent); 
                                     setAttribute(Qt::WA_NoSystemBackground);*/ };
     TransformMatrix2D GetMatrix() const{
@@ -27,8 +29,8 @@ class Myszka: public QWidget{
     };
     protected:
     virtual void paintEvent(QPaintEvent *event) override;
-    public slots:
-    void ReadFromReader(QString& data);
+    private slots: //czemu ten jest publiczny?
+    void ReadOrientation(QMatrix3x3& orientation);
 };
 
 

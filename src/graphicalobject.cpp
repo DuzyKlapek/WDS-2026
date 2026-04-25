@@ -19,27 +19,13 @@ void Myszka::paintEvent(QPaintEvent *event) {
     painter.drawRect(-side / 2.0, -side / 2.0, side, side); // lol??????
 }
 
-void Myszka::SetMatrix(QString& data){
-    QTextStream data_stream(&data);
-    double values[12];
-    for (double &value: values){ //dziwne? czemu nie bezpośrednio do values?
-        data_stream >> value;
-    }
-    
-    matrix(0,0) = values[0];
-    matrix(0,1) = values[3]; 
-    matrix(1,0) = values[1];
-    matrix(1,1) = values[4];
-
-    
-    matrix(2,0) = TransScale * values[9]; 
-    matrix(2,1) = - TransScale * values[10];
-    matrix(2,2) = 1.0; 
-    matrix(0,2) = 0.0;
-    matrix(1,2) = 0.0;
+void Myszka::SetMatrix(QMatrix3x3& orientation){
+   for (int i = 0; i < 2; ++i)
+   for (int j = 0; j < 2; ++j)
+      matrix(i, j) = orientation(i, j); 
 }
 
-void Myszka::ReadFromReader(QString& data){
-    SetMatrix(data);
+void Myszka::ReadOrientation(QMatrix3x3& orientation){
+    SetMatrix(orientation);
     this->update();
 }

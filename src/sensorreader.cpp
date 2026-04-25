@@ -24,10 +24,8 @@ SensorReader::~SensorReader(){
     }
 }
 
-bool SensorReader::Check_CRC(QString& data, QString& data_to_send){
-        data_to_send = data.left(data.length() - 8).trimmed();
-        QString crc = data.right(8);
-        QByteArray dataBytes = data_to_send.toUtf8();
+bool SensorReader::Check_CRC(QString& data,QString& crc){ 
+        QByteArray dataBytes = data.toUtf8();
         unsigned long calculatedCrc = crc32(0L, Z_NULL, 0);
         calculatedCrc = crc32(calculatedCrc, (const Bytef*)dataBytes.data(), dataBytes.length());
         bool ok;
@@ -36,15 +34,19 @@ bool SensorReader::Check_CRC(QString& data, QString& data_to_send){
         return receivedCrc == calculatedCrc; 
 }   
 
+bool SensorReader::ParseData(QString& QSdata){
+    if (!QSdata.startsWith('X')) return false;
+    QSdata.remove(0,2);
+    QString crc = QSdata.right(8);
+    QSdata.chop(9);
+    if(!Check_CRC(QSdata,crc)) return false;
+    return true;
+}
+
 void SensorReader::ReadSensorData(){
-    QByteArray data = serial->readAll(); 
-    if(data.isEmpty()) return;
-    
-    QString sensorValue = QString::fromUtf8(data).trimmed();
-    QString data_to_send;
-    if(Check_CRC(sensorValue,data_to_send)) emit ReceivedSensorData(data_to_send);
-    else qDebug () << "Błąd przesyłania danych";
-    qDebug() << "RAW DATA:" << data;
+    QByteArray data = serial->readAll();
+    QString QSdata = QString::fromUtf8(data).trimmed();
+    if(ParseData(QSdata)) {qDebug()<<QSdata; emit ReceivedSensorData(QSdata);}
 }
 
 bool SensorReader::BeginConnection(){

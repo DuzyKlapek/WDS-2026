@@ -12,7 +12,10 @@ add_executable(wds-2026 src/main.cpp
                         src/oknomanipulatora.cpp
                         src/sensorreader.cpp
                         src/graphicalobject.cpp
+                        src/calculator.cpp
                         inc/oknomanipulatora.hh
                         inc/sensorreader.hh
-                        inc/graphicalobject.hh)
-target_link_libraries(wds-2026 PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets Qt6::SerialPort ZLIB::ZLIB)
+                        inc/graphicalobject.hh
+                        inc/calculator.hh)
+target_include_directories(wds-2026 PRIVATE /usr/local/include/RTIMULib)
+target_link_libraries(wds-2026 PRIVATE Qt6::Core Qt6::Gui Qt6::Widgets Qt6::SerialPort ZLIB::ZLIB RTIMULib)

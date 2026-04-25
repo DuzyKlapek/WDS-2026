@@ -1,0 +1,153 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>wds-2026: Plik źródłowy sensorreader.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">wds-2026
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Wygenerowano przez Doxygen 1.9.8 -->
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',false,false,'search.php','Szukaj');
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('sensorreader_8cpp_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">sensorreader.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="sensorreader_8cpp.html">Idź do dokumentacji tego pliku.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#include &quot;../inc/sensorreader.hh&quot;</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="comment">/*</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment">Prawdopodobnie chcemy wszystkie parametry brać jako argumenty wywołania konstruktora</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment">*/</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="foldopen" id="foldopen00007" data-start="{" data-end="}">
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="classSensorReader.html#a8e6049bc23a6549955d4c8a8107ba5a6">    7</a></span><a class="code hl_function" href="classSensorReader.html#a8e6049bc23a6549955d4c8a8107ba5a6">SensorReader::SensorReader</a>(QWidget* parent){</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>    this-&gt;setParent(parent);</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a> = <span class="keyword">new</span> QSerialPort(<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>    <a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;setPortName(<span class="stringliteral">&quot;/dev/ttyACM0&quot;</span>);</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    <a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;setBaudRate(QSerialPort::Baud115200);</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;setDataBits(QSerialPort::Data8);</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;setParity(QSerialPort::NoParity);</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;setStopBits(QSerialPort::OneStop);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;setFlowControl(QSerialPort::NoFlowControl);</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    connect(<a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>,&amp;QSerialPort::readyRead,<span class="keyword">this</span>,&amp;<a class="code hl_slot" href="classSensorReader.html#ac838ff1958f7f0835d8723b44d41c674">SensorReader::ReadSensorData</a>);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>}</div>
+</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="}">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classSensorReader.html#aaa434a375e5b76572c2a770a9bb47e4f">   20</a></span><a class="code hl_function" href="classSensorReader.html#aaa434a375e5b76572c2a770a9bb47e4f">SensorReader::~SensorReader</a>(){</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>     <span class="keywordflow">if</span> (<a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;isOpen()) {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>        std::cout&lt;&lt;<span class="stringliteral">&quot;Zamknięto połączenie&quot;</span>&lt;&lt;std::endl;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>        <a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;close();</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    }</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>}</div>
+</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="}">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classSensorReader.html#aa60016540f30f5cf1f47a7cb8988dd80">   27</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classSensorReader.html#aa60016540f30f5cf1f47a7cb8988dd80">SensorReader::Check_CRC</a>(QString&amp; data, QString&amp; data_to_send){</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        data_to_send = data.left(data.length() - 8).trimmed();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        QString crc = data.right(8);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        QByteArray dataBytes = data_to_send.toUtf8();</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> calculatedCrc = crc32(0L, Z_NULL, 0);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        calculatedCrc = crc32(calculatedCrc, (<span class="keyword">const</span> Bytef*)dataBytes.data(), dataBytes.length());</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keywordtype">bool</span> ok;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> receivedCrc = crc.toUInt(&amp;ok, 16);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordflow">if</span>(!ok) <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordflow">return</span> receivedCrc == calculatedCrc; </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>}   </div>
+</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="}">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classSensorReader.html#ac838ff1958f7f0835d8723b44d41c674">   39</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classSensorReader.html#ac838ff1958f7f0835d8723b44d41c674">SensorReader::ReadSensorData</a>(){</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    QByteArray data = <a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;readAll(); </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordflow">if</span>(data.isEmpty()) <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    QString sensorValue = QString::fromUtf8(data).trimmed();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    QString data_to_send;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordflow">if</span>(<a class="code hl_function" href="classSensorReader.html#aa60016540f30f5cf1f47a7cb8988dd80">Check_CRC</a>(sensorValue,data_to_send)) emit <a class="code hl_signal" href="classSensorReader.html#a954062ed2a1631763f396193227fd3e8">ReceivedSensorData</a>(data_to_send);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keywordflow">else</span> qDebug () &lt;&lt; <span class="stringliteral">&quot;Błąd przesyłania danych&quot;</span>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    qDebug() &lt;&lt; <span class="stringliteral">&quot;RAW DATA:&quot;</span> &lt;&lt; data;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>}</div>
+</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classSensorReader.html#ac299fbae7750ebbafd8ef47e2f49939e">   50</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classSensorReader.html#ac299fbae7750ebbafd8ef47e2f49939e">SensorReader::BeginConnection</a>(){</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;open(QIODevice::ReadOnly)) {</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <a class="code hl_variable" href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">serial</a>-&gt;setDataTerminalReady(<span class="keyword">true</span>); </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    }</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>}</div>
+</div>
+<div class="ttc" id="aclassSensorReader_html_a892997d9ad8fc36cc6f4aa4fa879ea72"><div class="ttname"><a href="classSensorReader.html#a892997d9ad8fc36cc6f4aa4fa879ea72">SensorReader::serial</a></div><div class="ttdeci">QSerialPort * serial</div><div class="ttdef"><b>Definition</b> <a href="sensorreader_8hh_source.html#l00011">sensorreader.hh:11</a></div></div>
+<div class="ttc" id="aclassSensorReader_html_a8e6049bc23a6549955d4c8a8107ba5a6"><div class="ttname"><a href="classSensorReader.html#a8e6049bc23a6549955d4c8a8107ba5a6">SensorReader::SensorReader</a></div><div class="ttdeci">SensorReader(QWidget *parent=nullptr)</div><div class="ttdef"><b>Definition</b> <a href="sensorreader_8cpp_source.html#l00007">sensorreader.cpp:7</a></div></div>
+<div class="ttc" id="aclassSensorReader_html_a954062ed2a1631763f396193227fd3e8"><div class="ttname"><a href="classSensorReader.html#a954062ed2a1631763f396193227fd3e8">SensorReader::ReceivedSensorData</a></div><div class="ttdeci">void ReceivedSensorData(QString &amp;data)</div><div class="ttdef"><b>Definition</b> <a href="moc__sensorreader_8cpp_source.html#l00158">moc_sensorreader.cpp:158</a></div></div>
+<div class="ttc" id="aclassSensorReader_html_aa60016540f30f5cf1f47a7cb8988dd80"><div class="ttname"><a href="classSensorReader.html#aa60016540f30f5cf1f47a7cb8988dd80">SensorReader::Check_CRC</a></div><div class="ttdeci">bool Check_CRC(QString &amp;data, QString &amp;data_to_send)</div><div class="ttdef"><b>Definition</b> <a href="sensorreader_8cpp_source.html#l00027">sensorreader.cpp:27</a></div></div>
+<div class="ttc" id="aclassSensorReader_html_aaa434a375e5b76572c2a770a9bb47e4f"><div class="ttname"><a href="classSensorReader.html#aaa434a375e5b76572c2a770a9bb47e4f">SensorReader::~SensorReader</a></div><div class="ttdeci">~SensorReader()</div><div class="ttdef"><b>Definition</b> <a href="sensorreader_8cpp_source.html#l00020">sensorreader.cpp:20</a></div></div>
+<div class="ttc" id="aclassSensorReader_html_ac299fbae7750ebbafd8ef47e2f49939e"><div class="ttname"><a href="classSensorReader.html#ac299fbae7750ebbafd8ef47e2f49939e">SensorReader::BeginConnection</a></div><div class="ttdeci">bool BeginConnection()</div><div class="ttdef"><b>Definition</b> <a href="sensorreader_8cpp_source.html#l00050">sensorreader.cpp:50</a></div></div>
+<div class="ttc" id="aclassSensorReader_html_ac838ff1958f7f0835d8723b44d41c674"><div class="ttname"><a href="classSensorReader.html#ac838ff1958f7f0835d8723b44d41c674">SensorReader::ReadSensorData</a></div><div class="ttdeci">void ReadSensorData()</div><div class="ttdef"><b>Definition</b> <a href="sensorreader_8cpp_source.html#l00039">sensorreader.cpp:39</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a class="el" href="sensorreader_8cpp.html">sensorreader.cpp</a></li>
+    <li class="footer">Wygenerowano przez <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>
