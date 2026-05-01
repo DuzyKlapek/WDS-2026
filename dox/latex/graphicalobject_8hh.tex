@@ -1,10 +1,16 @@
 \doxysection{Dokumentacja pliku graphicalobject.\+hh}
 \hypertarget{graphicalobject_8hh}{}\label{graphicalobject_8hh}\index{graphicalobject.hh@{graphicalobject.hh}}
+
+
+Definicja klasy \doxylink{classMyszka}{Myszka} (obiekt graficzny)  
+
+
 {\ttfamily \#include $<$QWidget$>$}\newline
 {\ttfamily \#include $<$QPainter$>$}\newline
 {\ttfamily \#include $<$QGeneric\+Matrix$>$}\newline
 {\ttfamily \#include $<$iostream$>$}\newline
 {\ttfamily \#include $<$QText\+Stream$>$}\newline
+{\ttfamily \#include "{}calculator.\+hh"{}}\newline
 Wykres zależności załączania dla graphicalobject.\+hh\+:
 % FIG 0
 Ten wykres pokazuje, które pliki bezpośrednio lub pośrednio załączają ten plik\+:
@@ -13,7 +19,7 @@ Ten wykres pokazuje, które pliki bezpośrednio lub pośrednio załączają ten 
 \begin{DoxyCompactItemize}
 \item 
 class \mbox{\hyperlink{classMyszka}{Myszka}}
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Klasa odpowiadająca za graficzną reprezentację orientacji obiektu. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Definicje}
 \begin{DoxyCompactItemize}
 \item 
@@ -22,13 +28,20 @@ class \mbox{\hyperlink{classMyszka}{Myszka}}
 \doxysubsubsection*{Definicje typów}
 \begin{DoxyCompactItemize}
 \item 
-typedef QGeneric\+Matrix$<$ 3, 3, double $>$ \mbox{\hyperlink{graphicalobject_8hh_aacffaa11d315d31dff959163a2995b67}{Transform\+Matrix2D}}
+typedef QGeneric\+Matrix$<$ 3, 3, float $>$ \mbox{\hyperlink{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb}{Transform\+Matrix2D}}
 \end{DoxyCompactItemize}
 \doxysubsubsection*{Funkcje}
 \begin{DoxyCompactItemize}
 \item 
-std\+::ostream \& \mbox{\hyperlink{graphicalobject_8hh_adb2e45c4c294ba11e7bf259982e5816a}{operator$<$$<$}} (std\+::ostream \&ostr, const \mbox{\hyperlink{graphicalobject_8hh_aacffaa11d315d31dff959163a2995b67}{Transform\+Matrix2D}} \&matrix)
-\end{DoxyCompactItemize}
+std\+::ostream \& \mbox{\hyperlink{graphicalobject_8hh_adb2e45c4c294ba11e7bf259982e5816a}{operator$<$$<$}} (std\+::ostream \&ostr, const \mbox{\hyperlink{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb}{Transform\+Matrix2D}} \&matrix)
+\begin{DoxyCompactList}\small\item\em Przeciążenie operatora strumieniowego dla macierzy transformacji. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Opis szczegółowy}
+Plik zawiera definicję klasy \doxylink{classMyszka}{Myszka}, która pełni rolę tymczasowej wizualizacji manipulatora. Klasa ta jest odpowiedzialna za renderowanie obiektu graficznego na podstawie przeliczonej macierzy orientacji z \doxylink{classCalculator}{Calculator}. 
+
+Definicja w pliku \mbox{\hyperlink{graphicalobject_8hh_source}{graphicalobject.\+hh}}.
+
 
 
 \doxysubsection{Dokumentacja definicji}
@@ -38,22 +51,22 @@ std\+::ostream \& \mbox{\hyperlink{graphicalobject_8hh_adb2e45c4c294ba11e7bf2599
 \doxysubsubsection{\texorpdfstring{TransScale}{TransScale}}
 {\footnotesize\ttfamily \#define Trans\+Scale~1000}
 
+Przeskalowanie wartości translacji dla celów wizualizacji 
 
-
-Definicja w linii \mbox{\hyperlink{graphicalobject_8hh_source_l00011}{11}} pliku \mbox{\hyperlink{graphicalobject_8hh_source}{graphicalobject.\+hh}}.
+Definicja w linii \mbox{\hyperlink{graphicalobject_8hh_source_l00021}{21}} pliku \mbox{\hyperlink{graphicalobject_8hh_source}{graphicalobject.\+hh}}.
 
 
 
 \doxysubsection{Dokumentacja definicji typów}
-\Hypertarget{graphicalobject_8hh_aacffaa11d315d31dff959163a2995b67}\label{graphicalobject_8hh_aacffaa11d315d31dff959163a2995b67} 
+\Hypertarget{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb}\label{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb} 
 \index{graphicalobject.hh@{graphicalobject.hh}!TransformMatrix2D@{TransformMatrix2D}}
 \index{TransformMatrix2D@{TransformMatrix2D}!graphicalobject.hh@{graphicalobject.hh}}
 \doxysubsubsection{\texorpdfstring{TransformMatrix2D}{TransformMatrix2D}}
-{\footnotesize\ttfamily typedef QGeneric\+Matrix$<$3, 3, double$>$ \mbox{\hyperlink{graphicalobject_8hh_aacffaa11d315d31dff959163a2995b67}{Transform\+Matrix2D}}}
+{\footnotesize\ttfamily typedef QGeneric\+Matrix$<$3, 3, float$>$ \mbox{\hyperlink{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb}{Transform\+Matrix2D}}}
 
+Definicja typu macierzy transformacji 2D (3x3 float) 
 
-
-Definicja w linii \mbox{\hyperlink{graphicalobject_8hh_source_l00012}{12}} pliku \mbox{\hyperlink{graphicalobject_8hh_source}{graphicalobject.\+hh}}.
+Definicja w linii \mbox{\hyperlink{graphicalobject_8hh_source_l00024}{24}} pliku \mbox{\hyperlink{graphicalobject_8hh_source}{graphicalobject.\+hh}}.
 
 
 
@@ -62,9 +75,19 @@ Definicja w linii \mbox{\hyperlink{graphicalobject_8hh_source_l00012}{12}} pliku
 \index{graphicalobject.hh@{graphicalobject.hh}!operator$<$$<$@{operator$<$$<$}}
 \index{operator$<$$<$@{operator$<$$<$}!graphicalobject.hh@{graphicalobject.hh}}
 \doxysubsubsection{\texorpdfstring{operator$<$$<$()}{operator<<()}}
-{\footnotesize\ttfamily std\+::ostream \& operator$<$$<$ (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{ostr,  }\item[{const \mbox{\hyperlink{graphicalobject_8hh_aacffaa11d315d31dff959163a2995b67}{Transform\+Matrix2D}} \&}]{matrix }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily std\+::ostream \& operator$<$$<$ (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{ostr,  }\item[{const \mbox{\hyperlink{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb}{Transform\+Matrix2D}} \&}]{matrix }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
 
 
+\begin{DoxyParams}[1]{Parametry}
+\mbox{\texttt{ in,out}}  & {\em ostr} & -\/ strumień wyjściowy. \\
+\hline
+\mbox{\texttt{ in}}  & {\em matrix} & -\/ macierz do wypisania. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+Referencja do strumienia wyjściowego. 
+\end{DoxyReturn}
 
-Definicja w linii \mbox{\hyperlink{graphicalobject_8hh_source_l00035}{35}} pliku \mbox{\hyperlink{graphicalobject_8hh_source}{graphicalobject.\+hh}}.
+
+Definicja w linii \mbox{\hyperlink{graphicalobject_8hh_source_l00088}{88}} pliku \mbox{\hyperlink{graphicalobject_8hh_source}{graphicalobject.\+hh}}.
 

@@ -5,11 +5,15 @@ digraph "SensorReader::SensorReader"
   edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
   node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
   rankdir="LR";
-  Node1 [id="Node000001",label="SensorReader::SensorReader",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip=" "];
-  Node1 -> Node2 [id="edge4_Node000001_Node000002",color="steelblue1",style="solid",tooltip=" "];
-  Node2 [id="Node000002",label="SensorReader::ReadSensorData",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classSensorReader.html#ac838ff1958f7f0835d8723b44d41c674",tooltip=" "];
-  Node2 -> Node3 [id="edge5_Node000002_Node000003",color="steelblue1",style="solid",tooltip=" "];
-  Node3 [id="Node000003",label="SensorReader::Check_CRC",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classSensorReader.html#aa60016540f30f5cf1f47a7cb8988dd80",tooltip=" "];
-  Node2 -> Node4 [id="edge6_Node000002_Node000004",color="steelblue1",style="solid",tooltip=" "];
-  Node4 [id="Node000004",label="SensorReader::ReceivedSensorData",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classSensorReader.html#a954062ed2a1631763f396193227fd3e8",tooltip=" "];
+  Node1 [id="Node000001",label="SensorReader::SensorReader",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Konstruktor klasy SensorReader. Inicjalizuje ustawienia portu szeregowego (baudrate,..."];
+  Node1 -> Node2 [id="edge6_Node000001_Node000002",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="SensorReader::ReadSensorData",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classSensorReader.html#ac838ff1958f7f0835d8723b44d41c674",tooltip="Slot wywoływany automatycznie przy nadejściu nowych danych na port."];
+  Node2 -> Node3 [id="edge7_Node000002_Node000003",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="SensorReader::ParseData",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classSensorReader.html#ac11119ecfeb1c3abe0fca2d0eb07fa12",tooltip="Dokonuje wstępnej analizy odebranego ciągu znaków."];
+  Node3 -> Node4 [id="edge8_Node000003_Node000004",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="SensorReader::Check_CRC",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classSensorReader.html#a7b4039bdb9cecff090a4bdf4cc8d90a2",tooltip="Sprawdza zgodność odebranej sumy kontrolnej."];
+  Node4 -> Node5 [id="edge9_Node000004_Node000005",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="SensorReader::compute_crc8",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classSensorReader.html#a383c22b04f2bd2abab286088a656bb53",tooltip="Implementacja algorytmu CRC-8."];
+  Node2 -> Node6 [id="edge10_Node000002_Node000006",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="SensorReader::ReceivedSensorData",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classSensorReader.html#a954062ed2a1631763f396193227fd3e8",tooltip="Sygnał emitujący zweryfikowane dane sensorów."];
 }

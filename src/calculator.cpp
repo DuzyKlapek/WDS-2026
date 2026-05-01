@@ -1,59 +1,21 @@
 #include "../inc/calculator.hh"
-
-/*void Calculator::ReadFromReader(QString& data){
-    QTextStream strm(&data);
-    strm>>ax>>ay>>az>>gx>>gy>>gz>>mx>>my>>mz;
-    Calculator::CalculateOrientation();
-}
-
-void Calculator::CalculateOrientation(){
-    
-    
-    
-    
-    
-    QString s = QString("%1 %2 %3 %4 %5 %6 %7 %8 %9")
-          .arg(ax).arg(ay).arg(az).arg(gx).arg(gy).arg(gz).arg(mx).arg(my).arg(mz);
-    emit CalculatedOrientation(s);
-}*/
-
-
-
-
-
-
-
-
-//=============================================================================================================
-
-#include "../inc/calculator.hh"
 #include <QDebug>
 
 Calculator::Calculator(SensorReader* pSReader, QObject* parent) : QObject(parent) {
     m_settings = new RTIMUSettings("RTIMULib");
-
-    m_imu = RTIMU::createIMU(m_settings);
-
-    if(m_imu){
-        m_imu->IMUInit();
-    }
-    else{
-        qDebug()<<"RTIMULib: błąd inicjalizacji";
-    }
     m_fusion = new RTFusionRTQF();
     m_fusion->setSlerpPower(0.02f);
     connect(pSReader, &SensorReader::ReceivedSensorData, this, &Calculator::ReadFromReader);
 }
 
 Calculator::~Calculator() {
-    delete m_imu;
     delete m_settings;
     delete m_fusion;
 }
 
 void Calculator::ReadFromReader(QString& data) {
     QTextStream strm(&data);
-    strm >> ax >> ay >> az >> gx >> gy >> gz >> mx >> my >> mz;
+    strm >> is_moving >> ax >> ay >> az >> gx >> gy >> gz >> mx >> my >> mz;
     
     CalculateOrientation();
 }

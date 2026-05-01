@@ -1,0 +1,13 @@
+digraph "Calculator::CalculateOrientation"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="Calculator::CalculateOrientation",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Wyznacza orientację i emituje sygnał CalulatedOrientation."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="Calculator::ReadFromReader",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classCalculator.html#ac6a17e97539dc451b79672a6216cfbd7",tooltip="Slot obsługujący surowe dane tekstowe. Odczytuje wartości liczbowe ze strumienia i wywołuje Calculate..."];
+  Node2 -> Node3 [id="edge2_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="Calculator::Calculator",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$classCalculator.html#a80166382e76a4afdf0f7c0f22a54bbf1",tooltip="Inicjalizuje połączenie między SensorReader a Calculator oraz ustawia zmienne biblioteki RTIMULib."];
+}

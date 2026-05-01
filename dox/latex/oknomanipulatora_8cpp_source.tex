@@ -5,45 +5,51 @@
 \DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00001}00001\ \textcolor{preprocessor}{\#include\ "{}../inc/oknomanipulatora.hh"{}}}
 \DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00002}00002\ \textcolor{preprocessor}{\#include\ "{}../inc/sensorreader.hh"{}}}
 \DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00003}00003\ \textcolor{preprocessor}{\#include\ "{}../inc/graphicalobject.hh"{}}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <QDebug>}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <QFont>}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <iostream>}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00007}00007\ \textcolor{preprocessor}{\#include\ <QLayout>}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00008}00008\ \textcolor{preprocessor}{\#include\ <QPushButton>}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00009}00009\ }
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00010}\mbox{\hyperlink{classOknoManipulatora_a5f8366957bdfa020e7c9665cf037b8b1}{00010}}\ \mbox{\hyperlink{classOknoManipulatora_a5f8366957bdfa020e7c9665cf037b8b1}{OknoManipulatora::OknoManipulatora}}(QWidget\ *parent)}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00011}00011\ \ \ \ \ :\ QWidget(parent)}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00012}00012\ \{}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00013}00013\ \ \ \ \ QHBoxLayout\ *wWZarzadca\ =\ \textcolor{keyword}{new}\ QHBoxLayout(\textcolor{keyword}{this});}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00014}00014\ \ \ \ \ \textcolor{comment}{/*sensorLabel\ =\ new\ QLabel("{}Oczekiwanie\ na\ dane"{},\ this);\ //\ zmieni\ się\ na\ tworzenie\ myszki}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00015}00015\ \textcolor{comment}{\ \ \ \ sensorLabel-\/>setAlignment(Qt::AlignCenter);}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00016}00016\ \textcolor{comment}{\ \ \ \ }}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00017}00017\ \textcolor{comment}{\ \ \ \ QFont\ font\ =\ sensorLabel-\/>font();}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00018}00018\ \textcolor{comment}{\ \ \ \ font.setPointSize(18);}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00019}00019\ \textcolor{comment}{\ \ \ \ font.setBold(true);}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00020}00020\ \textcolor{comment}{\ \ \ \ sensorLabel-\/>setFont(font);*/}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00021}00021\ \ \ \ \ }
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00022}00022\ \ \ \ \ \mbox{\hyperlink{classOknoManipulatora_a0cf3c88af31a763d44c36282d8775fc3}{myszka}}\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{classMyszka}{Myszka}}(\textcolor{keyword}{this});}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00023}00023\ \ \ \ \ \textcolor{comment}{//wWZarzadca-\/>addWidget(sensorLabel);}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00024}00024\ \ \ \ \ wWZarzadca-\/>addWidget(\mbox{\hyperlink{classOknoManipulatora_a0cf3c88af31a763d44c36282d8775fc3}{myszka}});}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00025}00025\ \ \ \ \ \mbox{\hyperlink{classSensorReader}{SensorReader}}*\ pSReader\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{classSensorReader}{SensorReader}}(\textcolor{keyword}{this});}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00026}00026\ \ \ \ \ \textcolor{keywordflow}{while}(!pSReader-\/>\mbox{\hyperlink{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e}{BeginConnection}}())\{}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00027}00027\ \ \ \ \ \ \ \ \ std::cerr<<\textcolor{stringliteral}{"{}Oczekiwanie..."{}}<<std::endl;}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00028}00028\ \ \ \ \ \ \ \ \ \textcolor{comment}{//sleep?}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00029}00029\ \ \ \ \ \}\ \ }
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00030}00030\ \ \ \ \ connect(pSReader,\ \&\mbox{\hyperlink{classSensorReader_a954062ed2a1631763f396193227fd3e8}{SensorReader::ReceivedSensorData}}\ ,\textcolor{keyword}{this},\ \&\mbox{\hyperlink{classOknoManipulatora_a0d27ac732e6b4cea339b68689f071862}{OknoManipulatora::DisplaySensorData}});}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00031}00031\ \ \ \ \ connect(pSReader,\&\mbox{\hyperlink{classSensorReader_a954062ed2a1631763f396193227fd3e8}{SensorReader::ReceivedSensorData}},\mbox{\hyperlink{classOknoManipulatora_a0cf3c88af31a763d44c36282d8775fc3}{myszka}},\&\mbox{\hyperlink{classMyszka_a78fee545ccd5bc37501d6997afac2ac5}{Myszka::ReadFromReader}});}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00032}00032\ \}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00033}00033\ }
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00034}\mbox{\hyperlink{classOknoManipulatora_a0d27ac732e6b4cea339b68689f071862}{00034}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classOknoManipulatora_a0d27ac732e6b4cea339b68689f071862}{OknoManipulatora::DisplaySensorData}}(QString\ \&data)}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00035}00035\ \{}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00036}00036\ \ \ \ \ \textcolor{comment}{//\ Ustawiamy\ tekst\ w\ labelu}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00037}00037\ \ \ \ \ \textcolor{comment}{//sensorLabel-\/>setText(data);\ //zmieni\ się\ na\ myszka.rotate()}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00038}00038\ \ \ \ \ std::cout<<\mbox{\hyperlink{classOknoManipulatora_a0cf3c88af31a763d44c36282d8775fc3}{myszka}}-\/>\mbox{\hyperlink{classMyszka_a11f3eb4890df018f380cdbd255d44159}{GetMatrix}}();}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00039}00039\ \}}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00040}00040\ }
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00041}\mbox{\hyperlink{classOknoManipulatora_aa0acefc66cbca77e53c3c25567255a2b}{00041}}\ \mbox{\hyperlink{classOknoManipulatora_aa0acefc66cbca77e53c3c25567255a2b}{OknoManipulatora::\string~OknoManipulatora}}()}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00042}00042\ \{}
-\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00043}00043\ \}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00004}00004\ \textcolor{preprocessor}{\#include\ "{}../inc/calculator.hh"{}}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <QDebug>}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <QFont>}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00007}00007\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00008}00008\ \textcolor{preprocessor}{\#include\ <QLayout>}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00009}00009\ \textcolor{preprocessor}{\#include\ <QPushButton>}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00011}\mbox{\hyperlink{classOknoManipulatora_a5f8366957bdfa020e7c9665cf037b8b1}{00011}}\ \mbox{\hyperlink{classOknoManipulatora_a5f8366957bdfa020e7c9665cf037b8b1}{OknoManipulatora::OknoManipulatora}}(QWidget\ *parent)}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00012}00012\ \ \ \ \ :\ QWidget(parent)}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00013}00013\ \{}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00014}00014\ \ \ \ \ QHBoxLayout\ *wWZarzadca\ =\ \textcolor{keyword}{new}\ QHBoxLayout(\textcolor{keyword}{this});}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00015}00015\ \ \ \ \ \textcolor{comment}{//sensorLabel\ =\ new\ QLabel("{}Oczekiwanie\ na\ dane"{},\ this);\ //\ zmieni\ się\ na\ tworzenie\ myszki}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00016}00016\ \ \ \ \ \textcolor{comment}{//sensorLabel-\/>setAlignment(Qt::AlignCenter);}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00017}00017\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00018}00018\ \ \ \ \ \textcolor{comment}{/*QFont\ font\ =\ sensorLabel-\/>font();}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00019}00019\ \textcolor{comment}{\ \ \ \ font.setPointSize(18);}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00020}00020\ \textcolor{comment}{\ \ \ \ font.setBold(true);}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00021}00021\ \textcolor{comment}{\ \ \ \ sensorLabel-\/>setFont(font);*/}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00022}00022\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00023}00023\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00024}00024\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00025}00025\ \ \ \ \ \textcolor{comment}{//wWZarzadca-\/>addWidget(sensorLabel);}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00026}00026\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00027}00027\ \ \ \ \ \mbox{\hyperlink{classSensorReader}{SensorReader}}*\ pSReader\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{classSensorReader}{SensorReader}}(\textcolor{keyword}{this});}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00028}00028\ \ \ \ \ \mbox{\hyperlink{classCalculator}{Calculator}}*\ pCalculator\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{classCalculator}{Calculator}}(pSReader,\textcolor{keyword}{this});}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00029}00029\ \ \ \ \ \mbox{\hyperlink{classOknoManipulatora_a0cf3c88af31a763d44c36282d8775fc3}{myszka}}\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{classMyszka}{Myszka}}(pCalculator,\textcolor{keyword}{this});}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00030}00030\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00031}00031\ \ \ \ \ wWZarzadca-\/>addWidget(\mbox{\hyperlink{classOknoManipulatora_a0cf3c88af31a763d44c36282d8775fc3}{myszka}});}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00032}00032\ \ \ \ \ \textcolor{keywordflow}{while}(!pSReader-\/>\mbox{\hyperlink{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e}{BeginConnection}}())\{}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00033}00033\ \ \ \ \ \ \ \ \ std::cerr<<\textcolor{stringliteral}{"{}Oczekiwanie..."{}}<<std::endl;}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00034}00034\ \ \ \ \ \ \ \ \ \textcolor{comment}{//sleep?}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00035}00035\ \ \ \ \ \}\ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00036}00036\ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00037}00037\ \}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00038}00038\ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00039}\mbox{\hyperlink{classOknoManipulatora_a0d27ac732e6b4cea339b68689f071862}{00039}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classOknoManipulatora_a0d27ac732e6b4cea339b68689f071862}{OknoManipulatora::DisplaySensorData}}(QString\ \&data)}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00040}00040\ \{}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00041}00041\ \ \ \ \ \textcolor{comment}{//\ Ustawiamy\ tekst\ w\ labelu}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00042}00042\ \ \ \ \ \textcolor{comment}{//sensorLabel-\/>setText(data);//zmieni\ się\ na\ myszka.rotate()}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00043}00043\ \ \ \ \ this-\/>update();}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00044}00044\ \ \ \ \ \textcolor{comment}{//std::cout<<myszka-\/>GetMatrix();}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00045}00045\ \}}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00046}00046\ }
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00047}\mbox{\hyperlink{classOknoManipulatora_aa0acefc66cbca77e53c3c25567255a2b}{00047}}\ \mbox{\hyperlink{classOknoManipulatora_aa0acefc66cbca77e53c3c25567255a2b}{OknoManipulatora::\string~OknoManipulatora}}()}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00048}00048\ \{}
+\DoxyCodeLine{\Hypertarget{oknomanipulatora_8cpp_source_l00049}00049\ \}}
 
 \end{DoxyCode}

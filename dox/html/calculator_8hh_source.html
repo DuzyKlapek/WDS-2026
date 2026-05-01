@@ -1,0 +1,143 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>wds-2026: Plik źródłowy calculator.hh</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">wds-2026
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Wygenerowano przez Doxygen 1.9.8 -->
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',false,false,'search.php','Szukaj');
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('calculator_8hh_source.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">calculator.hh</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="calculator_8hh.html">Idź do dokumentacji tego pliku.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef CALCULATOR_HH</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define CALCULATOR_HH</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;QDateTime&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &lt;QWidget&gt;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;QPainter&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &lt;QGenericMatrix&gt;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#include &lt;QTextStream&gt;</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="preprocessor">#include &lt;RTIMULib.h&gt;</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">#include &lt;RTMath.h&gt;</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor">#include&quot;<a class="code" href="sensorreader_8hh.html">sensorreader.hh</a>&quot;</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="preprocessor">#include &quot;RTFusionRTQF.h&quot;</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="calculator_8hh.html#a12c7b17bb03dc66dac226cdfe74f3c2d">   27</a></span><span class="preprocessor">#define ACC_SCALE 9.81f/4096.0f</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="calculator_8hh.html#a0e71043093f061901ac5543f9e736a4d">   28</a></span><span class="preprocessor">#define GYR_SCALE (M_PI/180.0f)/(131.072f)</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="calculator_8hh.html#af91ea782523c15cb13ede694b43d1510">   29</a></span><span class="preprocessor">#define MAG_SCALE 0.015f</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="};">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classCalculator.html">   39</a></span><span class="keyword">class </span><a class="code hl_class" href="classCalculator.html">Calculator</a>: <span class="keyword">public</span> QObject{</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    Q_OBJECT</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="classCalculator.html#a3d7f20a0c86a81276a6f11f17d12a2ea">   42</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="classCalculator.html#a3d7f20a0c86a81276a6f11f17d12a2ea">ax</a>,<a class="code hl_variable" href="classCalculator.html#ad42b2680fd3a80236bf9dce68ccbf559">ay</a>,<a class="code hl_variable" href="classCalculator.html#a4d68e074519db290a864dd36b48e6f78">az</a>;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classCalculator.html#af75427ba13e92eb98e114db2b3c55ce4">   44</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="classCalculator.html#af75427ba13e92eb98e114db2b3c55ce4">gx</a>,<a class="code hl_variable" href="classCalculator.html#a26dc9ec073390185275751aaa18a93d8">gy</a>,<a class="code hl_variable" href="classCalculator.html#a3e3293a5f5743be42d5d8dcea078bf15">gz</a>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="classCalculator.html#a4745ede4f6bab4989ba0a931c9032402">   46</a></span>    <span class="keywordtype">float</span> <a class="code hl_variable" href="classCalculator.html#a4745ede4f6bab4989ba0a931c9032402">mx</a>,<a class="code hl_variable" href="classCalculator.html#a627b06a21510db69f75e8d1d602617be">my</a>,<a class="code hl_variable" href="classCalculator.html#a7256f68f1dcb217914d6c3ffb217942e">mz</a>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classCalculator.html#a4b815ca98cdd9d11f7da06306ce96060">   48</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classCalculator.html#a4b815ca98cdd9d11f7da06306ce96060">is_moving</a>;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classCalculator.html#ac385a41e8f8eb0ec16b28e129698e482">   50</a></span>    RTIMUSettings *<a class="code hl_variable" href="classCalculator.html#ac385a41e8f8eb0ec16b28e129698e482">m_settings</a>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="classCalculator.html#a19d2a680f0f691e5fbb9a1ae9d7f5577">   52</a></span>    RTIMU *<a class="code hl_variable" href="classCalculator.html#a19d2a680f0f691e5fbb9a1ae9d7f5577">m_imu</a>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="classCalculator.html#a47d14161fa8a1d6eb86a3e4796db638e">   54</a></span>    RTFusionRTQF *<a class="code hl_variable" href="classCalculator.html#a47d14161fa8a1d6eb86a3e4796db638e">m_fusion</a>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_class" href="classCalculator.html">Calculator</a>(<a class="code hl_class" href="classSensorReader.html">SensorReader</a>* pSReader,QObject* parent =<span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <a class="code hl_function" href="classCalculator.html#a9c678d9836eecf03a5584dde3aedbbbc">~Calculator</a>();</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classCalculator.html#aea92a085e5c864ef04a3fd60444146e9">CalculateOrientation</a>();</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keyword">private</span> slots:</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        <span class="keywordtype">void</span> <a class="code hl_slot" href="classCalculator.html#ac6a17e97539dc451b79672a6216cfbd7">ReadFromReader</a>(QString&amp; data);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    signals:</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>        <span class="keywordtype">void</span> <a class="code hl_signal" href="classCalculator.html#a287a1da98c3b3ba66f0a04d6b0259392">CalculatedOrientation</a>(QMatrix3x3&amp; orientation);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>};</div>
+</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclassCalculator_html"><div class="ttname"><a href="classCalculator.html">Calculator</a></div><div class="ttdoc">Na podstawie danych z czujnika wyznacza orientację oraz przemieszczenie obiektu.</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00039">calculator.hh:39</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a19d2a680f0f691e5fbb9a1ae9d7f5577"><div class="ttname"><a href="classCalculator.html#a19d2a680f0f691e5fbb9a1ae9d7f5577">Calculator::m_imu</a></div><div class="ttdeci">RTIMU * m_imu</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00052">calculator.hh:52</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a26dc9ec073390185275751aaa18a93d8"><div class="ttname"><a href="classCalculator.html#a26dc9ec073390185275751aaa18a93d8">Calculator::gy</a></div><div class="ttdeci">float gy</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00044">calculator.hh:44</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a287a1da98c3b3ba66f0a04d6b0259392"><div class="ttname"><a href="classCalculator.html#a287a1da98c3b3ba66f0a04d6b0259392">Calculator::CalculatedOrientation</a></div><div class="ttdeci">void CalculatedOrientation(QMatrix3x3 &amp;orientation)</div><div class="ttdoc">Sygnał emitowany po wyznaczeniu nowej macierzy orientacji.</div><div class="ttdef"><b>Definition</b> <a href="moc__calculator_8cpp_source.html#l00165">moc_calculator.cpp:165</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a3d7f20a0c86a81276a6f11f17d12a2ea"><div class="ttname"><a href="classCalculator.html#a3d7f20a0c86a81276a6f11f17d12a2ea">Calculator::ax</a></div><div class="ttdeci">float ax</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00042">calculator.hh:42</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a3e3293a5f5743be42d5d8dcea078bf15"><div class="ttname"><a href="classCalculator.html#a3e3293a5f5743be42d5d8dcea078bf15">Calculator::gz</a></div><div class="ttdeci">float gz</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00044">calculator.hh:44</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a4745ede4f6bab4989ba0a931c9032402"><div class="ttname"><a href="classCalculator.html#a4745ede4f6bab4989ba0a931c9032402">Calculator::mx</a></div><div class="ttdeci">float mx</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00046">calculator.hh:46</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a47d14161fa8a1d6eb86a3e4796db638e"><div class="ttname"><a href="classCalculator.html#a47d14161fa8a1d6eb86a3e4796db638e">Calculator::m_fusion</a></div><div class="ttdeci">RTFusionRTQF * m_fusion</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00054">calculator.hh:54</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a4b815ca98cdd9d11f7da06306ce96060"><div class="ttname"><a href="classCalculator.html#a4b815ca98cdd9d11f7da06306ce96060">Calculator::is_moving</a></div><div class="ttdeci">int is_moving</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00048">calculator.hh:48</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a4d68e074519db290a864dd36b48e6f78"><div class="ttname"><a href="classCalculator.html#a4d68e074519db290a864dd36b48e6f78">Calculator::az</a></div><div class="ttdeci">float az</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00042">calculator.hh:42</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a627b06a21510db69f75e8d1d602617be"><div class="ttname"><a href="classCalculator.html#a627b06a21510db69f75e8d1d602617be">Calculator::my</a></div><div class="ttdeci">float my</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00046">calculator.hh:46</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a7256f68f1dcb217914d6c3ffb217942e"><div class="ttname"><a href="classCalculator.html#a7256f68f1dcb217914d6c3ffb217942e">Calculator::mz</a></div><div class="ttdeci">float mz</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00046">calculator.hh:46</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a9c678d9836eecf03a5584dde3aedbbbc"><div class="ttname"><a href="classCalculator.html#a9c678d9836eecf03a5584dde3aedbbbc">Calculator::~Calculator</a></div><div class="ttdeci">~Calculator()</div><div class="ttdef"><b>Definition</b> <a href="calculator_8cpp_source.html#l00020">calculator.cpp:20</a></div></div>
+<div class="ttc" id="aclassCalculator_html_ac385a41e8f8eb0ec16b28e129698e482"><div class="ttname"><a href="classCalculator.html#ac385a41e8f8eb0ec16b28e129698e482">Calculator::m_settings</a></div><div class="ttdeci">RTIMUSettings * m_settings</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00050">calculator.hh:50</a></div></div>
+<div class="ttc" id="aclassCalculator_html_ac6a17e97539dc451b79672a6216cfbd7"><div class="ttname"><a href="classCalculator.html#ac6a17e97539dc451b79672a6216cfbd7">Calculator::ReadFromReader</a></div><div class="ttdeci">void ReadFromReader(QString &amp;data)</div><div class="ttdoc">Slot obsługujący surowe dane tekstowe. Odczytuje wartości liczbowe ze strumienia i wywołuje Calculate...</div><div class="ttdef"><b>Definition</b> <a href="calculator_8cpp_source.html#l00026">calculator.cpp:26</a></div></div>
+<div class="ttc" id="aclassCalculator_html_ad42b2680fd3a80236bf9dce68ccbf559"><div class="ttname"><a href="classCalculator.html#ad42b2680fd3a80236bf9dce68ccbf559">Calculator::ay</a></div><div class="ttdeci">float ay</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00042">calculator.hh:42</a></div></div>
+<div class="ttc" id="aclassCalculator_html_aea92a085e5c864ef04a3fd60444146e9"><div class="ttname"><a href="classCalculator.html#aea92a085e5c864ef04a3fd60444146e9">Calculator::CalculateOrientation</a></div><div class="ttdeci">void CalculateOrientation()</div><div class="ttdoc">Wyznacza orientację i emituje sygnał CalulatedOrientation.</div><div class="ttdef"><b>Definition</b> <a href="calculator_8cpp_source.html#l00033">calculator.cpp:33</a></div></div>
+<div class="ttc" id="aclassCalculator_html_af75427ba13e92eb98e114db2b3c55ce4"><div class="ttname"><a href="classCalculator.html#af75427ba13e92eb98e114db2b3c55ce4">Calculator::gx</a></div><div class="ttdeci">float gx</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00044">calculator.hh:44</a></div></div>
+<div class="ttc" id="aclassSensorReader_html"><div class="ttname"><a href="classSensorReader.html">SensorReader</a></div><div class="ttdoc">Klasa odpowiedzialna za odczyt i weryfikację danych z portu szeregowego.</div><div class="ttdef"><b>Definition</b> <a href="sensorreader_8hh_source.html#l00024">sensorreader.hh:24</a></div></div>
+<div class="ttc" id="asensorreader_8hh_html"><div class="ttname"><a href="sensorreader_8hh.html">sensorreader.hh</a></div><div class="ttdoc">Definicja klasy SensorReader Plik zawiera definicję klasy SensorReader, która odpowiada za fizyczną k...</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="dir_bfccd401955b95cf8c75461437045ac0.html">inc</a></li><li class="navelem"><a class="el" href="calculator_8hh.html">calculator.hh</a></li>
+    <li class="footer">Wygenerowano przez <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

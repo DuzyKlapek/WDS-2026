@@ -68,6 +68,9 @@ $(document).ready(function(){initNavTree('classOknoManipulatora.html',''); initR
 </div><!--header-->
 <div class="contents">
 
+<p>Klasa zarządzająca układem elementów i logiką wyświetlania danych.  
+ <a href="classOknoManipulatora.html#details">Więcej...</a></p>
+
 <p><code>#include &lt;<a class="el" href="oknomanipulatora_8hh_source.html">oknomanipulatora.hh</a>&gt;</code></p>
 <div class="dynheader">
 Diagram dziedziczenia dla OknoManipulatora</div>
@@ -83,13 +86,16 @@ Diagram współpracy dla OknoManipulatora:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Metody publiczne</h2></td></tr>
 <tr class="memitem:a5f8366957bdfa020e7c9665cf037b8b1" id="r_a5f8366957bdfa020e7c9665cf037b8b1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOknoManipulatora.html#a5f8366957bdfa020e7c9665cf037b8b1">OknoManipulatora</a> (QWidget *parent=nullptr)</td></tr>
+<tr class="memdesc:a5f8366957bdfa020e7c9665cf037b8b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Konstruktor widgetu manipulatora.  <br /></td></tr>
 <tr class="separator:a5f8366957bdfa020e7c9665cf037b8b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa0acefc66cbca77e53c3c25567255a2b" id="r_aa0acefc66cbca77e53c3c25567255a2b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOknoManipulatora.html#aa0acefc66cbca77e53c3c25567255a2b">~OknoManipulatora</a> ()</td></tr>
+<tr class="memdesc:aa0acefc66cbca77e53c3c25567255a2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destruktor zwalniający zasoby widgetu.  <br /></td></tr>
 <tr class="separator:aa0acefc66cbca77e53c3c25567255a2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-slots" name="pri-slots"></a>
 Sloty prywatne</h2></td></tr>
 <tr class="memitem:a0d27ac732e6b4cea339b68689f071862" id="r_a0d27ac732e6b4cea339b68689f071862"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOknoManipulatora.html#a0d27ac732e6b4cea339b68689f071862">DisplaySensorData</a> (QString &amp;data)</td></tr>
+<tr class="memdesc:a0d27ac732e6b4cea339b68689f071862"><td class="mdescLeft">&#160;</td><td class="mdescRight">Slot aktualizujący tekstowy podgląd danych.  <br /></td></tr>
 <tr class="separator:a0d27ac732e6b4cea339b68689f071862"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
@@ -102,8 +108,13 @@ Atrybuty prywatne</h2></td></tr>
 <tr class="separator:a0cf3c88af31a763d44c36282d8775fc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Opis szczegółowy</h2>
-<div class="textblock">
-<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8hh_source.html#l00006">6</a> pliku <a class="el" href="oknomanipulatora_8hh_source.html">oknomanipulatora.hh</a>.</p>
+<div class="textblock"><p><a class="el" href="classOknoManipulatora.html" title="Klasa zarządzająca układem elementów i logiką wyświetlania danych.">OknoManipulatora</a> pełni rolę kontenera dla wszystkich elementów interfejsu. Jako widget centralny, odpowiada za:</p><ul>
+<li>Wyświetlanie surowych danych w <a class="el" href="classOknoManipulatora.html#a21e9e0c5ad0d66b7007f215bfc22794a">sensorLabel</a>.</li>
+<li>Przekazywanie danych do obiektu <a class="el" href="classMyszka.html">Myszka</a> w celu wizualizacji.</li>
+<li>Zarządzanie układem (Layout) tych elementów na ekranie. </li>
+</ul>
+
+<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8hh_source.html#l00026">26</a> pliku <a class="el" href="oknomanipulatora_8hh_source.html">oknomanipulatora.hh</a>.</p>
 </div><h2 class="groupheader">Dokumentacja konstruktora i destruktora</h2>
 <a id="a5f8366957bdfa020e7c9665cf037b8b1" name="a5f8366957bdfa020e7c9665cf037b8b1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5f8366957bdfa020e7c9665cf037b8b1">&#9670;&#160;</a></span>OknoManipulatora()</h2>
@@ -120,8 +131,15 @@ Atrybuty prywatne</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">parent</td><td>- wskaźnik na widget nadrzędny (zazwyczaj <a class="el" href="classOknoAplikacji.html">OknoAplikacji</a>).</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Tworzy układ elementów, inicjalizuje etykietę tekstową oraz obiekt graficzny. To tutaj następuje spięcie sygnałów z <a class="el" href="classSensorReader.html">SensorReader</a> do lokalnych slotów wyświetlających. </p>
 
-<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8cpp_source.html#l00010">10</a> pliku <a class="el" href="oknomanipulatora_8cpp_source.html">oknomanipulatora.cpp</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8cpp_source.html#l00011">11</a> pliku <a class="el" href="oknomanipulatora_8cpp_source.html">oknomanipulatora.cpp</a>.</p>
 <div class="dynheader">
 Oto graf wywołań dla tej funkcji:</div>
 <div class="dyncontent">
@@ -145,7 +163,7 @@ Oto graf wywołań dla tej funkcji:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8cpp_source.html#l00041">41</a> pliku <a class="el" href="oknomanipulatora_8cpp_source.html">oknomanipulatora.cpp</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8cpp_source.html#l00047">47</a> pliku <a class="el" href="oknomanipulatora_8cpp_source.html">oknomanipulatora.cpp</a>.</p>
 
 </div>
 </div>
@@ -173,18 +191,15 @@ Oto graf wywołań dla tej funkcji:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>- tekstowa ramka danych odebrana z sensora.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Metoda aktualizuje treść <a class="el" href="classOknoManipulatora.html#a21e9e0c5ad0d66b7007f215bfc22794a">sensorLabel</a>, prezentując użytkownikowi aktualne wartości ax, ay, az itd. w formie czytelnego napisu. </p>
 
-<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8cpp_source.html#l00034">34</a> pliku <a class="el" href="oknomanipulatora_8cpp_source.html">oknomanipulatora.cpp</a>.</p>
-<div class="dynheader">
-Oto graf wywołań dla tej funkcji:</div>
-<div class="dyncontent">
-<div class="center"><img src="classOknoManipulatora_a0d27ac732e6b4cea339b68689f071862_cgraph.png" border="0" usemap="#aclassOknoManipulatora_a0d27ac732e6b4cea339b68689f071862_cgraph" alt=""/></div>
-</div>
-<div class="dynheader">
-Oto graf wywoływań tej funkcji:</div>
-<div class="dyncontent">
-<div class="center"><img src="classOknoManipulatora_a0d27ac732e6b4cea339b68689f071862_icgraph.png" border="0" usemap="#aclassOknoManipulatora_a0d27ac732e6b4cea339b68689f071862_icgraph" alt=""/></div>
-</div>
+<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8cpp_source.html#l00039">39</a> pliku <a class="el" href="oknomanipulatora_8cpp_source.html">oknomanipulatora.cpp</a>.</p>
 
 </div>
 </div>
@@ -208,8 +223,9 @@ Oto graf wywoływań tej funkcji:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+<p>Obiekt graficzny wizualizujący orientację manipulatora </p>
 
-<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8hh_source.html#l00019">19</a> pliku <a class="el" href="oknomanipulatora_8hh_source.html">oknomanipulatora.hh</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8hh_source.html#l00060">60</a> pliku <a class="el" href="oknomanipulatora_8hh_source.html">oknomanipulatora.hh</a>.</p>
 
 </div>
 </div>
@@ -232,8 +248,9 @@ Oto graf wywoływań tej funkcji:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+<p>Etykieta tekstowa do prezentacji surowych wyników pomiarów </p>
 
-<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8hh_source.html#l00018">18</a> pliku <a class="el" href="oknomanipulatora_8hh_source.html">oknomanipulatora.hh</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8hh_source.html#l00057">57</a> pliku <a class="el" href="oknomanipulatora_8hh_source.html">oknomanipulatora.hh</a>.</p>
 
 </div>
 </div>
@@ -256,8 +273,9 @@ Oto graf wywoływań tej funkcji:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+<p>Wskaźnik na obiekt obsługujący komunikację (często przekazywany lub tworzony w konstruktorze) </p>
 
-<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8hh_source.html#l00017">17</a> pliku <a class="el" href="oknomanipulatora_8hh_source.html">oknomanipulatora.hh</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="oknomanipulatora_8hh_source.html#l00054">54</a> pliku <a class="el" href="oknomanipulatora_8hh_source.html">oknomanipulatora.hh</a>.</p>
 
 </div>
 </div>

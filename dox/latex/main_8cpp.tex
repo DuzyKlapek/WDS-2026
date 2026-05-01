@@ -1,5 +1,10 @@
 \doxysection{Dokumentacja pliku main.\+cpp}
 \hypertarget{main_8cpp}{}\label{main_8cpp}\index{main.cpp@{main.cpp}}
+
+
+Główny plik wejściowy aplikacji.  
+
+
 {\ttfamily \#include $<$QApplication$>$}\newline
 {\ttfamily \#include $<$QMain\+Window$>$}\newline
 {\ttfamily \#include "{}../inc/oknomanipulatora.\+hh"{}}\newline
@@ -10,12 +15,22 @@ Wykres zależności załączania dla main.\+cpp\+:
 \begin{DoxyCompactItemize}
 \item 
 class \mbox{\hyperlink{classOknoAplikacji}{Okno\+Aplikacji}}
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Główne okno systemowe typu QMain\+Window. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Funkcje}
 \begin{DoxyCompactItemize}
 \item 
 int \mbox{\hyperlink{main_8cpp_a0ddf1224851353fc92bfbff6f499fa97}{main}} (int argc, char \texorpdfstring{$\ast$}{*}argv\mbox{[}$\,$\mbox{]})
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Główna funkcja programu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Opis szczegółowy}
+
+\begin{DoxyItemize}
+\item Plik ten definiuje klasę \doxylink{classOknoAplikacji}{Okno\+Aplikacji} oraz zawiera funkcję main, która inicjalizuje pętlę zdarzeń Qt i wyświetla interfejs użytkownika. 
+\end{DoxyItemize}
+
+Definicja w pliku \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}.
+
 
 
 \doxysubsection{Dokumentacja funkcji}
@@ -26,6 +41,20 @@ int \mbox{\hyperlink{main_8cpp_a0ddf1224851353fc92bfbff6f499fa97}{main}} (int ar
 {\footnotesize\ttfamily int main (\begin{DoxyParamCaption}\item[{int}]{argc,  }\item[{char \texorpdfstring{$\ast$}{*}}]{argv\mbox{[}$\,$\mbox{]} }\end{DoxyParamCaption})}
 
 
+\begin{DoxyItemize}
+\item 
+\begin{DoxyParams}[1]{Parametry}
+\mbox{\texttt{ in}}  & {\em argc} & -\/ liczba argumentów linii poleceń. \\
+\hline
+\mbox{\texttt{ in}}  & {\em argv} & -\/ tablica argumentów linii poleceń. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Zwraca}
+Kod wyjścia aplikacji (0 w przypadku sukcesu).
+\end{DoxyReturn}
 
-Definicja w linii \mbox{\hyperlink{main_8cpp_source_l00016}{16}} pliku \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}.
+\item Inicjalizuje obiekt QApplication, tworzy główne \doxylink{classOknoAplikacji}{Okno\+Aplikacji}, wyświetla je na ekranie i uruchamia pętlę zdarzeń Qt (app.\+exec()). 
+\end{DoxyItemize}
+
+Definicja w linii \mbox{\hyperlink{main_8cpp_source_l00041}{41}} pliku \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}.
 

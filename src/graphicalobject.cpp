@@ -1,10 +1,15 @@
 #include "../inc/graphicalobject.hh"
 
 
+Myszka::Myszka(Calculator* calc ,QWidget* parent){
+        this->setParent(parent);
+        float values[] = {1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0};
+        matrix = TransformMatrix2D(values);
+        connect(calc, &Calculator::CalculatedOrientation, this, &Myszka::ReadOrientation);
+    }
 
 void Myszka::paintEvent(QPaintEvent *event) {
     QPainter painter(this);
-    //painter.fillRect(rect(), Qt::white);
     painter.setRenderHint(QPainter::Antialiasing);
     painter.translate(width() / 2.0, height() / 2.0);
     QTransform transform(
@@ -16,7 +21,7 @@ void Myszka::paintEvent(QPaintEvent *event) {
     painter.setTransform(transform, true);
     painter.setBrush(Qt::red);
     double side = qMin(width(), height()) * 0.6;
-    painter.drawRect(-side / 2.0, -side / 2.0, side, side); // lol??????
+    painter.drawRect(-side / 2.0, -side / 2.0, side, side); 
 }
 
 void Myszka::SetMatrix(QMatrix3x3& orientation){

@@ -1,0 +1,33 @@
+digraph "calculator.hh"
+{
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  Node1 [id="Node000001",label="calculator.hh",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Definicja klasy Calculator."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="calculator.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$calculator_8cpp.html",tooltip=" "];
+  Node1 -> Node3 [id="edge2_Node000001_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="graphicalobject.hh",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$graphicalobject_8hh.html",tooltip="Definicja klasy Myszka (obiekt graficzny)"];
+  Node3 -> Node4 [id="edge3_Node000003_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="graphicalobject.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$graphicalobject_8cpp.html",tooltip=" "];
+  Node3 -> Node5 [id="edge4_Node000003_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="main.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$main_8cpp.html",tooltip="Główny plik wejściowy aplikacji."];
+  Node3 -> Node6 [id="edge5_Node000003_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="moc_graphicalobject.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$moc__graphicalobject_8cpp.html",tooltip=" "];
+  Node6 -> Node7 [id="edge6_Node000006_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="mocs_compilation.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$mocs__compilation_8cpp.html",tooltip=" "];
+  Node3 -> Node8 [id="edge7_Node000003_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 [id="Node000008",label="oknomanipulatora.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$oknomanipulatora_8cpp.html",tooltip=" "];
+  Node3 -> Node9 [id="edge8_Node000003_Node000009",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node9 [id="Node000009",label="oknomanipulatora.hh",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$oknomanipulatora_8hh.html",tooltip="Definicja klasy OknoManipulatora (widgetu centralnego)"];
+  Node9 -> Node5 [id="edge9_Node000009_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node9 -> Node10 [id="edge10_Node000009_Node000010",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node10 [id="Node000010",label="moc_oknomanipulatora.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$moc__oknomanipulatora_8cpp.html",tooltip=" "];
+  Node10 -> Node7 [id="edge11_Node000010_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node9 -> Node8 [id="edge12_Node000009_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node11 [id="edge13_Node000001_Node000011",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node11 [id="Node000011",label="moc_calculator.cpp",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$moc__calculator_8cpp.html",tooltip=" "];
+  Node11 -> Node7 [id="edge14_Node000011_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node8 [id="edge15_Node000001_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}

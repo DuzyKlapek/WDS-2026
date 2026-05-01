@@ -67,11 +67,15 @@ $(document).ready(function(){initNavTree('graphicalobject_8hh.html',''); initRes
   <div class="headertitle"><div class="title">Dokumentacja pliku graphicalobject.hh</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Definicja klasy <a class="el" href="classMyszka.html" title="Klasa odpowiadająca za graficzną reprezentację orientacji obiektu.">Myszka</a> (obiekt graficzny)  
+<a href="#details">Więcej...</a></p>
 <div class="textblock"><code>#include &lt;QWidget&gt;</code><br />
 <code>#include &lt;QPainter&gt;</code><br />
 <code>#include &lt;QGenericMatrix&gt;</code><br />
 <code>#include &lt;iostream&gt;</code><br />
 <code>#include &lt;QTextStream&gt;</code><br />
+<code>#include &quot;<a class="el" href="calculator_8hh_source.html">calculator.hh</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Wykres zależności załączania dla graphicalobject.hh:</div>
 <div class="dyncontent">
@@ -88,6 +92,7 @@ Ten wykres pokazuje, które pliki bezpośrednio lub pośrednio załączają ten 
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Komponenty</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMyszka.html">Myszka</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Klasa odpowiadająca za graficzną reprezentację orientacji obiektu.  <a href="classMyszka.html#details">Więcej...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
@@ -97,15 +102,20 @@ Definicje</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Definicje typów</h2></td></tr>
-<tr class="memitem:aacffaa11d315d31dff959163a2995b67" id="r_aacffaa11d315d31dff959163a2995b67"><td class="memItemLeft" align="right" valign="top">typedef QGenericMatrix&lt; 3, 3, double &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="graphicalobject_8hh.html#aacffaa11d315d31dff959163a2995b67">TransformMatrix2D</a></td></tr>
-<tr class="separator:aacffaa11d315d31dff959163a2995b67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3aaafa6d02619db44d09d403a6e36bcb" id="r_a3aaafa6d02619db44d09d403a6e36bcb"><td class="memItemLeft" align="right" valign="top">typedef QGenericMatrix&lt; 3, 3, float &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="graphicalobject_8hh.html#a3aaafa6d02619db44d09d403a6e36bcb">TransformMatrix2D</a></td></tr>
+<tr class="separator:a3aaafa6d02619db44d09d403a6e36bcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Funkcje</h2></td></tr>
-<tr class="memitem:adb2e45c4c294ba11e7bf259982e5816a" id="r_adb2e45c4c294ba11e7bf259982e5816a"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="graphicalobject_8hh.html#adb2e45c4c294ba11e7bf259982e5816a">operator&lt;&lt;</a> (std::ostream &amp;ostr, const <a class="el" href="graphicalobject_8hh.html#aacffaa11d315d31dff959163a2995b67">TransformMatrix2D</a> &amp;matrix)</td></tr>
+<tr class="memitem:adb2e45c4c294ba11e7bf259982e5816a" id="r_adb2e45c4c294ba11e7bf259982e5816a"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="graphicalobject_8hh.html#adb2e45c4c294ba11e7bf259982e5816a">operator&lt;&lt;</a> (std::ostream &amp;ostr, const <a class="el" href="graphicalobject_8hh.html#a3aaafa6d02619db44d09d403a6e36bcb">TransformMatrix2D</a> &amp;matrix)</td></tr>
+<tr class="memdesc:adb2e45c4c294ba11e7bf259982e5816a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Przeciążenie operatora strumieniowego dla macierzy transformacji.  <br /></td></tr>
 <tr class="separator:adb2e45c4c294ba11e7bf259982e5816a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Dokumentacja definicji</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Opis szczegółowy</h2>
+<div class="textblock"><p>Plik zawiera definicję klasy <a class="el" href="classMyszka.html" title="Klasa odpowiadająca za graficzną reprezentację orientacji obiektu.">Myszka</a>, która pełni rolę tymczasowej wizualizacji manipulatora. Klasa ta jest odpowiedzialna za renderowanie obiektu graficznego na podstawie przeliczonej macierzy orientacji z <a class="el" href="classCalculator.html">Calculator</a>. </p>
+
+<p class="definition">Definicja w pliku <a class="el" href="graphicalobject_8hh_source.html">graphicalobject.hh</a>.</p>
+</div><h2 class="groupheader">Dokumentacja definicji</h2>
 <a id="af96e8b04b174bc69de9f8373ca83f2eb" name="af96e8b04b174bc69de9f8373ca83f2eb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af96e8b04b174bc69de9f8373ca83f2eb">&#9670;&#160;</a></span>TransScale</h2>
 
@@ -117,25 +127,27 @@ Funkcje</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+<p>Przeskalowanie wartości translacji dla celów wizualizacji </p>
 
-<p class="definition">Definicja w linii <a class="el" href="graphicalobject_8hh_source.html#l00011">11</a> pliku <a class="el" href="graphicalobject_8hh_source.html">graphicalobject.hh</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="graphicalobject_8hh_source.html#l00021">21</a> pliku <a class="el" href="graphicalobject_8hh_source.html">graphicalobject.hh</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Dokumentacja definicji typów</h2>
-<a id="aacffaa11d315d31dff959163a2995b67" name="aacffaa11d315d31dff959163a2995b67"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aacffaa11d315d31dff959163a2995b67">&#9670;&#160;</a></span>TransformMatrix2D</h2>
+<a id="a3aaafa6d02619db44d09d403a6e36bcb" name="a3aaafa6d02619db44d09d403a6e36bcb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3aaafa6d02619db44d09d403a6e36bcb">&#9670;&#160;</a></span>TransformMatrix2D</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef QGenericMatrix&lt;3, 3, double&gt; <a class="el" href="graphicalobject_8hh.html#aacffaa11d315d31dff959163a2995b67">TransformMatrix2D</a></td>
+          <td class="memname">typedef QGenericMatrix&lt;3, 3, float&gt; <a class="el" href="graphicalobject_8hh.html#a3aaafa6d02619db44d09d403a6e36bcb">TransformMatrix2D</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
+<p>Definicja typu macierzy transformacji 2D (3x3 float) </p>
 
-<p class="definition">Definicja w linii <a class="el" href="graphicalobject_8hh_source.html#l00012">12</a> pliku <a class="el" href="graphicalobject_8hh_source.html">graphicalobject.hh</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="graphicalobject_8hh_source.html#l00024">24</a> pliku <a class="el" href="graphicalobject_8hh_source.html">graphicalobject.hh</a>.</p>
 
 </div>
 </div>
@@ -158,7 +170,7 @@ Funkcje</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="graphicalobject_8hh.html#aacffaa11d315d31dff959163a2995b67">TransformMatrix2D</a> &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="graphicalobject_8hh.html#a3aaafa6d02619db44d09d403a6e36bcb">TransformMatrix2D</a> &amp;&#160;</td>
           <td class="paramname"><em>matrix</em>&#160;</td>
         </tr>
         <tr>
@@ -173,8 +185,16 @@ Funkcje</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">ostr</td><td>- strumień wyjściowy. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">matrix</td><td>- macierz do wypisania. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>Referencja do strumienia wyjściowego. </dd></dl>
 
-<p class="definition">Definicja w linii <a class="el" href="graphicalobject_8hh_source.html#l00035">35</a> pliku <a class="el" href="graphicalobject_8hh_source.html">graphicalobject.hh</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="graphicalobject_8hh_source.html#l00088">88</a> pliku <a class="el" href="graphicalobject_8hh_source.html">graphicalobject.hh</a>.</p>
 
 </div>
 </div>

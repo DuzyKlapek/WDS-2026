@@ -60,15 +60,18 @@ $(document).ready(function(){initNavTree('classSensorReader.html',''); initResiz
 <div id="doc-content">
 <div class="header">
   <div class="summary">
+<a href="#pub-slots">Sloty publiczne</a> &#124;
 <a href="#signals">Sygnały</a> &#124;
 <a href="#pub-methods">Metody publiczne</a> &#124;
-<a href="#pri-slots">Sloty prywatne</a> &#124;
 <a href="#pri-methods">Metody prywatne</a> &#124;
 <a href="#pri-attribs">Atrybuty prywatne</a> &#124;
 <a href="classSensorReader-members.html">Lista wszystkich składowych</a>  </div>
   <div class="headertitle"><div class="title">Dokumentacja klasy SensorReader</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Klasa odpowiedzialna za odczyt i weryfikację danych z portu szeregowego.  
+ <a href="classSensorReader.html#details">Więcej...</a></p>
 
 <p><code>#include &lt;<a class="el" href="sensorreader_8hh_source.html">sensorreader.hh</a>&gt;</code></p>
 <div class="dynheader">
@@ -82,29 +85,41 @@ Diagram współpracy dla SensorReader:</div>
 <div class="center"><img src="classSensorReader__coll__graph.png" border="0" usemap="#aSensorReader_coll__map" alt="Collaboration graph"/></div>
 <center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-slots" name="pub-slots"></a>
+Sloty publiczne</h2></td></tr>
+<tr class="memitem:ac838ff1958f7f0835d8723b44d41c674" id="r_ac838ff1958f7f0835d8723b44d41c674"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSensorReader.html#ac838ff1958f7f0835d8723b44d41c674">ReadSensorData</a> ()</td></tr>
+<tr class="memdesc:ac838ff1958f7f0835d8723b44d41c674"><td class="mdescLeft">&#160;</td><td class="mdescRight">Slot wywoływany automatycznie przy nadejściu nowych danych na port.  <br /></td></tr>
+<tr class="separator:ac838ff1958f7f0835d8723b44d41c674"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="signals" name="signals"></a>
 Sygnały</h2></td></tr>
 <tr class="memitem:a954062ed2a1631763f396193227fd3e8" id="r_a954062ed2a1631763f396193227fd3e8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSensorReader.html#a954062ed2a1631763f396193227fd3e8">ReceivedSensorData</a> (QString &amp;data)</td></tr>
+<tr class="memdesc:a954062ed2a1631763f396193227fd3e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sygnał emitujący zweryfikowane dane sensorów.  <br /></td></tr>
 <tr class="separator:a954062ed2a1631763f396193227fd3e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Metody publiczne</h2></td></tr>
 <tr class="memitem:a8e6049bc23a6549955d4c8a8107ba5a6" id="r_a8e6049bc23a6549955d4c8a8107ba5a6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSensorReader.html#a8e6049bc23a6549955d4c8a8107ba5a6">SensorReader</a> (QWidget *parent=nullptr)</td></tr>
+<tr class="memdesc:a8e6049bc23a6549955d4c8a8107ba5a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Konstruktor klasy <a class="el" href="classSensorReader.html" title="Klasa odpowiedzialna za odczyt i weryfikację danych z portu szeregowego.">SensorReader</a>. Inicjalizuje ustawienia portu szeregowego (baudrate, bity danych itp.) oraz łączy sygnał readyRead() z metodą <a class="el" href="classSensorReader.html#ac838ff1958f7f0835d8723b44d41c674">ReadSensorData()</a>.  <br /></td></tr>
 <tr class="separator:a8e6049bc23a6549955d4c8a8107ba5a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa434a375e5b76572c2a770a9bb47e4f" id="r_aaa434a375e5b76572c2a770a9bb47e4f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSensorReader.html#aaa434a375e5b76572c2a770a9bb47e4f">~SensorReader</a> ()</td></tr>
+<tr class="memdesc:aaa434a375e5b76572c2a770a9bb47e4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destruktor zamykający bezpiecznie port szeregowy.  <br /></td></tr>
 <tr class="separator:aaa434a375e5b76572c2a770a9bb47e4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac299fbae7750ebbafd8ef47e2f49939e" id="r_ac299fbae7750ebbafd8ef47e2f49939e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSensorReader.html#ac299fbae7750ebbafd8ef47e2f49939e">BeginConnection</a> ()</td></tr>
+<tr class="memdesc:ac299fbae7750ebbafd8ef47e2f49939e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Uruchamia połączenie z portem szeregowym.  <br /></td></tr>
 <tr class="separator:ac299fbae7750ebbafd8ef47e2f49939e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-slots" name="pri-slots"></a>
-Sloty prywatne</h2></td></tr>
-<tr class="memitem:ac838ff1958f7f0835d8723b44d41c674" id="r_ac838ff1958f7f0835d8723b44d41c674"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSensorReader.html#ac838ff1958f7f0835d8723b44d41c674">ReadSensorData</a> ()</td></tr>
-<tr class="separator:ac838ff1958f7f0835d8723b44d41c674"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-methods" name="pri-methods"></a>
 Metody prywatne</h2></td></tr>
-<tr class="memitem:aa60016540f30f5cf1f47a7cb8988dd80" id="r_aa60016540f30f5cf1f47a7cb8988dd80"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSensorReader.html#aa60016540f30f5cf1f47a7cb8988dd80">Check_CRC</a> (QString &amp;data, QString &amp;data_to_send)</td></tr>
-<tr class="separator:aa60016540f30f5cf1f47a7cb8988dd80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b4039bdb9cecff090a4bdf4cc8d90a2" id="r_a7b4039bdb9cecff090a4bdf4cc8d90a2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSensorReader.html#a7b4039bdb9cecff090a4bdf4cc8d90a2">Check_CRC</a> (QString &amp;data, QString &amp;crc)</td></tr>
+<tr class="memdesc:a7b4039bdb9cecff090a4bdf4cc8d90a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sprawdza zgodność odebranej sumy kontrolnej.  <br /></td></tr>
+<tr class="separator:a7b4039bdb9cecff090a4bdf4cc8d90a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac11119ecfeb1c3abe0fca2d0eb07fa12" id="r_ac11119ecfeb1c3abe0fca2d0eb07fa12"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSensorReader.html#ac11119ecfeb1c3abe0fca2d0eb07fa12">ParseData</a> (QString &amp;data)</td></tr>
+<tr class="memdesc:ac11119ecfeb1c3abe0fca2d0eb07fa12"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dokonuje wstępnej analizy odebranego ciągu znaków.  <br /></td></tr>
+<tr class="separator:ac11119ecfeb1c3abe0fca2d0eb07fa12"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a383c22b04f2bd2abab286088a656bb53" id="r_a383c22b04f2bd2abab286088a656bb53"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classSensorReader.html#a383c22b04f2bd2abab286088a656bb53">compute_crc8</a> (const QByteArray &amp;data)</td></tr>
+<tr class="memdesc:a383c22b04f2bd2abab286088a656bb53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implementacja algorytmu CRC-8.  <br /></td></tr>
+<tr class="separator:a383c22b04f2bd2abab286088a656bb53"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
 Atrybuty prywatne</h2></td></tr>
@@ -112,8 +127,9 @@ Atrybuty prywatne</h2></td></tr>
 <tr class="separator:a892997d9ad8fc36cc6f4aa4fa879ea72"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Opis szczegółowy</h2>
-<div class="textblock">
-<p class="definition">Definicja w linii <a class="el" href="sensorreader_8hh_source.html#l00009">9</a> pliku <a class="el" href="sensorreader_8hh_source.html">sensorreader.hh</a>.</p>
+<div class="textblock"><p><a class="el" href="classSensorReader.html" title="Klasa odpowiedzialna za odczyt i weryfikację danych z portu szeregowego.">SensorReader</a> zarządza obiektem QSerialPort, przeprowadza ekstrakcję ramek danych zaczynających się od znaku 'X' i weryfikuje ich integralność za pomocą sumy kontrolnej CRC-8. Poprawne dane są przesyłane do klasy <a class="el" href="classCalculator.html">Calculator</a>. </p>
+
+<p class="definition">Definicja w linii <a class="el" href="sensorreader_8hh_source.html#l00024">24</a> pliku <a class="el" href="sensorreader_8hh_source.html">sensorreader.hh</a>.</p>
 </div><h2 class="groupheader">Dokumentacja konstruktora i destruktora</h2>
 <a id="a8e6049bc23a6549955d4c8a8107ba5a6" name="a8e6049bc23a6549955d4c8a8107ba5a6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8e6049bc23a6549955d4c8a8107ba5a6">&#9670;&#160;</a></span>SensorReader()</h2>
@@ -130,6 +146,12 @@ Atrybuty prywatne</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">parent</td><td>- wskaźnik na obiekt rodzica. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 <p class="definition">Definicja w linii <a class="el" href="sensorreader_8cpp_source.html#l00007">7</a> pliku <a class="el" href="sensorreader_8cpp_source.html">sensorreader.cpp</a>.</p>
 <div class="dynheader">
@@ -174,8 +196,9 @@ Oto graf wywołań dla tej funkcji:</div>
         </tr>
       </table>
 </div><div class="memdoc">
+<dl class="section return"><dt>Zwraca</dt><dd>true, jeśli udało się otworzyć port w trybie odczytu. </dd></dl>
 
-<p class="definition">Definicja w linii <a class="el" href="sensorreader_8cpp_source.html#l00050">50</a> pliku <a class="el" href="sensorreader_8cpp_source.html">sensorreader.cpp</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="sensorreader_8cpp_source.html#l00065">65</a> pliku <a class="el" href="sensorreader_8cpp_source.html">sensorreader.cpp</a>.</p>
 <div class="dynheader">
 Oto graf wywoływań tej funkcji:</div>
 <div class="dyncontent">
@@ -184,8 +207,8 @@ Oto graf wywoływań tej funkcji:</div>
 
 </div>
 </div>
-<a id="aa60016540f30f5cf1f47a7cb8988dd80" name="aa60016540f30f5cf1f47a7cb8988dd80"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa60016540f30f5cf1f47a7cb8988dd80">&#9670;&#160;</a></span>Check_CRC()</h2>
+<a id="a7b4039bdb9cecff090a4bdf4cc8d90a2" name="a7b4039bdb9cecff090a4bdf4cc8d90a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b4039bdb9cecff090a4bdf4cc8d90a2">&#9670;&#160;</a></span>Check_CRC()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -203,7 +226,7 @@ Oto graf wywoływań tej funkcji:</div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">QString &amp;&#160;</td>
-          <td class="paramname"><em>data_to_send</em>&#160;</td>
+          <td class="paramname"><em>crc</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -217,12 +240,110 @@ Oto graf wywoływań tej funkcji:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>- odczytany ciąg danych (bez sumy kontrolnej). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">crc</td><td>- suma kontrolna odebrana z czujnika (w formacie HEX). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true, jeśli obliczone CRC zgadza się z odebranym. </dd></dl>
 
-<p class="definition">Definicja w linii <a class="el" href="sensorreader_8cpp_source.html#l00027">27</a> pliku <a class="el" href="sensorreader_8cpp_source.html">sensorreader.cpp</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="sensorreader_8cpp_source.html#l00041">41</a> pliku <a class="el" href="sensorreader_8cpp_source.html">sensorreader.cpp</a>.</p>
+<div class="dynheader">
+Oto graf wywołań dla tej funkcji:</div>
+<div class="dyncontent">
+<div class="center"><img src="classSensorReader_a7b4039bdb9cecff090a4bdf4cc8d90a2_cgraph.png" border="0" usemap="#aclassSensorReader_a7b4039bdb9cecff090a4bdf4cc8d90a2_cgraph" alt=""/></div>
+</div>
 <div class="dynheader">
 Oto graf wywoływań tej funkcji:</div>
 <div class="dyncontent">
-<div class="center"><img src="classSensorReader_aa60016540f30f5cf1f47a7cb8988dd80_icgraph.png" border="0" usemap="#aclassSensorReader_aa60016540f30f5cf1f47a7cb8988dd80_icgraph" alt=""/></div>
+<div class="center"><img src="classSensorReader_a7b4039bdb9cecff090a4bdf4cc8d90a2_icgraph.png" border="0" usemap="#aclassSensorReader_a7b4039bdb9cecff090a4bdf4cc8d90a2_icgraph" alt=""/></div>
+</div>
+
+</div>
+</div>
+<a id="a383c22b04f2bd2abab286088a656bb53" name="a383c22b04f2bd2abab286088a656bb53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a383c22b04f2bd2abab286088a656bb53">&#9670;&#160;</a></span>compute_crc8()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t SensorReader::compute_crc8 </td>
+          <td>(</td>
+          <td class="paramtype">const QByteArray &amp;&#160;</td>
+          <td class="paramname"><em>data</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>- dane w postaci bajtowej, dla których liczone jest CRC. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>Wyliczona 8-bitowa suma kontrolna. </dd></dl>
+
+<p class="definition">Definicja w linii <a class="el" href="sensorreader_8cpp_source.html#l00026">26</a> pliku <a class="el" href="sensorreader_8cpp_source.html">sensorreader.cpp</a>.</p>
+<div class="dynheader">
+Oto graf wywoływań tej funkcji:</div>
+<div class="dyncontent">
+<div class="center"><img src="classSensorReader_a383c22b04f2bd2abab286088a656bb53_icgraph.png" border="0" usemap="#aclassSensorReader_a383c22b04f2bd2abab286088a656bb53_icgraph" alt=""/></div>
+</div>
+
+</div>
+</div>
+<a id="ac11119ecfeb1c3abe0fca2d0eb07fa12" name="ac11119ecfeb1c3abe0fca2d0eb07fa12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac11119ecfeb1c3abe0fca2d0eb07fa12">&#9670;&#160;</a></span>ParseData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SensorReader::ParseData </td>
+          <td>(</td>
+          <td class="paramtype">QString &amp;&#160;</td>
+          <td class="paramname"><em>data</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">data</td><td>- surowa linia tekstu (zostaje zmodyfikowana - usunięcie 'X' i CRC). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>true, jeśli ramka jest poprawna i przeszła test CRC. </dd></dl>
+
+<p class="definition">Definicja w linii <a class="el" href="sensorreader_8cpp_source.html#l00050">50</a> pliku <a class="el" href="sensorreader_8cpp_source.html">sensorreader.cpp</a>.</p>
+<div class="dynheader">
+Oto graf wywołań dla tej funkcji:</div>
+<div class="dyncontent">
+<div class="center"><img src="classSensorReader_ac11119ecfeb1c3abe0fca2d0eb07fa12_cgraph.png" border="0" usemap="#aclassSensorReader_ac11119ecfeb1c3abe0fca2d0eb07fa12_cgraph" alt=""/></div>
+</div>
+<div class="dynheader">
+Oto graf wywoływań tej funkcji:</div>
+<div class="dyncontent">
+<div class="center"><img src="classSensorReader_ac11119ecfeb1c3abe0fca2d0eb07fa12_icgraph.png" border="0" usemap="#aclassSensorReader_ac11119ecfeb1c3abe0fca2d0eb07fa12_icgraph" alt=""/></div>
 </div>
 
 </div>
@@ -245,12 +366,13 @@ Oto graf wywoływań tej funkcji:</div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span><span class="mlabel">slot</span></span>  </td>
+<span class="mlabels"><span class="mlabel">slot</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
+<p>Odczytuje dane, przekazuje je do <a class="el" href="classSensorReader.html#ac11119ecfeb1c3abe0fca2d0eb07fa12">ParseData()</a> i w przypadku sukcesu emituje sygnał <a class="el" href="classSensorReader.html#a954062ed2a1631763f396193227fd3e8">ReceivedSensorData()</a>. </p>
 
-<p class="definition">Definicja w linii <a class="el" href="sensorreader_8cpp_source.html#l00039">39</a> pliku <a class="el" href="sensorreader_8cpp_source.html">sensorreader.cpp</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="sensorreader_8cpp_source.html#l00059">59</a> pliku <a class="el" href="sensorreader_8cpp_source.html">sensorreader.cpp</a>.</p>
 <div class="dynheader">
 Oto graf wywołań dla tej funkcji:</div>
 <div class="dyncontent">
@@ -287,6 +409,12 @@ Oto graf wywoływań tej funkcji:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">data</td><td>- przetworzony ciąg znaków, gotowy do odczytu przez <a class="el" href="classCalculator.html">Calculator</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 <p class="definition">Definicja w linii <a class="el" href="moc__sensorreader_8cpp_source.html#l00158">158</a> pliku <a class="el" href="moc__sensorreader_8cpp_source.html">moc_sensorreader.cpp</a>.</p>
 <div class="dynheader">
@@ -317,8 +445,9 @@ Oto graf wywoływań tej funkcji:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+<p>Wskaźnik na obiekt obsługujący komunikację szeregową </p>
 
-<p class="definition">Definicja w linii <a class="el" href="sensorreader_8hh_source.html#l00011">11</a> pliku <a class="el" href="sensorreader_8hh_source.html">sensorreader.hh</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="sensorreader_8hh_source.html#l00028">28</a> pliku <a class="el" href="sensorreader_8hh_source.html">sensorreader.hh</a>.</p>
 
 </div>
 </div>

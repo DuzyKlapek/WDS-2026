@@ -70,59 +70,55 @@ $(document).ready(function(){initNavTree('graphicalobject_8cpp_source.html','');
 <a href="graphicalobject_8cpp.html">Idź do dokumentacji tego pliku.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#include &quot;../inc/graphicalobject.hh&quot;</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
-<div class="foldopen" id="foldopen00005" data-start="{" data-end="}">
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno"><a class="line" href="classMyszka.html#a767e4bcb9bdbe9df23488c84ffb63663">    5</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classMyszka.html#a767e4bcb9bdbe9df23488c84ffb63663">Myszka::paintEvent</a>(QPaintEvent *event) {</div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>    QPainter painter(<span class="keyword">this</span>);</div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>    <span class="comment">//painter.fillRect(rect(), Qt::white);</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>    painter.setRenderHint(QPainter::Antialiasing);</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    painter.translate(width() / 2.0, height() / 2.0);</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>    QTransform transform(</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>        <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(0,0), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(0,1), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(0,2),</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>        <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(1,0), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(1,1), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(1,2),</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>        <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(2,0), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(2,1), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(2,2)</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    );</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    painter.setTransform(transform, <span class="keyword">true</span>);</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    painter.setBrush(Qt::red);</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keywordtype">double</span> side = qMin(width(), height()) * 0.6;</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    painter.drawRect(-side / 2.0, -side / 2.0, side, side); <span class="comment">// lol??????</span></div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>}</div>
+<div class="foldopen" id="foldopen00004" data-start="{" data-end="}">
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno"><a class="line" href="classMyszka.html#ae96bb3a03b6f5654fc02126c0d2ad8bd">    4</a></span><a class="code hl_function" href="classMyszka.html#ae96bb3a03b6f5654fc02126c0d2ad8bd">Myszka::Myszka</a>(<a class="code hl_class" href="classCalculator.html">Calculator</a>* calc ,QWidget* parent){</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span>        this-&gt;setParent(parent);</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>        <span class="keywordtype">float</span> values[] = {1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0};</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>        <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a> = <a class="code hl_typedef" href="graphicalobject_8hh.html#a3aaafa6d02619db44d09d403a6e36bcb">TransformMatrix2D</a>(values);</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>        connect(calc, &amp;<a class="code hl_signal" href="classCalculator.html#a287a1da98c3b3ba66f0a04d6b0259392">Calculator::CalculatedOrientation</a>, <span class="keyword">this</span>, &amp;<a class="code hl_slot" href="classMyszka.html#ab909963812723878ffef3765cd8507b2">Myszka::ReadOrientation</a>);</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    }</div>
 </div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="foldopen" id="foldopen00022" data-start="{" data-end="}">
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classMyszka.html#aced4c98a2e3a4824c096ca650ef2e75b">   22</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classMyszka.html#aced4c98a2e3a4824c096ca650ef2e75b">Myszka::SetMatrix</a>(QString&amp; data){</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    QTextStream data_stream(&amp;data);</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keywordtype">double</span> values[12];</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordflow">for</span> (<span class="keywordtype">double</span> &amp;value: values){ <span class="comment">//dziwne? czemu nie bezpośrednio do values?</span></div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        data_stream &gt;&gt; value;</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    }</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    </div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(0,0) = values[0];</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(0,1) = values[3]; </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(1,0) = values[1];</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(1,1) = values[4];</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    </div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(2,0) = <a class="code hl_define" href="graphicalobject_8hh.html#af96e8b04b174bc69de9f8373ca83f2eb">TransScale</a> * values[9]; </div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(2,1) = - <a class="code hl_define" href="graphicalobject_8hh.html#af96e8b04b174bc69de9f8373ca83f2eb">TransScale</a> * values[10];</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(2,2) = 1.0; </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(0,2) = 0.0;</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(1,2) = 0.0;</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>}</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="foldopen" id="foldopen00011" data-start="{" data-end="}">
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="classMyszka.html#a767e4bcb9bdbe9df23488c84ffb63663">   11</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classMyszka.html#a767e4bcb9bdbe9df23488c84ffb63663">Myszka::paintEvent</a>(QPaintEvent *event) {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    QPainter painter(<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    painter.setRenderHint(QPainter::Antialiasing);</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    painter.translate(width() / 2.0, height() / 2.0);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    QTransform transform(</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>        <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(0,0), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(0,1), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(0,2),</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(1,0), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(1,1), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(1,2),</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(2,0), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(2,1), <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(2,2)</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    );</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    painter.setTransform(transform, <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    painter.setBrush(Qt::red);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keywordtype">double</span> side = qMin(width(), height()) * 0.6;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    painter.drawRect(-side / 2.0, -side / 2.0, side, side); </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>}</div>
 </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
-<div class="foldopen" id="foldopen00042" data-start="{" data-end="}">
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="classMyszka.html#a78fee545ccd5bc37501d6997afac2ac5">   42</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classMyszka.html#a78fee545ccd5bc37501d6997afac2ac5">Myszka::ReadFromReader</a>(QString&amp; data){</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <a class="code hl_function" href="classMyszka.html#aced4c98a2e3a4824c096ca650ef2e75b">SetMatrix</a>(data);</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    this-&gt;update();</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>}</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="}">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classMyszka.html#a1fa30e9dbc8690d88a971539157b9049">   27</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classMyszka.html#a1fa30e9dbc8690d88a971539157b9049">Myszka::SetMatrix</a>(QMatrix3x3&amp; orientation){</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>   <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 2; ++i)</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>   <span class="keywordflow">for</span> (<span class="keywordtype">int</span> j = 0; j &lt; 2; ++j)</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>      <a class="code hl_variable" href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">matrix</a>(i, j) = orientation(i, j); </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
 </div>
-<div class="ttc" id="aclassMyszka_html_a767e4bcb9bdbe9df23488c84ffb63663"><div class="ttname"><a href="classMyszka.html#a767e4bcb9bdbe9df23488c84ffb63663">Myszka::paintEvent</a></div><div class="ttdeci">virtual void paintEvent(QPaintEvent *event) override</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8cpp_source.html#l00005">graphicalobject.cpp:5</a></div></div>
-<div class="ttc" id="aclassMyszka_html_a78fee545ccd5bc37501d6997afac2ac5"><div class="ttname"><a href="classMyszka.html#a78fee545ccd5bc37501d6997afac2ac5">Myszka::ReadFromReader</a></div><div class="ttdeci">void ReadFromReader(QString &amp;data)</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8cpp_source.html#l00042">graphicalobject.cpp:42</a></div></div>
-<div class="ttc" id="aclassMyszka_html_acaad27f8f06d3c1be98335e465b8f0f5"><div class="ttname"><a href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">Myszka::matrix</a></div><div class="ttdeci">TransformMatrix2D matrix</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8hh_source.html#l00016">graphicalobject.hh:16</a></div></div>
-<div class="ttc" id="aclassMyszka_html_aced4c98a2e3a4824c096ca650ef2e75b"><div class="ttname"><a href="classMyszka.html#aced4c98a2e3a4824c096ca650ef2e75b">Myszka::SetMatrix</a></div><div class="ttdeci">void SetMatrix(QString &amp;data)</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8cpp_source.html#l00022">graphicalobject.cpp:22</a></div></div>
-<div class="ttc" id="agraphicalobject_8hh_html_af96e8b04b174bc69de9f8373ca83f2eb"><div class="ttname"><a href="graphicalobject_8hh.html#af96e8b04b174bc69de9f8373ca83f2eb">TransScale</a></div><div class="ttdeci">#define TransScale</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8hh_source.html#l00011">graphicalobject.hh:11</a></div></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classMyszka.html#ab909963812723878ffef3765cd8507b2">   33</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classMyszka.html#ab909963812723878ffef3765cd8507b2">Myszka::ReadOrientation</a>(QMatrix3x3&amp; orientation){</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_function" href="classMyszka.html#a1fa30e9dbc8690d88a971539157b9049">SetMatrix</a>(orientation);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    this-&gt;update();</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
+</div>
+<div class="ttc" id="aclassCalculator_html"><div class="ttname"><a href="classCalculator.html">Calculator</a></div><div class="ttdoc">Na podstawie danych z czujnika wyznacza orientację oraz przemieszczenie obiektu.</div><div class="ttdef"><b>Definition</b> <a href="calculator_8hh_source.html#l00039">calculator.hh:39</a></div></div>
+<div class="ttc" id="aclassCalculator_html_a287a1da98c3b3ba66f0a04d6b0259392"><div class="ttname"><a href="classCalculator.html#a287a1da98c3b3ba66f0a04d6b0259392">Calculator::CalculatedOrientation</a></div><div class="ttdeci">void CalculatedOrientation(QMatrix3x3 &amp;orientation)</div><div class="ttdoc">Sygnał emitowany po wyznaczeniu nowej macierzy orientacji.</div><div class="ttdef"><b>Definition</b> <a href="moc__calculator_8cpp_source.html#l00165">moc_calculator.cpp:165</a></div></div>
+<div class="ttc" id="aclassMyszka_html_a1fa30e9dbc8690d88a971539157b9049"><div class="ttname"><a href="classMyszka.html#a1fa30e9dbc8690d88a971539157b9049">Myszka::SetMatrix</a></div><div class="ttdeci">void SetMatrix(QMatrix3x3 &amp;orientation)</div><div class="ttdoc">Aktualizuje wewnętrzną macierz transformacji.</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8cpp_source.html#l00027">graphicalobject.cpp:27</a></div></div>
+<div class="ttc" id="aclassMyszka_html_a767e4bcb9bdbe9df23488c84ffb63663"><div class="ttname"><a href="classMyszka.html#a767e4bcb9bdbe9df23488c84ffb63663">Myszka::paintEvent</a></div><div class="ttdeci">virtual void paintEvent(QPaintEvent *event) override</div><div class="ttdoc">Przeciążona metoda odpowiedzialna za rysowanie widgetu.</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8cpp_source.html#l00011">graphicalobject.cpp:11</a></div></div>
+<div class="ttc" id="aclassMyszka_html_ab909963812723878ffef3765cd8507b2"><div class="ttname"><a href="classMyszka.html#ab909963812723878ffef3765cd8507b2">Myszka::ReadOrientation</a></div><div class="ttdeci">void ReadOrientation(QMatrix3x3 &amp;orientation)</div><div class="ttdoc">Slot odbierający nową orientację.</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8cpp_source.html#l00033">graphicalobject.cpp:33</a></div></div>
+<div class="ttc" id="aclassMyszka_html_acaad27f8f06d3c1be98335e465b8f0f5"><div class="ttname"><a href="classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5">Myszka::matrix</a></div><div class="ttdeci">TransformMatrix2D matrix</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8hh_source.html#l00037">graphicalobject.hh:37</a></div></div>
+<div class="ttc" id="aclassMyszka_html_ae96bb3a03b6f5654fc02126c0d2ad8bd"><div class="ttname"><a href="classMyszka.html#ae96bb3a03b6f5654fc02126c0d2ad8bd">Myszka::Myszka</a></div><div class="ttdeci">Myszka(Calculator *calc, QWidget *parent=nullptr)</div><div class="ttdoc">Konstruktor obiektu graficznego.</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8cpp_source.html#l00004">graphicalobject.cpp:4</a></div></div>
+<div class="ttc" id="agraphicalobject_8hh_html_a3aaafa6d02619db44d09d403a6e36bcb"><div class="ttname"><a href="graphicalobject_8hh.html#a3aaafa6d02619db44d09d403a6e36bcb">TransformMatrix2D</a></div><div class="ttdeci">QGenericMatrix&lt; 3, 3, float &gt; TransformMatrix2D</div><div class="ttdef"><b>Definition</b> <a href="graphicalobject_8hh_source.html#l00024">graphicalobject.hh:24</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->

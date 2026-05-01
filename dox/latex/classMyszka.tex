@@ -2,8 +2,160 @@
 \hypertarget{classMyszka}{}\label{classMyszka}\index{Myszka@{Myszka}}
 
 
+Klasa odpowiadająca za graficzną reprezentację orientacji obiektu.  
+
+
+
+
 {\ttfamily \#include $<$graphicalobject.\+hh$>$}
 
 
 
 Diagram dziedziczenia dla Myszka
+% FIG 0
+
+
+Diagram współpracy dla Myszka\+:
+% FIG 1
+\doxysubsubsection*{Metody publiczne}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMyszka_ae96bb3a03b6f5654fc02126c0d2ad8bd}{Myszka}} (\mbox{\hyperlink{classCalculator}{Calculator}} \texorpdfstring{$\ast$}{*}calc, QWidget \texorpdfstring{$\ast$}{*}parent=nullptr)
+\begin{DoxyCompactList}\small\item\em Konstruktor obiektu graficznego. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb}{Transform\+Matrix2D}} \& \mbox{\hyperlink{classMyszka_ab8f1115aed211403a6cab7517f7abff4}{Get\+Matrix}} () const
+\begin{DoxyCompactList}\small\item\em Zwraca aktualną macierz transformacji obiektu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Metody chronione}
+\begin{DoxyCompactItemize}
+\item 
+virtual void \mbox{\hyperlink{classMyszka_a767e4bcb9bdbe9df23488c84ffb63663}{paint\+Event}} (QPaint\+Event \texorpdfstring{$\ast$}{*}event) override
+\begin{DoxyCompactList}\small\item\em Przeciążona metoda odpowiedzialna za rysowanie widgetu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Sloty prywatne}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classMyszka_ab909963812723878ffef3765cd8507b2}{Read\+Orientation}} (QMatrix3x3 \&orientation)
+\begin{DoxyCompactList}\small\item\em Slot odbierający nową orientację. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Metody prywatne}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classMyszka_a1fa30e9dbc8690d88a971539157b9049}{Set\+Matrix}} (QMatrix3x3 \&orientation)
+\begin{DoxyCompactList}\small\item\em Aktualizuje wewnętrzną macierz transformacji. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Atrybuty prywatne}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb}{Transform\+Matrix2D}} \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Opis szczegółowy}
+\doxylink{classMyszka}{Myszka} jest widgetem, który subskrybuje sygnały z klasy \doxylink{classCalculator}{Calculator}. Otrzymaną macierz orientacji 3D rzutuje na transformacje 2D (rotacja i translacja), które są następnie rysowane w metodzie \doxylink{classMyszka_a767e4bcb9bdbe9df23488c84ffb63663}{paint\+Event}. 
+
+Definicja w linii \mbox{\hyperlink{graphicalobject_8hh_source_l00033}{33}} pliku \mbox{\hyperlink{graphicalobject_8hh_source}{graphicalobject.\+hh}}.
+
+
+
+\doxysubsection{Dokumentacja konstruktora i destruktora}
+\Hypertarget{classMyszka_ae96bb3a03b6f5654fc02126c0d2ad8bd}\label{classMyszka_ae96bb3a03b6f5654fc02126c0d2ad8bd} 
+\index{Myszka@{Myszka}!Myszka@{Myszka}}
+\index{Myszka@{Myszka}!Myszka@{Myszka}}
+\doxysubsubsection{\texorpdfstring{Myszka()}{Myszka()}}
+{\footnotesize\ttfamily Myszka\+::\+Myszka (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classCalculator}{Calculator}} \texorpdfstring{$\ast$}{*}}]{calc,  }\item[{QWidget \texorpdfstring{$\ast$}{*}}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parametry}
+\mbox{\texttt{ in}}  & {\em calc} & -\/ wskaźnik na \doxylink{classCalculator}{Calculator}, z którego pobierane są dane. \\
+\hline
+\mbox{\texttt{ in}}  & {\em parent} & -\/ wskaźnik na widget nadrzędny.\\
+\hline
+\end{DoxyParams}
+Inicjalizuje macierz jako jednostkową i łączy sygnał \doxylink{classCalculator_a287a1da98c3b3ba66f0a04d6b0259392}{Calculator\+::\+Calculated\+Orientation} ze slotem \doxylink{classMyszka_ab909963812723878ffef3765cd8507b2}{Read\+Orientation}. 
+
+Definicja w linii \mbox{\hyperlink{graphicalobject_8cpp_source_l00004}{4}} pliku \mbox{\hyperlink{graphicalobject_8cpp_source}{graphicalobject.\+cpp}}.
+
+Oto graf wywołań dla tej funkcji\+:
+% FIG 2
+
+
+\doxysubsection{Dokumentacja funkcji składowych}
+\Hypertarget{classMyszka_ab8f1115aed211403a6cab7517f7abff4}\label{classMyszka_ab8f1115aed211403a6cab7517f7abff4} 
+\index{Myszka@{Myszka}!GetMatrix@{GetMatrix}}
+\index{GetMatrix@{GetMatrix}!Myszka@{Myszka}}
+\doxysubsubsection{\texorpdfstring{GetMatrix()}{GetMatrix()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb}{Transform\+Matrix2D}} \& Myszka\+::\+Get\+Matrix (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+\begin{DoxyReturn}{Zwraca}
+Kopia obiektu Transform\+Matrix2D. 
+\end{DoxyReturn}
+
+
+Definicja w linii \mbox{\hyperlink{graphicalobject_8hh_source_l00060}{60}} pliku \mbox{\hyperlink{graphicalobject_8hh_source}{graphicalobject.\+hh}}.
+
+\Hypertarget{classMyszka_a767e4bcb9bdbe9df23488c84ffb63663}\label{classMyszka_a767e4bcb9bdbe9df23488c84ffb63663} 
+\index{Myszka@{Myszka}!paintEvent@{paintEvent}}
+\index{paintEvent@{paintEvent}!Myszka@{Myszka}}
+\doxysubsubsection{\texorpdfstring{paintEvent()}{paintEvent()}}
+{\footnotesize\ttfamily void Myszka\+::paint\+Event (\begin{DoxyParamCaption}\item[{QPaint\+Event \texorpdfstring{$\ast$}{*}}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [protected]}, {\ttfamily [virtual]}}
+
+
+\begin{DoxyParams}[1]{Parametry}
+\mbox{\texttt{ in}}  & {\em event} & -\/ zdarzenie rysowania.\\
+\hline
+\end{DoxyParams}
+Wykorzystuje QPainter do narysowania kształtu obiektu z uwzględnieniem wartości przechowywanych w \doxylink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}. 
+
+Definicja w linii \mbox{\hyperlink{graphicalobject_8cpp_source_l00011}{11}} pliku \mbox{\hyperlink{graphicalobject_8cpp_source}{graphicalobject.\+cpp}}.
+
+\Hypertarget{classMyszka_ab909963812723878ffef3765cd8507b2}\label{classMyszka_ab909963812723878ffef3765cd8507b2} 
+\index{Myszka@{Myszka}!ReadOrientation@{ReadOrientation}}
+\index{ReadOrientation@{ReadOrientation}!Myszka@{Myszka}}
+\doxysubsubsection{\texorpdfstring{ReadOrientation}{ReadOrientation}}
+{\footnotesize\ttfamily void Myszka\+::\+Read\+Orientation (\begin{DoxyParamCaption}\item[{QMatrix3x3 \&}]{orientation }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}, {\ttfamily [slot]}}
+
+
+\begin{DoxyParams}[1]{Parametry}
+\mbox{\texttt{ in}}  & {\em orientation} & -\/ referencja do nowej macierzy orientacji 3D.\\
+\hline
+\end{DoxyParams}
+Wywołuje \doxylink{classMyszka_a1fa30e9dbc8690d88a971539157b9049}{Set\+Matrix} oraz wymusza odświeżenie widgetu (update). 
+
+Definicja w linii \mbox{\hyperlink{graphicalobject_8cpp_source_l00033}{33}} pliku \mbox{\hyperlink{graphicalobject_8cpp_source}{graphicalobject.\+cpp}}.
+
+Oto graf wywołań dla tej funkcji\+:
+% FIG 3
+Oto graf wywoływań tej funkcji\+:
+% FIG 4
+\Hypertarget{classMyszka_a1fa30e9dbc8690d88a971539157b9049}\label{classMyszka_a1fa30e9dbc8690d88a971539157b9049} 
+\index{Myszka@{Myszka}!SetMatrix@{SetMatrix}}
+\index{SetMatrix@{SetMatrix}!Myszka@{Myszka}}
+\doxysubsubsection{\texorpdfstring{SetMatrix()}{SetMatrix()}}
+{\footnotesize\ttfamily void Myszka\+::\+Set\+Matrix (\begin{DoxyParamCaption}\item[{QMatrix3x3 \&}]{orientation }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+\begin{DoxyParams}[1]{Parametry}
+\mbox{\texttt{ in}}  & {\em orientation} & -\/ macierz orientacji 3D przekazana z kalkulatora. \\
+\hline
+\end{DoxyParams}
+
+
+Definicja w linii \mbox{\hyperlink{graphicalobject_8cpp_source_l00027}{27}} pliku \mbox{\hyperlink{graphicalobject_8cpp_source}{graphicalobject.\+cpp}}.
+
+Oto graf wywoływań tej funkcji\+:
+% FIG 5
+
+
+\doxysubsection{Dokumentacja atrybutów składowych}
+\Hypertarget{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}\label{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5} 
+\index{Myszka@{Myszka}!matrix@{matrix}}
+\index{matrix@{matrix}!Myszka@{Myszka}}
+\doxysubsubsection{\texorpdfstring{matrix}{matrix}}
+{\footnotesize\ttfamily \mbox{\hyperlink{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb}{Transform\+Matrix2D}} Myszka\+::matrix\hspace{0.3cm}{\ttfamily [private]}}
+
+Macierz transformacji widoku (rotacje, skale i przesunięcia 2D) 
+
+Definicja w linii \mbox{\hyperlink{graphicalobject_8hh_source_l00037}{37}} pliku \mbox{\hyperlink{graphicalobject_8hh_source}{graphicalobject.\+hh}}.
+
+
+
+Dokumentacja dla tej klasy została wygenerowana z plików\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{graphicalobject_8hh}{graphicalobject.\+hh}}\item 
+\mbox{\hyperlink{graphicalobject_8cpp}{graphicalobject.\+cpp}}\end{DoxyCompactItemize}

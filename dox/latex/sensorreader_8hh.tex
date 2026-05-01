@@ -1,5 +1,10 @@
 \doxysection{Dokumentacja pliku sensorreader.\+hh}
 \hypertarget{sensorreader_8hh}{}\label{sensorreader_8hh}\index{sensorreader.hh@{sensorreader.hh}}
+
+
+Definicja klasy \doxylink{classSensorReader}{Sensor\+Reader} Plik zawiera definicję klasy \doxylink{classSensorReader}{Sensor\+Reader}, która odpowiada za fizyczną komunikację z czujnikiem IMU przez port szeregowy, weryfikację poprawności danych (CRC-\/8) oraz ich dystrybucję wewnątrz aplikacji.  
+
+
 {\ttfamily \#include $<$QMain\+Window$>$}\newline
 {\ttfamily \#include $<$QSerial\+Port$>$}\newline
 {\ttfamily \#include $<$QLabel$>$}\newline
@@ -12,4 +17,4 @@ Ten wykres pokazuje, które pliki bezpośrednio lub pośrednio załączają ten 
 \begin{DoxyCompactItemize}
 \item 
 class \mbox{\hyperlink{classSensorReader}{Sensor\+Reader}}
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Klasa odpowiedzialna za odczyt i weryfikację danych z portu szeregowego. \end{DoxyCompactList}\end{DoxyCompactItemize}

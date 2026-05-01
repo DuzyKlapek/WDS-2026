@@ -1,0 +1,658 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>wds-2026: Dokumentacja klasy Calculator</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">wds-2026
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Wygenerowano przez Doxygen 1.9.8 -->
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',false,false,'search.php','Szukaj');
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('classCalculator.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#signals">Sygnały</a> &#124;
+<a href="#pub-methods">Metody publiczne</a> &#124;
+<a href="#pri-slots">Sloty prywatne</a> &#124;
+<a href="#pri-attribs">Atrybuty prywatne</a> &#124;
+<a href="classCalculator-members.html">Lista wszystkich składowych</a>  </div>
+  <div class="headertitle"><div class="title">Dokumentacja klasy Calculator</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Na podstawie danych z czujnika wyznacza orientację oraz przemieszczenie obiektu.  
+ <a href="classCalculator.html#details">Więcej...</a></p>
+
+<p><code>#include &lt;<a class="el" href="calculator_8hh_source.html">calculator.hh</a>&gt;</code></p>
+<div class="dynheader">
+Diagram dziedziczenia dla Calculator</div>
+<div class="dyncontent">
+<div class="center"><img src="classCalculator__inherit__graph.png" border="0" usemap="#aCalculator_inherit__map" alt="Inheritance graph"/></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
+<div class="dynheader">
+Diagram współpracy dla Calculator:</div>
+<div class="dyncontent">
+<div class="center"><img src="classCalculator__coll__graph.png" border="0" usemap="#aCalculator_coll__map" alt="Collaboration graph"/></div>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="signals" name="signals"></a>
+Sygnały</h2></td></tr>
+<tr class="memitem:a287a1da98c3b3ba66f0a04d6b0259392" id="r_a287a1da98c3b3ba66f0a04d6b0259392"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a287a1da98c3b3ba66f0a04d6b0259392">CalculatedOrientation</a> (QMatrix3x3 &amp;orientation)</td></tr>
+<tr class="memdesc:a287a1da98c3b3ba66f0a04d6b0259392"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sygnał emitowany po wyznaczeniu nowej macierzy orientacji.  <br /></td></tr>
+<tr class="separator:a287a1da98c3b3ba66f0a04d6b0259392"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Metody publiczne</h2></td></tr>
+<tr class="memitem:a80166382e76a4afdf0f7c0f22a54bbf1" id="r_a80166382e76a4afdf0f7c0f22a54bbf1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a80166382e76a4afdf0f7c0f22a54bbf1">Calculator</a> (<a class="el" href="classSensorReader.html">SensorReader</a> *pSReader, QObject *parent=nullptr)</td></tr>
+<tr class="memdesc:a80166382e76a4afdf0f7c0f22a54bbf1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicjalizuje połączenie między <a class="el" href="classSensorReader.html">SensorReader</a> a <a class="el" href="classCalculator.html" title="Na podstawie danych z czujnika wyznacza orientację oraz przemieszczenie obiektu.">Calculator</a> oraz ustawia zmienne biblioteki RTIMULib.  <br /></td></tr>
+<tr class="separator:a80166382e76a4afdf0f7c0f22a54bbf1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c678d9836eecf03a5584dde3aedbbbc" id="r_a9c678d9836eecf03a5584dde3aedbbbc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a9c678d9836eecf03a5584dde3aedbbbc">~Calculator</a> ()</td></tr>
+<tr class="separator:a9c678d9836eecf03a5584dde3aedbbbc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea92a085e5c864ef04a3fd60444146e9" id="r_aea92a085e5c864ef04a3fd60444146e9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#aea92a085e5c864ef04a3fd60444146e9">CalculateOrientation</a> ()</td></tr>
+<tr class="memdesc:aea92a085e5c864ef04a3fd60444146e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wyznacza orientację i emituje sygnał CalulatedOrientation.  <br /></td></tr>
+<tr class="separator:aea92a085e5c864ef04a3fd60444146e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-slots" name="pri-slots"></a>
+Sloty prywatne</h2></td></tr>
+<tr class="memitem:ac6a17e97539dc451b79672a6216cfbd7" id="r_ac6a17e97539dc451b79672a6216cfbd7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#ac6a17e97539dc451b79672a6216cfbd7">ReadFromReader</a> (QString &amp;data)</td></tr>
+<tr class="memdesc:ac6a17e97539dc451b79672a6216cfbd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Slot obsługujący surowe dane tekstowe. Odczytuje wartości liczbowe ze strumienia i wywołuje <a class="el" href="classCalculator.html#aea92a085e5c864ef04a3fd60444146e9">CalculateOrientation</a>.  <br /></td></tr>
+<tr class="separator:ac6a17e97539dc451b79672a6216cfbd7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atrybuty prywatne</h2></td></tr>
+<tr class="memitem:a3d7f20a0c86a81276a6f11f17d12a2ea" id="r_a3d7f20a0c86a81276a6f11f17d12a2ea"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a3d7f20a0c86a81276a6f11f17d12a2ea">ax</a></td></tr>
+<tr class="separator:a3d7f20a0c86a81276a6f11f17d12a2ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad42b2680fd3a80236bf9dce68ccbf559" id="r_ad42b2680fd3a80236bf9dce68ccbf559"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#ad42b2680fd3a80236bf9dce68ccbf559">ay</a></td></tr>
+<tr class="separator:ad42b2680fd3a80236bf9dce68ccbf559"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d68e074519db290a864dd36b48e6f78" id="r_a4d68e074519db290a864dd36b48e6f78"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a4d68e074519db290a864dd36b48e6f78">az</a></td></tr>
+<tr class="separator:a4d68e074519db290a864dd36b48e6f78"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af75427ba13e92eb98e114db2b3c55ce4" id="r_af75427ba13e92eb98e114db2b3c55ce4"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#af75427ba13e92eb98e114db2b3c55ce4">gx</a></td></tr>
+<tr class="separator:af75427ba13e92eb98e114db2b3c55ce4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26dc9ec073390185275751aaa18a93d8" id="r_a26dc9ec073390185275751aaa18a93d8"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a26dc9ec073390185275751aaa18a93d8">gy</a></td></tr>
+<tr class="separator:a26dc9ec073390185275751aaa18a93d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3e3293a5f5743be42d5d8dcea078bf15" id="r_a3e3293a5f5743be42d5d8dcea078bf15"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a3e3293a5f5743be42d5d8dcea078bf15">gz</a></td></tr>
+<tr class="separator:a3e3293a5f5743be42d5d8dcea078bf15"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4745ede4f6bab4989ba0a931c9032402" id="r_a4745ede4f6bab4989ba0a931c9032402"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a4745ede4f6bab4989ba0a931c9032402">mx</a></td></tr>
+<tr class="separator:a4745ede4f6bab4989ba0a931c9032402"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a627b06a21510db69f75e8d1d602617be" id="r_a627b06a21510db69f75e8d1d602617be"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a627b06a21510db69f75e8d1d602617be">my</a></td></tr>
+<tr class="separator:a627b06a21510db69f75e8d1d602617be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7256f68f1dcb217914d6c3ffb217942e" id="r_a7256f68f1dcb217914d6c3ffb217942e"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a7256f68f1dcb217914d6c3ffb217942e">mz</a></td></tr>
+<tr class="separator:a7256f68f1dcb217914d6c3ffb217942e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4b815ca98cdd9d11f7da06306ce96060" id="r_a4b815ca98cdd9d11f7da06306ce96060"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a4b815ca98cdd9d11f7da06306ce96060">is_moving</a></td></tr>
+<tr class="separator:a4b815ca98cdd9d11f7da06306ce96060"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac385a41e8f8eb0ec16b28e129698e482" id="r_ac385a41e8f8eb0ec16b28e129698e482"><td class="memItemLeft" align="right" valign="top">RTIMUSettings *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#ac385a41e8f8eb0ec16b28e129698e482">m_settings</a></td></tr>
+<tr class="separator:ac385a41e8f8eb0ec16b28e129698e482"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a19d2a680f0f691e5fbb9a1ae9d7f5577" id="r_a19d2a680f0f691e5fbb9a1ae9d7f5577"><td class="memItemLeft" align="right" valign="top">RTIMU *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a19d2a680f0f691e5fbb9a1ae9d7f5577">m_imu</a></td></tr>
+<tr class="separator:a19d2a680f0f691e5fbb9a1ae9d7f5577"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47d14161fa8a1d6eb86a3e4796db638e" id="r_a47d14161fa8a1d6eb86a3e4796db638e"><td class="memItemLeft" align="right" valign="top">RTFusionRTQF *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCalculator.html#a47d14161fa8a1d6eb86a3e4796db638e">m_fusion</a></td></tr>
+<tr class="separator:a47d14161fa8a1d6eb86a3e4796db638e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Opis szczegółowy</h2>
+<div class="textblock"><p>Klasa ta otrzymuje dane z czujnika od <a class="el" href="classSensorReader.html">SensorReader</a> i wykorzystuje w metodzie <a class="el" href="classCalculator.html#aea92a085e5c864ef04a3fd60444146e9">CalculateOrientation()</a> do wyznaczania orientacji </p>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00039">39</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+</div><h2 class="groupheader">Dokumentacja konstruktora i destruktora</h2>
+<a id="a80166382e76a4afdf0f7c0f22a54bbf1" name="a80166382e76a4afdf0f7c0f22a54bbf1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80166382e76a4afdf0f7c0f22a54bbf1">&#9670;&#160;</a></span>Calculator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Calculator::Calculator </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classSensorReader.html">SensorReader</a> *&#160;</td>
+          <td class="paramname"><em>pSReader</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QObject *&#160;</td>
+          <td class="paramname"><em>parent</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Połączenie między <a class="el" href="classSensorReader.html">SensorReader</a> a <a class="el" href="classCalculator.html" title="Na podstawie danych z czujnika wyznacza orientację oraz przemieszczenie obiektu.">Calculator</a> realizowane jest za pomocą mechanizmu sygnałów i slotów z użyciem metody </p><div class="fragment"><div class="line">connect(pSReader, &amp;<a class="code hl_signal" href="classSensorReader.html#a954062ed2a1631763f396193227fd3e8">SensorReader::ReceivedSensorData</a>, <span class="keyword">this</span>, &amp;<a class="code hl_slot" href="classCalculator.html#ac6a17e97539dc451b79672a6216cfbd7">Calculator::ReadFromReader</a>);</div>
+<div class="ttc" id="aclassCalculator_html_ac6a17e97539dc451b79672a6216cfbd7"><div class="ttname"><a href="classCalculator.html#ac6a17e97539dc451b79672a6216cfbd7">Calculator::ReadFromReader</a></div><div class="ttdeci">void ReadFromReader(QString &amp;data)</div><div class="ttdoc">Slot obsługujący surowe dane tekstowe. Odczytuje wartości liczbowe ze strumienia i wywołuje Calculate...</div><div class="ttdef"><b>Definition</b> <a href="calculator_8cpp_source.html#l00026">calculator.cpp:26</a></div></div>
+<div class="ttc" id="aclassSensorReader_html_a954062ed2a1631763f396193227fd3e8"><div class="ttname"><a href="classSensorReader.html#a954062ed2a1631763f396193227fd3e8">SensorReader::ReceivedSensorData</a></div><div class="ttdeci">void ReceivedSensorData(QString &amp;data)</div><div class="ttdoc">Sygnał emitujący zweryfikowane dane sensorów.</div><div class="ttdef"><b>Definition</b> <a href="moc__sensorreader_8cpp_source.html#l00158">moc_sensorreader.cpp:158</a></div></div>
+</div><!-- fragment --> <dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">pSReader</td><td>- wskaźnik na <a class="el" href="classSensorReader.html">SensorReader</a> </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">parent</td><td>- wskaźnik na rodzica QObject </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8cpp_source.html#l00004">4</a> pliku <a class="el" href="calculator_8cpp_source.html">calculator.cpp</a>.</p>
+<div class="dynheader">
+Oto graf wywołań dla tej funkcji:</div>
+<div class="dyncontent">
+<div class="center"><img src="classCalculator_a80166382e76a4afdf0f7c0f22a54bbf1_cgraph.png" border="0" usemap="#aclassCalculator_a80166382e76a4afdf0f7c0f22a54bbf1_cgraph" alt=""/></div>
+</div>
+
+</div>
+</div>
+<a id="a9c678d9836eecf03a5584dde3aedbbbc" name="a9c678d9836eecf03a5584dde3aedbbbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c678d9836eecf03a5584dde3aedbbbc">&#9670;&#160;</a></span>~Calculator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Calculator::~Calculator </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Zwalnia miejsce zajmowane przez wskaźniki na zmienne potrzebne do działania RTIMULib </p>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8cpp_source.html#l00020">20</a> pliku <a class="el" href="calculator_8cpp_source.html">calculator.cpp</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Dokumentacja funkcji składowych</h2>
+<a id="a287a1da98c3b3ba66f0a04d6b0259392" name="a287a1da98c3b3ba66f0a04d6b0259392"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a287a1da98c3b3ba66f0a04d6b0259392">&#9670;&#160;</a></span>CalculatedOrientation</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Calculator::CalculatedOrientation </td>
+          <td>(</td>
+          <td class="paramtype">QMatrix3x3 &amp;&#160;</td>
+          <td class="paramname"><em>orientation</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">signal</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">orientation</td><td>- wyliczona macierz obrotu 3x3. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definicja w linii <a class="el" href="moc__calculator_8cpp_source.html#l00165">165</a> pliku <a class="el" href="moc__calculator_8cpp_source.html">moc_calculator.cpp</a>.</p>
+<div class="dynheader">
+Oto graf wywoływań tej funkcji:</div>
+<div class="dyncontent">
+<div class="center"><img src="classCalculator_a287a1da98c3b3ba66f0a04d6b0259392_icgraph.png" border="0" usemap="#aclassCalculator_a287a1da98c3b3ba66f0a04d6b0259392_icgraph" alt=""/></div>
+</div>
+
+</div>
+</div>
+<a id="aea92a085e5c864ef04a3fd60444146e9" name="aea92a085e5c864ef04a3fd60444146e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea92a085e5c864ef04a3fd60444146e9">&#9670;&#160;</a></span>CalculateOrientation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Calculator::CalculateOrientation </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Metoda przetwarza dane z akcelerometru, magnetometru i żyroskopu przy użyciu algorytmu fuzji, a następnie emituje wynik poprzez sygnał <a class="el" href="classCalculator.html#a287a1da98c3b3ba66f0a04d6b0259392">CalculatedOrientation</a>. </p>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8cpp_source.html#l00033">33</a> pliku <a class="el" href="calculator_8cpp_source.html">calculator.cpp</a>.</p>
+<div class="dynheader">
+Oto graf wywołań dla tej funkcji:</div>
+<div class="dyncontent">
+<div class="center"><img src="classCalculator_aea92a085e5c864ef04a3fd60444146e9_cgraph.png" border="0" usemap="#aclassCalculator_aea92a085e5c864ef04a3fd60444146e9_cgraph" alt=""/></div>
+</div>
+<div class="dynheader">
+Oto graf wywoływań tej funkcji:</div>
+<div class="dyncontent">
+<div class="center"><img src="classCalculator_aea92a085e5c864ef04a3fd60444146e9_icgraph.png" border="0" usemap="#aclassCalculator_aea92a085e5c864ef04a3fd60444146e9_icgraph" alt=""/></div>
+</div>
+
+</div>
+</div>
+<a id="ac6a17e97539dc451b79672a6216cfbd7" name="ac6a17e97539dc451b79672a6216cfbd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6a17e97539dc451b79672a6216cfbd7">&#9670;&#160;</a></span>ReadFromReader</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Calculator::ReadFromReader </td>
+          <td>(</td>
+          <td class="paramtype">QString &amp;&#160;</td>
+          <td class="paramname"><em>data</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span><span class="mlabel">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>- ciąg znaków z portu szeregowego. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8cpp_source.html#l00026">26</a> pliku <a class="el" href="calculator_8cpp_source.html">calculator.cpp</a>.</p>
+<div class="dynheader">
+Oto graf wywołań dla tej funkcji:</div>
+<div class="dyncontent">
+<div class="center"><img src="classCalculator_ac6a17e97539dc451b79672a6216cfbd7_cgraph.png" border="0" usemap="#aclassCalculator_ac6a17e97539dc451b79672a6216cfbd7_cgraph" alt=""/></div>
+</div>
+<div class="dynheader">
+Oto graf wywoływań tej funkcji:</div>
+<div class="dyncontent">
+<div class="center"><img src="classCalculator_ac6a17e97539dc451b79672a6216cfbd7_icgraph.png" border="0" usemap="#aclassCalculator_ac6a17e97539dc451b79672a6216cfbd7_icgraph" alt=""/></div>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">Dokumentacja atrybutów składowych</h2>
+<a id="a3d7f20a0c86a81276a6f11f17d12a2ea" name="a3d7f20a0c86a81276a6f11f17d12a2ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d7f20a0c86a81276a6f11f17d12a2ea">&#9670;&#160;</a></span>ax</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Calculator::ax</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Surowe dane z akcelerometru w osiach lokalnych czujnika X, Y i Z </p>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00042">42</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="ad42b2680fd3a80236bf9dce68ccbf559" name="ad42b2680fd3a80236bf9dce68ccbf559"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad42b2680fd3a80236bf9dce68ccbf559">&#9670;&#160;</a></span>ay</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Calculator::ay</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00042">42</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="a4d68e074519db290a864dd36b48e6f78" name="a4d68e074519db290a864dd36b48e6f78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d68e074519db290a864dd36b48e6f78">&#9670;&#160;</a></span>az</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Calculator::az</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00042">42</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="af75427ba13e92eb98e114db2b3c55ce4" name="af75427ba13e92eb98e114db2b3c55ce4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af75427ba13e92eb98e114db2b3c55ce4">&#9670;&#160;</a></span>gx</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Calculator::gx</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Surowe dane z żyroskopu w osiach lokalnych czujnika X, Y i Z </p>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00044">44</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="a26dc9ec073390185275751aaa18a93d8" name="a26dc9ec073390185275751aaa18a93d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26dc9ec073390185275751aaa18a93d8">&#9670;&#160;</a></span>gy</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Calculator::gy</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00044">44</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="a3e3293a5f5743be42d5d8dcea078bf15" name="a3e3293a5f5743be42d5d8dcea078bf15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e3293a5f5743be42d5d8dcea078bf15">&#9670;&#160;</a></span>gz</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Calculator::gz</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00044">44</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="a4b815ca98cdd9d11f7da06306ce96060" name="a4b815ca98cdd9d11f7da06306ce96060"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b815ca98cdd9d11f7da06306ce96060">&#9670;&#160;</a></span>is_moving</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Calculator::is_moving</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Stan przycisku 1/0 - wciśnięty/nie wciśnięty </p>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00048">48</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="a47d14161fa8a1d6eb86a3e4796db638e" name="a47d14161fa8a1d6eb86a3e4796db638e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47d14161fa8a1d6eb86a3e4796db638e">&#9670;&#160;</a></span>m_fusion</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">RTFusionRTQF* Calculator::m_fusion</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Wskaźnik na zmienną potrzebną do poprawnego działania biblioteki RTIMULib </p>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00054">54</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="a19d2a680f0f691e5fbb9a1ae9d7f5577" name="a19d2a680f0f691e5fbb9a1ae9d7f5577"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19d2a680f0f691e5fbb9a1ae9d7f5577">&#9670;&#160;</a></span>m_imu</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">RTIMU* Calculator::m_imu</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Wskaźnik na zmienną potrzebną do poprawnego działania biblioteki RTIMULib </p>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00052">52</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="ac385a41e8f8eb0ec16b28e129698e482" name="ac385a41e8f8eb0ec16b28e129698e482"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac385a41e8f8eb0ec16b28e129698e482">&#9670;&#160;</a></span>m_settings</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">RTIMUSettings* Calculator::m_settings</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Wskaźnik na zmienną potrzebną do poprawnego działania biblioteki RTIMULib </p>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00050">50</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="a4745ede4f6bab4989ba0a931c9032402" name="a4745ede4f6bab4989ba0a931c9032402"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4745ede4f6bab4989ba0a931c9032402">&#9670;&#160;</a></span>mx</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Calculator::mx</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Surowe dane z magnetometru w osiach lokalnych czujnika X, Y i Z </p>
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00046">46</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="a627b06a21510db69f75e8d1d602617be" name="a627b06a21510db69f75e8d1d602617be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a627b06a21510db69f75e8d1d602617be">&#9670;&#160;</a></span>my</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Calculator::my</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00046">46</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<a id="a7256f68f1dcb217914d6c3ffb217942e" name="a7256f68f1dcb217914d6c3ffb217942e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7256f68f1dcb217914d6c3ffb217942e">&#9670;&#160;</a></span>mz</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float Calculator::mz</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definicja w linii <a class="el" href="calculator_8hh_source.html#l00046">46</a> pliku <a class="el" href="calculator_8hh_source.html">calculator.hh</a>.</p>
+
+</div>
+</div>
+<hr/>Dokumentacja dla tej klasy została wygenerowana z plików:<ul>
+<li><a class="el" href="calculator_8hh_source.html">calculator.hh</a></li>
+<li><a class="el" href="moc__calculator_8cpp_source.html">moc_calculator.cpp</a></li>
+<li><a class="el" href="calculator_8cpp_source.html">calculator.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="classCalculator.html">Calculator</a></li>
+    <li class="footer">Wygenerowano przez <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

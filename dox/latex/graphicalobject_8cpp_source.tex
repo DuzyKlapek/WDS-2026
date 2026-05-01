@@ -5,47 +5,38 @@
 \DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00001}00001\ \textcolor{preprocessor}{\#include\ "{}../inc/graphicalobject.hh"{}}}
 \DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00002}00002\ }
 \DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00003}00003\ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00004}00004\ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00005}\mbox{\hyperlink{classMyszka_a767e4bcb9bdbe9df23488c84ffb63663}{00005}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMyszka_a767e4bcb9bdbe9df23488c84ffb63663}{Myszka::paintEvent}}(QPaintEvent\ *event)\ \{}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00006}00006\ \ \ \ \ QPainter\ painter(\textcolor{keyword}{this});}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00007}00007\ \ \ \ \ \textcolor{comment}{//painter.fillRect(rect(),\ Qt::white);}}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00008}00008\ \ \ \ \ painter.setRenderHint(QPainter::Antialiasing);}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00009}00009\ \ \ \ \ painter.translate(width()\ /\ 2.0,\ height()\ /\ 2.0);}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00010}00010\ \ \ \ \ QTransform\ transform(}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00011}00011\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(0,0),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(0,1),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(0,2),}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00012}00012\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(1,0),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(1,1),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(1,2),}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00013}00013\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(2,0),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(2,1),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(2,2)}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00014}00014\ \ \ \ \ );}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00015}00015\ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00016}00016\ \ \ \ \ painter.setTransform(transform,\ \textcolor{keyword}{true});}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00017}00017\ \ \ \ \ painter.setBrush(Qt::red);}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00018}00018\ \ \ \ \ \textcolor{keywordtype}{double}\ side\ =\ qMin(width(),\ height())\ *\ 0.6;}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00019}00019\ \ \ \ \ painter.drawRect(-\/side\ /\ 2.0,\ -\/side\ /\ 2.0,\ side,\ side);\ \textcolor{comment}{//\ lol??????}}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00020}00020\ \}}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00021}00021\ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00022}\mbox{\hyperlink{classMyszka_aced4c98a2e3a4824c096ca650ef2e75b}{00022}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMyszka_aced4c98a2e3a4824c096ca650ef2e75b}{Myszka::SetMatrix}}(QString\&\ data)\{}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00023}00023\ \ \ \ \ QTextStream\ data\_stream(\&data);}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00024}00024\ \ \ \ \ \textcolor{keywordtype}{double}\ values[12];}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00025}00025\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{double}\ \&value:\ values)\{\ \textcolor{comment}{//dziwne?\ czemu\ nie\ bezpośrednio\ do\ values?}}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00026}00026\ \ \ \ \ \ \ \ \ data\_stream\ >>\ value;}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00027}00027\ \ \ \ \ \}}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00028}00028\ \ \ \ \ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00029}00029\ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(0,0)\ =\ values[0];}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00030}00030\ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(0,1)\ =\ values[3];\ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00031}00031\ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(1,0)\ =\ values[1];}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00032}00032\ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(1,1)\ =\ values[4];}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00033}00033\ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00034}00034\ \ \ \ \ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00035}00035\ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(2,0)\ =\ \mbox{\hyperlink{graphicalobject_8hh_af96e8b04b174bc69de9f8373ca83f2eb}{TransScale}}\ *\ values[9];\ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00036}00036\ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(2,1)\ =\ -\/\ \mbox{\hyperlink{graphicalobject_8hh_af96e8b04b174bc69de9f8373ca83f2eb}{TransScale}}\ *\ values[10];}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00037}00037\ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(2,2)\ =\ 1.0;\ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00038}00038\ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(0,2)\ =\ 0.0;}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00039}00039\ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(1,2)\ =\ 0.0;}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00040}00040\ \}}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00041}00041\ }
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00042}\mbox{\hyperlink{classMyszka_a78fee545ccd5bc37501d6997afac2ac5}{00042}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMyszka_a78fee545ccd5bc37501d6997afac2ac5}{Myszka::ReadFromReader}}(QString\&\ data)\{}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00043}00043\ \ \ \ \ \mbox{\hyperlink{classMyszka_aced4c98a2e3a4824c096ca650ef2e75b}{SetMatrix}}(data);}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00044}00044\ \ \ \ \ this-\/>update();}
-\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00045}00045\ \}}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00004}\mbox{\hyperlink{classMyszka_ae96bb3a03b6f5654fc02126c0d2ad8bd}{00004}}\ \mbox{\hyperlink{classMyszka_ae96bb3a03b6f5654fc02126c0d2ad8bd}{Myszka::Myszka}}(\mbox{\hyperlink{classCalculator}{Calculator}}*\ calc\ ,QWidget*\ parent)\{}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00005}00005\ \ \ \ \ \ \ \ \ this-\/>setParent(parent);}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00006}00006\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{float}\ values[]\ =\ \{1.0,\ 0.0,\ 0.0,\ 0.0,\ 1.0,\ 0.0,\ 0.0,\ 0.0,\ 1.0\};}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00007}00007\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}\ =\ \mbox{\hyperlink{graphicalobject_8hh_a3aaafa6d02619db44d09d403a6e36bcb}{TransformMatrix2D}}(values);}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00008}00008\ \ \ \ \ \ \ \ \ connect(calc,\ \&\mbox{\hyperlink{classCalculator_a287a1da98c3b3ba66f0a04d6b0259392}{Calculator::CalculatedOrientation}},\ \textcolor{keyword}{this},\ \&\mbox{\hyperlink{classMyszka_ab909963812723878ffef3765cd8507b2}{Myszka::ReadOrientation}});}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00009}00009\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00011}\mbox{\hyperlink{classMyszka_a767e4bcb9bdbe9df23488c84ffb63663}{00011}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMyszka_a767e4bcb9bdbe9df23488c84ffb63663}{Myszka::paintEvent}}(QPaintEvent\ *event)\ \{}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00012}00012\ \ \ \ \ QPainter\ painter(\textcolor{keyword}{this});}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00013}00013\ \ \ \ \ painter.setRenderHint(QPainter::Antialiasing);}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00014}00014\ \ \ \ \ painter.translate(width()\ /\ 2.0,\ height()\ /\ 2.0);}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00015}00015\ \ \ \ \ QTransform\ transform(}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00016}00016\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(0,0),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(0,1),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(0,2),}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00017}00017\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(1,0),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(1,1),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(1,2),}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00018}00018\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(2,0),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(2,1),\ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(2,2)}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00019}00019\ \ \ \ \ );}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00021}00021\ \ \ \ \ painter.setTransform(transform,\ \textcolor{keyword}{true});}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00022}00022\ \ \ \ \ painter.setBrush(Qt::red);}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00023}00023\ \ \ \ \ \textcolor{keywordtype}{double}\ side\ =\ qMin(width(),\ height())\ *\ 0.6;}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00024}00024\ \ \ \ \ painter.drawRect(-\/side\ /\ 2.0,\ -\/side\ /\ 2.0,\ side,\ side);\ }
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00025}00025\ \}}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00026}00026\ }
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00027}\mbox{\hyperlink{classMyszka_a1fa30e9dbc8690d88a971539157b9049}{00027}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMyszka_a1fa30e9dbc8690d88a971539157b9049}{Myszka::SetMatrix}}(QMatrix3x3\&\ orientation)\{}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00028}00028\ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ 2;\ ++i)}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00029}00029\ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ j\ =\ 0;\ j\ <\ 2;\ ++j)}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00030}00030\ \ \ \ \ \ \ \mbox{\hyperlink{classMyszka_acaad27f8f06d3c1be98335e465b8f0f5}{matrix}}(i,\ j)\ =\ orientation(i,\ j);\ }
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00031}00031\ \}}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00032}00032\ }
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00033}\mbox{\hyperlink{classMyszka_ab909963812723878ffef3765cd8507b2}{00033}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMyszka_ab909963812723878ffef3765cd8507b2}{Myszka::ReadOrientation}}(QMatrix3x3\&\ orientation)\{}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00034}00034\ \ \ \ \ \mbox{\hyperlink{classMyszka_a1fa30e9dbc8690d88a971539157b9049}{SetMatrix}}(orientation);}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00035}00035\ \ \ \ \ this-\/>update();}
+\DoxyCodeLine{\Hypertarget{graphicalobject_8cpp_source_l00036}00036\ \}}
 
 \end{DoxyCode}

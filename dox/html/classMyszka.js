@@ -1,9 +1,9 @@
 var classMyszka =
 [
-    [ "Myszka", "classMyszka.html#afbe5b5d19b396f5eb649e1fe630a5ad7", null ],
-    [ "GetMatrix", "classMyszka.html#a11f3eb4890df018f380cdbd255d44159", null ],
+    [ "Myszka", "classMyszka.html#ae96bb3a03b6f5654fc02126c0d2ad8bd", null ],
+    [ "GetMatrix", "classMyszka.html#ab8f1115aed211403a6cab7517f7abff4", null ],
     [ "paintEvent", "classMyszka.html#a767e4bcb9bdbe9df23488c84ffb63663", null ],
-    [ "ReadFromReader", "classMyszka.html#a78fee545ccd5bc37501d6997afac2ac5", null ],
-    [ "SetMatrix", "classMyszka.html#aced4c98a2e3a4824c096ca650ef2e75b", null ],
+    [ "ReadOrientation", "classMyszka.html#ab909963812723878ffef3765cd8507b2", null ],
+    [ "SetMatrix", "classMyszka.html#a1fa30e9dbc8690d88a971539157b9049", null ],
     [ "matrix", "classMyszka.html#acaad27f8f06d3c1be98335e465b8f0f5", null ]
 ];

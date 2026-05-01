@@ -65,6 +65,9 @@ $(document).ready(function(){initNavTree('main_8cpp.html',''); initResizable(); 
   <div class="headertitle"><div class="title">Dokumentacja pliku main.cpp</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Główny plik wejściowy aplikacji.  
+<a href="#details">Więcej...</a></p>
 <div class="textblock"><code>#include &lt;QApplication&gt;</code><br />
 <code>#include &lt;QMainWindow&gt;</code><br />
 <code>#include &quot;<a class="el" href="oknomanipulatora_8hh_source.html">../inc/oknomanipulatora.hh</a>&quot;</code><br />
@@ -80,14 +83,22 @@ Wykres zależności załączania dla main.cpp:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Komponenty</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOknoAplikacji.html">OknoAplikacji</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Główne okno systemowe typu QMainWindow.  <a href="classOknoAplikacji.html#details">Więcej...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Funkcje</h2></td></tr>
 <tr class="memitem:a0ddf1224851353fc92bfbff6f499fa97" id="r_a0ddf1224851353fc92bfbff6f499fa97"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a0ddf1224851353fc92bfbff6f499fa97">main</a> (int argc, char *argv[])</td></tr>
+<tr class="memdesc:a0ddf1224851353fc92bfbff6f499fa97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Główna funkcja programu.  <br /></td></tr>
 <tr class="separator:a0ddf1224851353fc92bfbff6f499fa97"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Dokumentacja funkcji</h2>
+<a name="details" id="details"></a><h2 class="groupheader">Opis szczegółowy</h2>
+<div class="textblock"><ul>
+<li>Plik ten definiuje klasę <a class="el" href="classOknoAplikacji.html" title="Główne okno systemowe typu QMainWindow.">OknoAplikacji</a> oraz zawiera funkcję main, która inicjalizuje pętlę zdarzeń Qt i wyświetla interfejs użytkownika. </li>
+</ul>
+
+<p class="definition">Definicja w pliku <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+</div><h2 class="groupheader">Dokumentacja funkcji</h2>
 <a id="a0ddf1224851353fc92bfbff6f499fa97" name="a0ddf1224851353fc92bfbff6f499fa97"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0ddf1224851353fc92bfbff6f499fa97">&#9670;&#160;</a></span>main()</h2>
 
@@ -113,8 +124,20 @@ Funkcje</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+<ul>
+<li><dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">argc</td><td>- liczba argumentów linii poleceń. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">argv</td><td>- tablica argumentów linii poleceń. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Zwraca</dt><dd>Kod wyjścia aplikacji (0 w przypadku sukcesu).</dd></dl>
+</li>
+<li>Inicjalizuje obiekt QApplication, tworzy główne <a class="el" href="classOknoAplikacji.html">OknoAplikacji</a>, wyświetla je na ekranie i uruchamia pętlę zdarzeń Qt (app.exec()). </li>
+</ul>
 
-<p class="definition">Definicja w linii <a class="el" href="main_8cpp_source.html#l00016">16</a> pliku <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
+<p class="definition">Definicja w linii <a class="el" href="main_8cpp_source.html#l00041">41</a> pliku <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
 
 </div>
 </div>

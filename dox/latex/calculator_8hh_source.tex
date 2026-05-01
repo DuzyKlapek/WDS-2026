@@ -1,0 +1,47 @@
+\doxysection{calculator.\+hh}
+\hypertarget{calculator_8hh_source}{}\label{calculator_8hh_source}\index{calculator.hh@{calculator.hh}}
+\mbox{\hyperlink{calculator_8hh}{Idź do dokumentacji tego pliku.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ CALCULATOR\_HH}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00002}00002\ \textcolor{preprocessor}{\#define\ CALCULATOR\_HH}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00016}00016\ \textcolor{preprocessor}{\#include\ <QDateTime>}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00017}00017\ \textcolor{preprocessor}{\#include\ <QWidget>}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00018}00018\ \textcolor{preprocessor}{\#include\ <QPainter>}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00019}00019\ \textcolor{preprocessor}{\#include\ <QGenericMatrix>}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00020}00020\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00021}00021\ \textcolor{preprocessor}{\#include\ <QTextStream>}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00022}00022\ \textcolor{preprocessor}{\#include\ <RTIMULib.h>}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00023}00023\ \textcolor{preprocessor}{\#include\ <RTMath.h>}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00024}00024\ \textcolor{preprocessor}{\#include"{}\mbox{\hyperlink{sensorreader_8hh}{sensorreader.hh}}"{}}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00025}00025\ \textcolor{preprocessor}{\#include\ "{}RTFusionRTQF.h"{}}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00026}00026\ }
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00027}\mbox{\hyperlink{calculator_8hh_a12c7b17bb03dc66dac226cdfe74f3c2d}{00027}}\ \textcolor{preprocessor}{\#define\ ACC\_SCALE\ 9.81f/4096.0f}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00028}\mbox{\hyperlink{calculator_8hh_a0e71043093f061901ac5543f9e736a4d}{00028}}\ \textcolor{preprocessor}{\#define\ GYR\_SCALE\ (M\_PI/180.0f)/(131.072f)}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00029}\mbox{\hyperlink{calculator_8hh_af91ea782523c15cb13ede694b43d1510}{00029}}\ \textcolor{preprocessor}{\#define\ MAG\_SCALE\ 0.015f}}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00030}00030\ }
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00039}\mbox{\hyperlink{classCalculator}{00039}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCalculator}{Calculator}}:\ \textcolor{keyword}{public}\ QObject\{}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00040}00040\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00042}\mbox{\hyperlink{classCalculator_a3d7f20a0c86a81276a6f11f17d12a2ea}{00042}}\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{classCalculator_a3d7f20a0c86a81276a6f11f17d12a2ea}{ax}},\mbox{\hyperlink{classCalculator_ad42b2680fd3a80236bf9dce68ccbf559}{ay}},\mbox{\hyperlink{classCalculator_a4d68e074519db290a864dd36b48e6f78}{az}};}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00044}\mbox{\hyperlink{classCalculator_af75427ba13e92eb98e114db2b3c55ce4}{00044}}\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{classCalculator_af75427ba13e92eb98e114db2b3c55ce4}{gx}},\mbox{\hyperlink{classCalculator_a26dc9ec073390185275751aaa18a93d8}{gy}},\mbox{\hyperlink{classCalculator_a3e3293a5f5743be42d5d8dcea078bf15}{gz}};}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00046}\mbox{\hyperlink{classCalculator_a4745ede4f6bab4989ba0a931c9032402}{00046}}\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{classCalculator_a4745ede4f6bab4989ba0a931c9032402}{mx}},\mbox{\hyperlink{classCalculator_a627b06a21510db69f75e8d1d602617be}{my}},\mbox{\hyperlink{classCalculator_a7256f68f1dcb217914d6c3ffb217942e}{mz}};}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00048}\mbox{\hyperlink{classCalculator_a4b815ca98cdd9d11f7da06306ce96060}{00048}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classCalculator_a4b815ca98cdd9d11f7da06306ce96060}{is\_moving}};}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00050}\mbox{\hyperlink{classCalculator_ac385a41e8f8eb0ec16b28e129698e482}{00050}}\ \ \ \ \ RTIMUSettings\ *\mbox{\hyperlink{classCalculator_ac385a41e8f8eb0ec16b28e129698e482}{m\_settings}};}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00052}\mbox{\hyperlink{classCalculator_a19d2a680f0f691e5fbb9a1ae9d7f5577}{00052}}\ \ \ \ \ RTIMU\ *\mbox{\hyperlink{classCalculator_a19d2a680f0f691e5fbb9a1ae9d7f5577}{m\_imu}};}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00054}\mbox{\hyperlink{classCalculator_a47d14161fa8a1d6eb86a3e4796db638e}{00054}}\ \ \ \ \ RTFusionRTQF\ *\mbox{\hyperlink{classCalculator_a47d14161fa8a1d6eb86a3e4796db638e}{m\_fusion}};}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00055}00055\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00065}00065\ \ \ \ \ \mbox{\hyperlink{classCalculator}{Calculator}}(\mbox{\hyperlink{classSensorReader}{SensorReader}}*\ pSReader,QObject*\ parent\ =\textcolor{keyword}{nullptr});}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00067}00067\ \ \ \ \ \mbox{\hyperlink{classCalculator_a9c678d9836eecf03a5584dde3aedbbbc}{\string~Calculator}}();}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00073}00073\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classCalculator_aea92a085e5c864ef04a3fd60444146e9}{CalculateOrientation}}();}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00074}00074\ \ \ \ \ \textcolor{keyword}{private}\ slots:}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00080}00080\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classCalculator_ac6a17e97539dc451b79672a6216cfbd7}{ReadFromReader}}(QString\&\ data);}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00081}00081\ \ \ \ \ signals:}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00086}00086\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classCalculator_a287a1da98c3b3ba66f0a04d6b0259392}{CalculatedOrientation}}(QMatrix3x3\&\ orientation);}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00087}00087\ \};}
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00088}00088\ }
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00089}00089\ }
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00090}00090\ }
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00091}00091\ }
+\DoxyCodeLine{\Hypertarget{calculator_8hh_source_l00092}00092\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

@@ -1,0 +1,76 @@
+\doxysection{Dokumentacja pliku calculator.\+hh}
+\hypertarget{calculator_8hh}{}\label{calculator_8hh}\index{calculator.hh@{calculator.hh}}
+
+
+Definicja klasy \doxylink{classCalculator}{Calculator}.  
+
+
+{\ttfamily \#include $<$QDate\+Time$>$}\newline
+{\ttfamily \#include $<$QWidget$>$}\newline
+{\ttfamily \#include $<$QPainter$>$}\newline
+{\ttfamily \#include $<$QGeneric\+Matrix$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$QText\+Stream$>$}\newline
+{\ttfamily \#include $<$RTIMULib.\+h$>$}\newline
+{\ttfamily \#include $<$RTMath.\+h$>$}\newline
+{\ttfamily \#include "{}sensorreader.\+hh"{}}\newline
+{\ttfamily \#include "{}RTFusion\+RTQF.\+h"{}}\newline
+Wykres zależności załączania dla calculator.\+hh\+:
+% FIG 0
+Ten wykres pokazuje, które pliki bezpośrednio lub pośrednio załączają ten plik\+:
+% FIG 1
+\doxysubsubsection*{Komponenty}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classCalculator}{Calculator}}
+\begin{DoxyCompactList}\small\item\em Na podstawie danych z czujnika wyznacza orientację oraz przemieszczenie obiektu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Definicje}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{calculator_8hh_a12c7b17bb03dc66dac226cdfe74f3c2d}{ACC\+\_\+\+SCALE}}~9.\+81f/4096.\+0f
+\item 
+\#define \mbox{\hyperlink{calculator_8hh_a0e71043093f061901ac5543f9e736a4d}{GYR\+\_\+\+SCALE}}~(M\+\_\+\+PI/180.\+0f)/(131.\+072f)
+\item 
+\#define \mbox{\hyperlink{calculator_8hh_af91ea782523c15cb13ede694b43d1510}{MAG\+\_\+\+SCALE}}~0.\+015f
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Opis szczegółowy}
+Plik zawiera definicję klasy \doxylink{classCalculator}{Calculator}, która wykorzystuje otrzymane z czujnika dane ~\newline
+ do wyznaczania orientacji oraz przemieszczenia obiektu wirtualnego. 
+
+Definicja w pliku \mbox{\hyperlink{calculator_8hh_source}{calculator.\+hh}}.
+
+
+
+\doxysubsection{Dokumentacja definicji}
+\Hypertarget{calculator_8hh_a12c7b17bb03dc66dac226cdfe74f3c2d}\label{calculator_8hh_a12c7b17bb03dc66dac226cdfe74f3c2d} 
+\index{calculator.hh@{calculator.hh}!ACC\_SCALE@{ACC\_SCALE}}
+\index{ACC\_SCALE@{ACC\_SCALE}!calculator.hh@{calculator.hh}}
+\doxysubsubsection{\texorpdfstring{ACC\_SCALE}{ACC\_SCALE}}
+{\footnotesize\ttfamily \#define ACC\+\_\+\+SCALE~9.\+81f/4096.\+0f}
+
+
+
+Definicja w linii \mbox{\hyperlink{calculator_8hh_source_l00027}{27}} pliku \mbox{\hyperlink{calculator_8hh_source}{calculator.\+hh}}.
+
+\Hypertarget{calculator_8hh_a0e71043093f061901ac5543f9e736a4d}\label{calculator_8hh_a0e71043093f061901ac5543f9e736a4d} 
+\index{calculator.hh@{calculator.hh}!GYR\_SCALE@{GYR\_SCALE}}
+\index{GYR\_SCALE@{GYR\_SCALE}!calculator.hh@{calculator.hh}}
+\doxysubsubsection{\texorpdfstring{GYR\_SCALE}{GYR\_SCALE}}
+{\footnotesize\ttfamily \#define GYR\+\_\+\+SCALE~(M\+\_\+\+PI/180.\+0f)/(131.\+072f)}
+
+
+
+Definicja w linii \mbox{\hyperlink{calculator_8hh_source_l00028}{28}} pliku \mbox{\hyperlink{calculator_8hh_source}{calculator.\+hh}}.
+
+\Hypertarget{calculator_8hh_af91ea782523c15cb13ede694b43d1510}\label{calculator_8hh_af91ea782523c15cb13ede694b43d1510} 
+\index{calculator.hh@{calculator.hh}!MAG\_SCALE@{MAG\_SCALE}}
+\index{MAG\_SCALE@{MAG\_SCALE}!calculator.hh@{calculator.hh}}
+\doxysubsubsection{\texorpdfstring{MAG\_SCALE}{MAG\_SCALE}}
+{\footnotesize\ttfamily \#define MAG\+\_\+\+SCALE~0.\+015f}
+
+
+
+Definicja w linii \mbox{\hyperlink{calculator_8hh_source_l00029}{29}} pliku \mbox{\hyperlink{calculator_8hh_source}{calculator.\+hh}}.
+

@@ -27,36 +27,51 @@
 \DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00023}00023\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{serial}}-\/>close();}
 \DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00024}00024\ \ \ \ \ \}}
 \DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00025}00025\ \}}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00026}00026\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00027}\mbox{\hyperlink{classSensorReader_aa60016540f30f5cf1f47a7cb8988dd80}{00027}}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classSensorReader_aa60016540f30f5cf1f47a7cb8988dd80}{SensorReader::Check\_CRC}}(QString\&\ data,\ QString\&\ data\_to\_send)\{}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00028}00028\ \ \ \ \ \ \ \ \ data\_to\_send\ =\ data.left(data.length()\ -\/\ 8).trimmed();}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00029}00029\ \ \ \ \ \ \ \ \ QString\ crc\ =\ data.right(8);}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00030}00030\ \ \ \ \ \ \ \ \ QByteArray\ dataBytes\ =\ data\_to\_send.toUtf8();}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00031}00031\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{long}\ calculatedCrc\ =\ crc32(0L,\ Z\_NULL,\ 0);}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00032}00032\ \ \ \ \ \ \ \ \ calculatedCrc\ =\ crc32(calculatedCrc,\ (\textcolor{keyword}{const}\ Bytef*)dataBytes.data(),\ dataBytes.length());}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00033}00033\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ ok;}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00034}00034\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{int}\ receivedCrc\ =\ crc.toUInt(\&ok,\ 16);}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00035}00035\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(!ok)\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00036}00036\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ receivedCrc\ ==\ calculatedCrc;\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00037}00037\ \}\ \ \ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00038}00038\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00039}\mbox{\hyperlink{classSensorReader_ac838ff1958f7f0835d8723b44d41c674}{00039}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSensorReader_ac838ff1958f7f0835d8723b44d41c674}{SensorReader::ReadSensorData}}()\{}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00040}00040\ \ \ \ \ QByteArray\ data\ =\ \mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{serial}}-\/>readAll();\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00041}00041\ \ \ \ \ \textcolor{keywordflow}{if}(data.isEmpty())\ \textcolor{keywordflow}{return};}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00042}00042\ \ \ \ \ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00043}00043\ \ \ \ \ QString\ sensorValue\ =\ QString::fromUtf8(data).trimmed();}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00044}00044\ \ \ \ \ QString\ data\_to\_send;}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00045}00045\ \ \ \ \ \textcolor{keywordflow}{if}(\mbox{\hyperlink{classSensorReader_aa60016540f30f5cf1f47a7cb8988dd80}{Check\_CRC}}(sensorValue,data\_to\_send))\ emit\ \mbox{\hyperlink{classSensorReader_a954062ed2a1631763f396193227fd3e8}{ReceivedSensorData}}(data\_to\_send);}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00046}00046\ \ \ \ \ \textcolor{keywordflow}{else}\ qDebug\ ()\ <<\ \textcolor{stringliteral}{"{}Błąd\ przesyłania\ danych"{}};}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00047}00047\ \ \ \ \ qDebug()\ <<\ \textcolor{stringliteral}{"{}RAW\ DATA:"{}}\ <<\ data;}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00048}00048\ \}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00026}\mbox{\hyperlink{classSensorReader_a383c22b04f2bd2abab286088a656bb53}{00026}}\ uint8\_t\ \mbox{\hyperlink{classSensorReader_a383c22b04f2bd2abab286088a656bb53}{SensorReader::compute\_crc8}}(\textcolor{keyword}{const}\ QByteArray\ \&data)\ \{}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00027}00027\ \ \ \ \ uint8\_t\ crc\ =\ 0x00;}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00028}00028\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ data.size();\ ++i)\ \{}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00029}00029\ \ \ \ \ \ \ \ \ crc\ \string^=\ \textcolor{keyword}{static\_cast<}uint8\_t\textcolor{keyword}{>}(data.at(i));}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00030}00030\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ j\ =\ 0;\ j\ <\ 8;\ ++j)\ \{}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00031}00031\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (crc\ \&\ 0x80)\ \{}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00032}00032\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ crc\ =\ (crc\ <<\ 1)\ \string^\ 0x07;}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00033}00033\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00034}00034\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ crc\ <<=\ 1;}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00035}00035\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00036}00036\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00037}00037\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00038}00038\ \ \ \ \ \textcolor{keywordflow}{return}\ crc;}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00039}00039\ \}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00040}00040\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00041}\mbox{\hyperlink{classSensorReader_a7b4039bdb9cecff090a4bdf4cc8d90a2}{00041}}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classSensorReader_a7b4039bdb9cecff090a4bdf4cc8d90a2}{SensorReader::Check\_CRC}}(QString\&\ data,QString\&\ crc)\{\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00042}00042\ \ \ \ \ \ \ \ \ QByteArray\ dataBytes\ =\ data.toUtf8();}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00043}00043\ \ \ \ \ \ \ \ \ uint8\_t\ calculatedCrc\ =\ \mbox{\hyperlink{classSensorReader_a383c22b04f2bd2abab286088a656bb53}{compute\_crc8}}(dataBytes);}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00044}00044\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ ok;}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00045}00045\ \ \ \ \ \ \ \ \ uint8\_t\ receivedCrc\ =\ crc.toUInt(\&ok,\ 16);}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00046}00046\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(!ok)\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00047}00047\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ receivedCrc\ ==\ calculatedCrc;\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00048}00048\ \}\ \ \ }
 \DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00049}00049\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00050}\mbox{\hyperlink{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e}{00050}}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e}{SensorReader::BeginConnection}}()\{}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00051}00051\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{serial}}-\/>open(QIODevice::ReadOnly))\ \{}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00052}00052\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{serial}}-\/>setDataTerminalReady(\textcolor{keyword}{true});\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00053}00053\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00054}00054\ \ \ \ \ \}}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00055}00055\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
-\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00056}00056\ \}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00050}\mbox{\hyperlink{classSensorReader_ac11119ecfeb1c3abe0fca2d0eb07fa12}{00050}}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classSensorReader_ac11119ecfeb1c3abe0fca2d0eb07fa12}{SensorReader::ParseData}}(QString\&\ QSdata)\{}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00051}00051\ \ \ \ \ \textcolor{keywordflow}{if}\ (!QSdata.startsWith(\textcolor{charliteral}{'X'}))\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00052}00052\ \ \ \ \ QSdata.remove(0,2);}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00053}00053\ \ \ \ \ QString\ crc\ =\ QSdata.right(2);}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00054}00054\ \ \ \ \ QSdata.chop(3);}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00055}00055\ \ \ \ \ \textcolor{keywordflow}{if}(!\mbox{\hyperlink{classSensorReader_a7b4039bdb9cecff090a4bdf4cc8d90a2}{Check\_CRC}}(QSdata,crc))\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00056}00056\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00057}00057\ \}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00058}00058\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00059}\mbox{\hyperlink{classSensorReader_ac838ff1958f7f0835d8723b44d41c674}{00059}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSensorReader_ac838ff1958f7f0835d8723b44d41c674}{SensorReader::ReadSensorData}}()\{}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00060}00060\ \ \ \ \ QByteArray\ data\ =\ \mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{serial}}-\/>readAll();}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00061}00061\ \ \ \ \ QString\ QSdata\ =\ QString::fromUtf8(data).trimmed();}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00062}00062\ \ \ \ \ \textcolor{keywordflow}{if}(\mbox{\hyperlink{classSensorReader_ac11119ecfeb1c3abe0fca2d0eb07fa12}{ParseData}}(QSdata))\ \{qDebug()<<QSdata;\ emit\ \mbox{\hyperlink{classSensorReader_a954062ed2a1631763f396193227fd3e8}{ReceivedSensorData}}(QSdata);\}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00063}00063\ \}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00064}00064\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00065}\mbox{\hyperlink{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e}{00065}}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e}{SensorReader::BeginConnection}}()\{}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00066}00066\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{serial}}-\/>open(QIODevice::ReadOnly))\ \{}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00067}00067\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{serial}}-\/>setDataTerminalReady(\textcolor{keyword}{true});\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00068}00068\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00069}00069\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00070}00070\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{sensorreader_8cpp_source_l00071}00071\ \}}
 
 \end{DoxyCode}

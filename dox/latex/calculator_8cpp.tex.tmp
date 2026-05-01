@@ -1,0 +1,6 @@
+\doxysection{Dokumentacja pliku calculator.\+cpp}
+\hypertarget{calculator_8cpp}{}\label{calculator_8cpp}\index{calculator.cpp@{calculator.cpp}}
+{\ttfamily \#include "{}../inc/calculator.\+hh"{}}\newline
+{\ttfamily \#include $<$QDebug$>$}\newline
+Wykres zależności załączania dla calculator.\+cpp\+:
+% FIG 0

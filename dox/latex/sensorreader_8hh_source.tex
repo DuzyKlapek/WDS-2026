@@ -5,26 +5,36 @@
 \DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ SENSORREADER\_HH}}
 \DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00002}00002\ \textcolor{preprocessor}{\#define\ SENSORREADER\_HH}}
 \DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00003}00003\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <QMainWindow>}}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <QSerialPort>}\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <QLabel>}\ \ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00007}00007\ \textcolor{preprocessor}{\#include\ <zlib.h>}}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00008}00008\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00009}\mbox{\hyperlink{classSensorReader}{00009}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classSensorReader}{SensorReader}}\ :\ \textcolor{keyword}{public}\ QWidget\{}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00010}00010\ \ \ \ \ Q\_OBJECT}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00011}\mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{00011}}\ \ \ \ \ QSerialPort\ *\mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{serial}};}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00012}00012\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classSensorReader_aa60016540f30f5cf1f47a7cb8988dd80}{Check\_CRC}}(QString\&\ data,\ QString\&\ data\_to\_send);}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00013}00013\ \ \ \ \ \textcolor{keyword}{public}:}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00014}00014\ \ \ \ \ \mbox{\hyperlink{classSensorReader}{SensorReader}}(QWidget*\ parent\ =\ \textcolor{keyword}{nullptr});}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00015}00015\ \ \ \ \ \mbox{\hyperlink{classSensorReader_aaa434a375e5b76572c2a770a9bb47e4f}{\string~SensorReader}}();}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00016}00016\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e}{BeginConnection}}();}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00017}00017\ \ \ \ \ \textcolor{keyword}{private}\ slots:}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00018}00018\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSensorReader_ac838ff1958f7f0835d8723b44d41c674}{ReadSensorData}}();\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00019}00019\ \ \ \ \ signals:}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00020}00020\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSensorReader_a954062ed2a1631763f396193227fd3e8}{ReceivedSensorData}}(QString\ \&data);\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00021}00021\ \};}
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00022}00022\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00023}00023\ }
-\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00024}00024\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00012}00012\ \textcolor{preprocessor}{\#include\ <QMainWindow>}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00013}00013\ \textcolor{preprocessor}{\#include\ <QSerialPort>}\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00014}00014\ \textcolor{preprocessor}{\#include\ <QLabel>}\ \ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00015}00015\ \textcolor{preprocessor}{\#include\ <zlib.h>}}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00024}\mbox{\hyperlink{classSensorReader}{00024}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classSensorReader}{SensorReader}}\ :\ \textcolor{keyword}{public}\ QWidget\ \{}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00025}00025\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00026}00026\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00028}\mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{00028}}\ \ \ \ \ QSerialPort\ *\mbox{\hyperlink{classSensorReader_a892997d9ad8fc36cc6f4aa4fa879ea72}{serial}};}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00029}00029\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00036}00036\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classSensorReader_a7b4039bdb9cecff090a4bdf4cc8d90a2}{Check\_CRC}}(QString\&\ data,\ QString\&\ crc);}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00037}00037\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00043}00043\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classSensorReader_ac11119ecfeb1c3abe0fca2d0eb07fa12}{ParseData}}(QString\&\ data);}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00044}00044\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00050}00050\ \ \ \ \ uint8\_t\ \mbox{\hyperlink{classSensorReader_a383c22b04f2bd2abab286088a656bb53}{compute\_crc8}}(\textcolor{keyword}{const}\ QByteArray\ \&data);}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00051}00051\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00052}00052\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00059}00059\ \ \ \ \ \mbox{\hyperlink{classSensorReader}{SensorReader}}(QWidget*\ parent\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00062}00062\ \ \ \ \ \mbox{\hyperlink{classSensorReader_aaa434a375e5b76572c2a770a9bb47e4f}{\string~SensorReader}}();}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00063}00063\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00068}00068\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classSensorReader_ac299fbae7750ebbafd8ef47e2f49939e}{BeginConnection}}();}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00069}00069\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00070}00070\ \textcolor{keyword}{public}\ slots:}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00076}00076\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSensorReader_ac838ff1958f7f0835d8723b44d41c674}{ReadSensorData}}();\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00077}00077\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00078}00078\ signals:}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00083}00083\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSensorReader_a954062ed2a1631763f396193227fd3e8}{ReceivedSensorData}}(QString\ \&data);\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00084}00084\ \};}
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00085}00085\ }
+\DoxyCodeLine{\Hypertarget{sensorreader_8hh_source_l00086}00086\ \textcolor{preprocessor}{\#endif}}
 
 \end{DoxyCode}

@@ -2,6 +2,11 @@
 \hypertarget{classOknoAplikacji}{}\label{classOknoAplikacji}\index{OknoAplikacji@{OknoAplikacji}}
 
 
+Główne okno systemowe typu QMain\+Window.  
+
+
+
+
 Diagram dziedziczenia dla Okno\+Aplikacji
 % FIG 0
 
@@ -12,13 +17,16 @@ Diagram współpracy dla Okno\+Aplikacji\+:
 \begin{DoxyCompactItemize}
 \item 
 \mbox{\hyperlink{classOknoAplikacji_af57b30d5d00cee1b28cb8867039d8d4e}{Okno\+Aplikacji}} (QWidget \texorpdfstring{$\ast$}{*}parent=nullptr)
-\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Konstruktor okna aplikacji. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Opis szczegółowy}
 
+\begin{DoxyItemize}
+\item Klasa ta stanowi ramę dla całej aplikacji. Jej głównym zadaniem jest osadzenie widgetu \doxylink{classOknoManipulatora}{Okno\+Manipulatora} jako centralnego elementu widoku oraz zdefiniowanie początkowego rozmiaru okna. 
+\end{DoxyItemize}
 
-Definicja w linii \mbox{\hyperlink{main_8cpp_source_l00008}{8}} pliku \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}.
+Definicja w linii \mbox{\hyperlink{main_8cpp_source_l00019}{19}} pliku \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}.
 
 
 
@@ -30,8 +38,13 @@ Definicja w linii \mbox{\hyperlink{main_8cpp_source_l00008}{8}} pliku \mbox{\hyp
 {\footnotesize\ttfamily Okno\+Aplikacji\+::\+Okno\+Aplikacji (\begin{DoxyParamCaption}\item[{QWidget \texorpdfstring{$\ast$}{*}}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
 
 
+\begin{DoxyParams}[1]{Parametry}
+\mbox{\texttt{ in}}  & {\em parent} & -\/ wskaźnik na rodzica (domyślnie nullptr).\\
+\hline
+\end{DoxyParams}
+Tworzy nowy obiekt \doxylink{classOknoManipulatora}{Okno\+Manipulatora} i ustawia go jako centralny widget za pomocą metody set\+Central\+Widget(). 
 
-Definicja w linii \mbox{\hyperlink{main_8cpp_source_l00010}{10}} pliku \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}.
+Definicja w linii \mbox{\hyperlink{main_8cpp_source_l00027}{27}} pliku \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}.
 
 
 
