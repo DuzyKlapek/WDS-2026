@@ -64,7 +64,7 @@ bool SensorReader::ParseData(QString& QSdata){
 void SensorReader::ReadSensorData(){
     QByteArray data = serial->readAll();
     QString QSdata = QString::fromUtf8(data).trimmed();
-    if(ParseData(QSdata)) {qDebug()<<QSdata; emit ReceivedSensorData(QSdata);}
+    if(ParseData(QSdata)) {/*qDebug()<<QSdata*/; emit ReceivedSensorData(QSdata);}
 }
 
 bool SensorReader::BeginConnection() {

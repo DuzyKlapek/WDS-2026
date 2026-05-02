@@ -17,17 +17,19 @@
 #include <QWidget>
 #include <QPainter>
 #include <QGenericMatrix>
-#include <iostream>
+#include <QMatrix4x4>
 #include <QTextStream>
 #include <RTIMULib.h>
 #include <RTMath.h>
 #include"sensorreader.hh"
 #include "RTFusionRTQF.h"
+#include <iostream>
 
-#define ACC_SCALE 9.81f/4096.0f
+#define ACC_SCALE 1.0f/4096.0f
 #define GYR_SCALE (M_PI/180.0f)/(131.072f)
 #define MAG_SCALE 0.015f
-
+#define TransScale 1000 
+#define LPFconst 0.3
 /*!
 * \brief Na podstawie danych z czujnika wyznacza orientację oraz przemieszczenie obiektu
 * 
@@ -39,13 +41,22 @@
 class Calculator: public QObject{
     Q_OBJECT
     /*! Surowe dane z akcelerometru w osiach lokalnych czujnika X, Y i Z*/
-    float ax,ay,az;
+    QVector3D raw_acc;
+    /*! Przefiltrowane dane z akcelerometru w osiach lokalnych czujnika X, Y i Z*/
+    QVector3D filtered_acc;
     /*! Surowe dane z żyroskopu w osiach lokalnych czujnika X, Y i Z*/
-    float gx,gy,gz;
+    QVector3D raw_gyro;
     /*! Surowe dane z magnetometru w osiach lokalnych czujnika X, Y i Z*/
-    float mx,my,mz;
+    QVector3D raw_mag;
     /*! Stan przycisku 1/0 - wciśnięty/nie wciśnięty*/
     int is_moving;
+    /*! Macierz RT wynikająca z obliczeń RTIMULib*/
+    RTMatrix4x4 RTIMU_matrix;
+    /*! Macierz transformacji  */
+    QMatrix4x4 transform_matrix;
+    QVector3D lin_acc;
+    QVector3D  velocity;
+    QVector4D translation;
     /*! Wskaźnik na zmienną potrzebną do poprawnego działania biblioteki RTIMULib*/
     RTIMUSettings *m_settings;
     /*! Wskaźnik na zmienną potrzebną do poprawnego działania biblioteki RTIMULib*/
@@ -69,6 +80,12 @@ class Calculator: public QObject{
         algorytmu fuzji, a następnie emituje wynik poprzez sygnał \ref CalculatedOrientation.
     */
     void CalculateOrientation();
+    /*! \brief Wyznacza przesunięcie i emituje sygnał \ref CalulatedOrientation
+
+        Metoda przetwarza dane z akcelerometru, magnetometru i żyroskopu przy użyciu 
+        algorytmu fuzji, a następnie emituje wynik poprzez sygnał \ref CalculatedOrientation.
+    */
+    void CalculateTranslation();
     private slots:
     /*! 
         \brief Slot obsługujący surowe dane tekstowe.
@@ -79,12 +96,28 @@ class Calculator: public QObject{
     signals:
     /*! 
         \brief Sygnał emitowany po wyznaczeniu nowej macierzy orientacji.
-        \param[out] orientation - wyliczona macierz obrotu 3x3.
+        \param[out] orientation - wyliczona macierz obrotu 4x4.
     */
-        void CalculatedOrientation(QMatrix3x3& orientation);
+    void CalculatedOrientation(QMatrix4x4& orientation);
+
 };
 
-
+inline QDebug operator<<(QDebug dbg, const RTMatrix4x4& mat) {
+    QDebugStateSaver saver(dbg); 
+    dbg.nospace() << "RTMatrix4x4(\n";
+    for (int r = 0; r < 4; r++) {
+        dbg.nospace() << "  ";
+        for (int c = 0; c < 4; c++) {
+            dbg.nospace() << mat.val(r, c) << (c < 3 ? ", " : "");
+        }
+        dbg.nospace() << (r < 3 ? "\n" : "");
+    }
+    dbg.nospace() << ")";
+    return dbg;
+}
+inline QTextStream& operator >>(QTextStream& istrm, QVector3D& vec){
+    return istrm>>vec[0]>>vec[1]>>vec[2];
+}
 
 
 #endif

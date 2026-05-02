@@ -15,10 +15,11 @@
 #include <QGenericMatrix>
 #include <iostream>
 #include <QTextStream>
+#include <QMatrix4x4>
 #include "calculator.hh"
 
 /*! Przeskalowanie wartości translacji dla celów wizualizacji */
-#define TransScale 1000 
+
 
 /*! Definicja typu macierzy transformacji 2D (3x3 float) */
 typedef QGenericMatrix<3, 3, float> TransformMatrix2D;
@@ -41,7 +42,7 @@ private:
     \brief Aktualizuje wewnętrzną macierz transformacji.
     \param[in] orientation - macierz orientacji 3D przekazana z kalkulatora.
     */
-    void SetMatrix(QMatrix3x3& orientation);
+    void SetMatrix(QMatrix4x4& orientation);
 
 public:
     /*! 
@@ -76,7 +77,7 @@ private slots:
     \param[in] orientation - referencja do nowej macierzy orientacji 3D.
     \details Wywołuje \ref SetMatrix oraz wymusza odświeżenie widgetu (update).
     */
-    void ReadOrientation(QMatrix3x3& orientation);
+    void ReadOrientation(QMatrix4x4& orientation);
 };
 
 /*! 
