@@ -23,7 +23,7 @@
 #include <RTMath.h>
 #include"sensorreader.hh"
 #include "RTFusionRTQF.h"
-#include <iostream>
+
 
 #define ACC_SCALE 1.0f/4096.0f
 #define GYR_SCALE (M_PI/180.0f)/(131.072f)
@@ -40,27 +40,22 @@
 
 class Calculator: public QObject{
     Q_OBJECT
-    /*! Surowe dane z akcelerometru w osiach lokalnych czujnika X, Y i Z*/
-    QVector3D raw_acc;
-    /*! Przefiltrowane dane z akcelerometru w osiach lokalnych czujnika X, Y i Z*/
-    QVector3D filtered_acc;
-    /*! Surowe dane z żyroskopu w osiach lokalnych czujnika X, Y i Z*/
-    QVector3D raw_gyro;
-    /*! Surowe dane z magnetometru w osiach lokalnych czujnika X, Y i Z*/
-    QVector3D raw_mag;
     /*! Stan przycisku 1/0 - wciśnięty/nie wciśnięty*/
     int is_moving;
-    /*! Macierz RT wynikająca z obliczeń RTIMULib*/
-    RTMatrix4x4 RTIMU_matrix;
-    /*! Macierz transformacji  */
+    QVector3D filtered_acc;
+    /*! Macierz transformacji z układu globalnego do układu związanego z IMU*/
     QMatrix4x4 transform_matrix;
-    QVector3D lin_acc;
+    /*! Przyśpieszenie zewnętrzne odczuwane przez IMU*/
+    
+    /*! Prędkość z jaką porusza się IMU podczas trzymania przycisku*/
     QVector3D  velocity;
+    /*! Sumaryczny ruch IMU podczas trzymania przycisku*/
     QVector4D translation;
     /*! Wskaźnik na zmienną potrzebną do poprawnego działania biblioteki RTIMULib*/
     RTIMUSettings *m_settings;
     /*! Wskaźnik na zmienną potrzebną do poprawnego działania biblioteki RTIMULib*/
     RTFusionRTQF *m_fusion;
+    
     public:
     /*! \brief Inicjalizuje połączenie między \ref SensorReader a Calculator oraz ustawia zmienne biblioteki RTIMULib
 
@@ -79,13 +74,13 @@ class Calculator: public QObject{
         Metoda przetwarza dane z akcelerometru, magnetometru i żyroskopu przy użyciu 
         algorytmu fuzji, a następnie emituje wynik poprzez sygnał \ref CalculatedOrientation.
     */
-    void CalculateOrientation();
+    void CalculateOrientation(QVector3D raw_acc,QVector3D raw_gyro,QVector3D raw_mag);
     /*! \brief Wyznacza przesunięcie i emituje sygnał \ref CalulatedOrientation
 
         Metoda przetwarza dane z akcelerometru, magnetometru i żyroskopu przy użyciu 
         algorytmu fuzji, a następnie emituje wynik poprzez sygnał \ref CalculatedOrientation.
     */
-    void CalculateTranslation();
+    void CalculateTranslation(QVector3D raw_acc,QVector3D raw_gyro,QVector3D raw_mag, RTMatrix4x4 RTIMU_matrix);
     private slots:
     /*! 
         \brief Slot obsługujący surowe dane tekstowe.
